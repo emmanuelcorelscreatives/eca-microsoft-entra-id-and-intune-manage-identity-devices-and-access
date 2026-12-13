@@ -1,0 +1,28 @@
+Microsoft Entra ID and Intune: Manage Identity, Devices and Access — Lesson 28: Application protection
+Resource: Protection-boundary verification checklist
+Purpose: Prevent app protection evidence from being mistaken for device enrollment or compliance evidence.
+
+APP-LEVEL CHECK
+[ ] The test user has a product license that includes Microsoft Intune.
+[ ] The intended application is supported for Intune app protection on the selected platform.
+[ ] The app protection policy targets the correct user group.
+[ ] The policy targets the specific supported app or intended app set.
+[ ] The control protects organization data or work access inside the app.
+[ ] The evidence is an app protection status, app check-in, app PIN prompt, data-transfer restriction, or other protected-app behavior.
+[ ] The result is not described as proof of Intune device enrollment.
+[ ] The result is not described as a device compliance status.
+
+DEVICE-LEVEL CHECK
+[ ] The intended device uses an enrollment method supported by the compliance policy platform.
+[ ] The intended compliance policy is assigned to the correct user or device scope.
+[ ] The requirement evaluates the managed device rather than only one app’s work context.
+[ ] The actual device record has been selected in Intune.
+[ ] The displayed Compliance value has been recorded without replacing it with an expected result.
+[ ] Per-setting evidence maps the status to the intended compliance rule.
+[ ] A compliant device is not assumed to have app protection unless separate app-level evidence exists.
+
+FINAL CLASSIFICATION
+[ ] The worksheet conclusion is either App-level protection or Managed-device compliance.
+[ ] The evidence state is recorded as Planned, Observed, or Not exercised.
+
+Verified course plan date: 2026-11-04

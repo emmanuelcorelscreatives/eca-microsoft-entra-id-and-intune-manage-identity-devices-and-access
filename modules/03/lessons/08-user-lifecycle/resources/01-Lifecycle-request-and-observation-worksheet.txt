@@ -1,0 +1,53 @@
+Microsoft Entra ID and Intune: Manage Identity, Devices and Access — Lesson 8: User lifecycle
+Resource: Lifecycle request and observation worksheet
+Purpose: Record the approved create-change-disable request separately from the account values observed after each action.
+
+LAB USER LIFECYCLE REQUEST
+Request ID: __________
+Approved by: __________
+Lab tenant: __________
+Test persona: __________
+Proposed sign-in name: __________@<your-tenant-domain>
+Account source: Cloud-created test user
+
+ACTION 1 — CREATE
+Requested display name: __________
+Requested user type: Member
+Requested department: __________
+Requested Account enabled: On
+Requested time or sequence: __________
+Observed sign-in name: __________
+Observed user type: __________
+Observed department: __________
+Observed Account enabled: __________
+Observed at: __________
+Observed by: __________
+Difference or follow-up, if any: __________
+
+ACTION 2 — MODIFY
+Requested field and new value: Department = __________
+Fields intended to remain unchanged: sign-in name; Account enabled
+Requested time or sequence: __________
+Observed sign-in name: __________
+Observed department: __________
+Observed Account enabled: __________
+Observed at: __________
+Observed by: __________
+Difference or follow-up, if any: __________
+
+ACTION 3 — DISABLE
+Requested Account enabled: Off
+Fields intended to remain unchanged: sign-in name; department
+Requested time or sequence: __________
+Observed account still present: __________
+Observed sign-in name: __________
+Observed department: __________
+Observed Account enabled: __________
+Observed at: __________
+Observed by: __________
+Difference or follow-up, if any: __________
+
+Optional object ID for confirming the same account across actions: __________
+Do not include passwords in this worksheet. Leave an observed field blank until you check it in the tenant; record a mismatch rather than replacing it with the requested value.
+
+Verified course plan date: 2026-11-04

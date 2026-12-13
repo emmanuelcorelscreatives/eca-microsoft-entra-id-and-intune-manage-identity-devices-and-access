@@ -1,0 +1,70 @@
+[
+  {
+    "id": "I1",
+    "evidence_type": "OFFLINE_SIMULATION",
+    "time_utc": "2026-10-22T09:50:00Z",
+    "persona": "Pilot-A",
+    "app": "Notes App",
+    "resource": "Notes API",
+    "device": "LAB-WIN-01",
+    "device_compliance": "compliant",
+    "session": "fresh-interactive",
+    "screen": "opens",
+    "overall": "success",
+    "failure_reason": null,
+    "policy_results": {
+      "CA-PILOT": "satisfied"
+    }
+  },
+  {
+    "id": "I2",
+    "evidence_type": "OFFLINE_SIMULATION",
+    "time_utc": "2026-10-22T09:52:00Z",
+    "persona": "Reader-X",
+    "app": "Notes App",
+    "resource": "Notes API",
+    "device": null,
+    "device_compliance": null,
+    "session": "fresh-interactive",
+    "screen": "denied",
+    "overall": "failure",
+    "failure_reason": "credentials rejected",
+    "policy_results": {
+      "CA-REPORT-DENY": "not-evaluated"
+    }
+  },
+  {
+    "id": "I3",
+    "evidence_type": "OFFLINE_SIMULATION",
+    "time_utc": "2026-10-22T09:57:00Z",
+    "persona": "Pilot-A",
+    "app": "Notes App",
+    "resource": "Notes API",
+    "device": "LAB-WIN-01",
+    "device_compliance": "noncompliant",
+    "session": "fresh-interactive",
+    "screen": "denied",
+    "overall": "failure",
+    "failure_reason": "compliant-device grant",
+    "policy_results": {
+      "CA-PILOT": "enforced-block"
+    }
+  },
+  {
+    "id": "I4",
+    "evidence_type": "OFFLINE_SIMULATION",
+    "time_utc": "2026-10-22T10:04:00Z",
+    "device": "LAB-WIN-01",
+    "reported_compliance": "compliant",
+    "sign_in": null
+  },
+  {
+    "id": "R1",
+    "evidence_type": "OFFLINE_SIMULATION",
+    "time_utc": "2026-10-22T09:30:00Z",
+    "persona": "Ordinary-Admin",
+    "resource": "Entra Admin Center",
+    "session": "already-open",
+    "saved_action": null
+  }
+]

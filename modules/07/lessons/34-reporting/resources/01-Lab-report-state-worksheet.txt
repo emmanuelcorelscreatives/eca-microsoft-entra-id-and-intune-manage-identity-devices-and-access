@@ -1,0 +1,24 @@
+Microsoft Entra ID and Intune: Manage Identity, Devices and Access — Lesson 34: Reporting
+Resource: Lab report-state worksheet
+Purpose: Record traceable, test-specific observations while separating reported state from interpretation.
+
+Complete one record per test and per report. Copy values from the actual lab report; leave a field blank if that report does not provide it.
+
+Planned test or scenario: __________
+Policy or app name: __________
+Report name: __________
+Intended device name: __________
+Intune device ID: __________
+Displayed user context, if any: __________
+Exact reported status: __________
+Status details or error code, if shown: __________
+Device last check-in: __________
+Report generation time, if shown: __________
+Time this observation was made: __________
+Classification: pending / reported problem / reported success / other explicit state / unconfirmed
+What this observation proves for this specific policy or app: __________
+What remains unconfirmed: __________
+
+Reading key: For a configuration policy, Pending is not a confirmed application result; Error is a reported application failure; Succeeded is reported application success. Record Conflict and Not applicable under their own exact labels. For a compliance policy, distinguish Compliant, Noncompliant, Not evaluated, and Error. For an app installation, distinguish Install Pending, Failed, Installed, Not installed, and Not applicable. A missing device row is unconfirmed, not an implied status. Compare the check-in with the test time before making a claim.
+
+Verified course plan date: 2026-11-04

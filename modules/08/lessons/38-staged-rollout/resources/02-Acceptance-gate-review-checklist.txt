@@ -1,0 +1,47 @@
+Microsoft Entra ID and Intune: Manage Identity, Devices and Access — Lesson 38: Staged rollout
+Resource: Acceptance gate review checklist
+Purpose: Provide a short decision checklist for reviewing each rollout gate consistently.
+
+ACCEPTANCE GATE REVIEW CHECKLIST
+
+Before testing
+[ ] The active ring and its planned member count are recorded.
+[ ] Later rings are outside the current scope.
+[ ] Rollout-group memberships do not overlap.
+[ ] The emergency-access exclusion is present.
+[ ] Allow, block, and operational checks have exact expected results.
+[ ] The gate start time and evidence location are recorded.
+
+Scope evidence
+[ ] The intended group is included.
+[ ] Later groups are not included.
+[ ] The group contains only the planned test personas.
+[ ] No out-of-ring identity received the change.
+
+Allow evidence
+[ ] Every planned positive attempt completed successfully.
+[ ] The overall result matches the expected user experience.
+[ ] The named policy or assignment appears in the supporting evidence.
+[ ] The intended device or user condition was satisfied.
+
+Block evidence
+[ ] Every planned negative attempt produced the expected denial or non-application.
+[ ] The named policy or assignment caused the result.
+[ ] No unrelated password, account, device, or policy issue was counted.
+
+Operational evidence
+[ ] Every required event or report record is present.
+[ ] Device state and last check-in support the current test.
+[ ] Evidence timestamps belong to the current gate.
+[ ] There are no unexplained pending, error, conflict, or indeterminate states.
+[ ] There are no unexpected allows or unexpected blocks.
+[ ] Every open issue has an owner and requires a clean retest.
+
+Decision
+[ ] Every critical check is Pass.
+[ ] Evidence references are recorded.
+[ ] The decision owner and decision time are recorded.
+[ ] Select Expand only if every item above passes.
+[ ] Otherwise select Pause and keep the active scope unchanged.
+
+Verified course plan date: 2026-11-04

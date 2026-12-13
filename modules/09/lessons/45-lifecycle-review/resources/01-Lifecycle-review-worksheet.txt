@@ -1,0 +1,24 @@
+Microsoft Entra ID and Intune: Manage Identity, Devices and Access — Lesson 45: Lifecycle review
+Resource: Lifecycle review worksheet
+Purpose: Record purpose-based cleanup decisions and verify changes without exposing recovery secrets.
+
+Use one row per access connection or device target.
+
+Review date: __________
+Review owner: __________
+Approval reference: __________
+
+Object or persona: __________
+Connection being reviewed (membership, direct assignment, app assignment, or device-profile target): __________
+Original test purpose: __________
+Remaining test or operational purpose, if any: __________
+Decision (keep / remove / hold): __________
+Reason and approving owner: __________
+Before-state evidence reference: __________
+Action taken, if approved: __________
+After-state portal check and evidence reference: __________
+Open question and responsible owner, if held: __________
+
+Repeat for every relevant test persona, group membership, app assignment, and device target. Record the protected recovery route as unchanged; do not enter credentials or recovery secrets. Preserve earlier diagnostic evidence under the project’s normal access controls. Do not mark an action complete until the relevant portal view confirms the intended change.
+
+Verified course plan date: 2026-11-04

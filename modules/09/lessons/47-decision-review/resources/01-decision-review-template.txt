@@ -1,0 +1,84 @@
+Microsoft Entra ID and Intune: Manage Identity, Devices and Access — Lesson 47: Decision review
+Resource: decision-review-template.txt
+Purpose: Fill in a bounded decision review using the lab's own evidence without treating predictions as observed outcomes.
+
+DECISION REVIEW
+Review date:
+Change owner:
+Proposed decision: lab closure / further lab test / separately approved limited pilot
+Tested scope: users; app; device platform; policy; test conditions
+Outside tested scope:
+
+EVIDENCE KEY
+Verified: observed test result, checked against its acceptance condition, with safe evidence reference.
+Simulated: predicted or discussed outcome, not an observed enforced result.
+Open: missing, ambiguous, or conflicting observation.
+
+ACCEPTANCE CONDITION 1 — intended allow
+Expected outcome:
+Observed outcome:
+Status — verified / simulated / open:
+Safe evidence reference:
+Gap or contradiction:
+
+ACCEPTANCE CONDITION 2 — unauthorized block
+Expected outcome and policy reason:
+Observed outcome:
+Status — verified / simulated / open:
+Safe evidence reference:
+Gap or contradiction:
+
+ACCEPTANCE CONDITION 3 — noncompliant-device block
+Expected outcome:
+Observed outcome:
+Status — verified / simulated / open:
+Safe evidence reference:
+Gap or contradiction:
+
+ACCEPTANCE CONDITION 4 — access after remediation
+Expected outcome:
+Later observed sign-in outcome:
+Status — verified / simulated / open:
+Safe evidence reference:
+Gap or contradiction:
+
+ACCEPTANCE CONDITION 5 — independent recovery
+Expected separate-session result:
+Observed result and access to required control:
+Status — verified / simulated / open:
+Safe evidence reference:
+Gap or contradiction:
+
+PRIORITIZED GAPS
+1. Gap; why it matters; controlled next observation; owner:
+2. Gap; why it matters; controlled next observation; owner:
+3. Gap; why it matters; controlled next observation; owner:
+
+ALTERNATIVES
+Remain within lab and complete tests — reason:
+Consider a separately approved limited pilot after gates pass — reason:
+Expand immediately — reason accepted or rejected:
+
+ASSUMPTIONS TO CONFIRM
+Proposed users, apps, and platforms match tested scope — owner:
+Required licenses and administrative roles are available — owner:
+Exceptions have named owners — owner:
+Other material assumptions and owners:
+
+FUTURE PILOT GATES
+[ ] Required allow, block, and restoration claims have observed, traceable results.
+[ ] Independent recovery works in a recorded separate-session test.
+[ ] Proposed scope, licenses, roles, platforms, and exception owners are confirmed.
+[ ] Monitoring, support, and stop-and-revert responsibilities are assigned.
+[ ] Change owner approves the limited pilot and its acceptance checks.
+
+DECISION
+What the present evidence supports:
+What it does not support:
+Decision today:
+First action that would most reduce uncertainty:
+Who reviews the new evidence and reconsiders the decision:
+
+Use safe evidence references; do not paste confidential identity, device, or full-log values into a shareable review.
+
+Verified course plan date: 2026-11-04

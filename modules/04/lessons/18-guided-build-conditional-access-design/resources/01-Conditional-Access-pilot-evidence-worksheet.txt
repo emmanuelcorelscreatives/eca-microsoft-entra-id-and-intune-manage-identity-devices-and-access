@@ -1,0 +1,28 @@
+Microsoft Entra ID and Intune: Manage Identity, Devices and Access — Lesson 18: Guided build: Conditional Access design
+Resource: Conditional Access pilot evidence worksheet
+Purpose: Record the narrow policy scope and distinguish predicted report-only decisions from observed enforced access outcomes.
+
+Training tenant: ______
+Test date and time zone: ______
+Policy name: LAB | Exchange | Restricted persona | Block
+Policy state when saved for evaluation: Report-only / other: ______
+Policy state when enforced, if safe: On / not enforced
+Included existing lab group: ______
+Restricted persona in included group, checked at: ______
+Allowed persona absent from included group, checked at: ______
+Excluded independently verified emergency-access accounts: ______
+Target resource: Office 365 Exchange Online
+Grant control: Block access
+Additional conditions: None for this example
+Other policies applicable to either test persona and resource: ______
+
+Report-only, restricted persona — attempt time: ______; observed mailbox outcome: ______; matching sign-in resource: ______; overall sign-in status: ______; pilot policy result: ______; other applicable policies: ______.
+Report-only, allowed persona — attempt time: ______; observed mailbox outcome: ______; matching sign-in resource: ______; overall sign-in status: ______; pilot policy result: ______; other applicable policies: ______.
+
+Policy save time after changing state to On, if performed: ______.
+Enforced, allowed persona — fresh attempt time: ______; observed mailbox outcome: ______; matching sign-in resource: ______; overall status: ______; pilot policy result: ______; other applicable policies: ______.
+Enforced, restricted persona — fresh attempt time: ______; observed mailbox outcome: ______; matching sign-in resource: ______; overall status: ______; pilot policy result and control: ______; other applicable policies: ______.
+
+Conclusion — intended allow observed and explained: yes / no; negative access observed and explained: yes / no; negative access predicted in Report-only but not enforced: yes / no. Record only outcomes supported by the actual matching requests. Unexpected result or reason enforcement was paused: ______.
+
+Verified course plan date: 2026-11-04

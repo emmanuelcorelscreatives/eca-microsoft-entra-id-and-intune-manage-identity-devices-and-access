@@ -1,0 +1,8 @@
+evidence_id,path,entry_id,what_it_can_show,limit
+I1,evidence-redacted/initial.json,I1,allow at 09:50,one modeled attempt
+I2,evidence-redacted/initial.json,I2,failed authentication,not assignment or CA enforcement proof
+I3,evidence-redacted/initial.json,I3,modeled noncompliance block,not restored access
+I4,evidence-redacted/initial.json,I4,device reporting after remediation,no later sign-in
+R1,evidence-redacted/initial.json,R1,ordinary session open,not independent recovery
+S1,evidence-redacted/supplement.json,S1,app authorization rejection,not enforced CA-REPORT-DENY
+S2,evidence-redacted/supplement.json,S2,restoration access unexpectedly denied,CA-PILOT satisfaction not overall success

@@ -1,0 +1,37 @@
+Microsoft Entra ID and Intune: Manage Identity, Devices and Access — Lesson 9: Groups
+Resource: Lab group rules
+Purpose: Record and verify each test group’s membership rule, intended assignment, and accountable owner.
+
+Copy one block per group. Replace example names with your actual test accounts and record observed directory values only after checking them.
+
+Group name: LAB-APP-PILOT-USERS
+Group type: Security
+Membership type: Assigned
+Purpose: Standard-user application pilot population.
+Inclusion rule: Only the named standard test user approved for this pilot.
+Exclusion rule: The comparison test user and unrelated accounts do not belong.
+Intended assignment: Future test application pilot; not recorded as an active assignment.
+Membership decision owner: [designated approver]
+Directory owner account(s): [account(s) checked on Owners]
+Expected member(s): [standard test user; example: Maya Chen]
+Members checked in directory: [actual names]
+Excluded user checked absent: [comparison test user; example: Luis Ortega]
+Corrections made, if any: [change and reason]
+
+Group name: LAB-APP-CONTROL-USERS
+Group type: Security
+Membership type: Assigned
+Purpose: Comparison population outside the application pilot.
+Inclusion rule: Only the named comparison test user.
+Exclusion rule: The pilot test user and unrelated accounts do not belong.
+Intended assignment: No application-pilot assignment.
+Membership decision owner: [designated approver]
+Directory owner account(s): [account(s) checked on Owners]
+Expected member(s): [comparison test user; example: Luis Ortega]
+Members checked in directory: [actual names]
+Excluded user checked absent: [standard test user; example: Maya Chen]
+Corrections made, if any: [change and reason]
+
+Final check for each group: Compare Properties with the recorded type, membership type, and purpose. Compare Members with both the inclusion and exclusion rules. Compare Owners with the recorded directory owner. Do not mark an intended assignment as active merely because it appears in a group name or description.
+
+Verified course plan date: 2026-11-04

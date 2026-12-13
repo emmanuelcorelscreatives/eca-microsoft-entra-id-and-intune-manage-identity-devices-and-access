@@ -1,0 +1,37 @@
+Microsoft Entra ID and Intune: Manage Identity, Devices and Access — Lesson 24: Guided build: Device enrollment and ownership
+Resource: Targeted device build record
+Purpose: Keep enrollment, ownership, targeting, report, and on-device observations tied to the correct test device.
+
+Tenant or lab identifier: ______
+Profile name: ______
+Configured setting and intended value: ______
+Intended device group: ______
+Assignment saved at: ______
+
+Device 1 planned name: LAB-WIN-01
+Intune device ID: ______
+Enrolling test user: ______
+Planned ownership / recorded ownership: ______ / ______
+Enrolled date: ______
+Last check-in after assignment: ______
+Pilot-group member? ______
+Profile report status and observation time: ______
+Local setting, observed value, and observation time: ______
+Evidence files or references: ______
+
+Device 2 planned name: LAB-WIN-02
+Intune device ID: ______
+Enrolling test user: ______
+Planned ownership / recorded ownership: ______ / ______
+Enrolled date: ______
+Last check-in after assignment: ______
+Pilot-group member? ______
+Profile report status or absence from assignment report, with observation time: ______
+Local setting, observed value or absence, and observation time: ______
+Evidence files or references: ______
+
+Targeted-build conclusion supported by the recorded observations: ______
+Checks still pending: ______
+Keep credentials and unrelated personal data out of shared evidence.
+
+Verified course plan date: 2026-11-04

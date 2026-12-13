@@ -1,0 +1,53 @@
+Microsoft Entra ID and Intune: Manage Identity, Devices and Access — Lesson 30: Guided build: Compliance and application protection
+Resource: Controlled compliance access test record
+Purpose: Record the device change, remediation, and matching access evidence without assuming a result.
+
+Lab tenant: __________
+Test user: __________
+Enrolled device and device ID: __________
+Pilot SharePoint resource: __________
+Windows compliance policy: __________
+Tested setting: Firewall required
+Conditional Access pilot policy: __________
+Approved test window: __________
+Emergency administrative session independently available: Yes / No
+
+Before starting: Confirm the pilot policy is On; confirm its intended user and resource scope, compliant-device grant, and emergency-access exclusion. Confirm the disposable lab device is behind an appropriate network boundary and contains no sensitive workload. Stop if these conditions are not met.
+
+BASELINE
+Active network profile: __________
+Local firewall state and observation time: __________
+Intune firewall setting result: __________
+Intune overall device state and last contact: __________
+Fresh SharePoint request time and observed outcome: __________
+Matching sign-in device ID: __________
+Pilot policy result: __________
+Sign-in correlation ID: __________
+
+NONCOMPLIANT TEST
+Firewall change time: __________
+Local firewall state: __________
+Company Portal Check access time and status: __________
+Intune firewall setting result: __________
+Intune overall device state and last contact: __________
+Fresh SharePoint request time and observed outcome: __________
+Matching sign-in device ID: __________
+Pilot policy result: __________
+Sign-in correlation ID: __________
+
+REMEDIATED TEST
+Firewall restored to On at: __________
+Company Portal Check access time and status: __________
+Intune firewall setting result: __________
+Intune overall device state and last contact: __________
+Fresh SharePoint request time and observed outcome: __________
+Matching sign-in device ID: __________
+Pilot policy result: __________
+Sign-in correlation ID: __________
+
+Conclusion supported by the recorded events: __________
+If an expected state was never observed, state which step remained incomplete: __________
+Confirm firewall remains On after testing: Yes / No
+Store this record in the approved lab location; remove confidential account or device values before sharing it.
+
+Verified course plan date: 2026-11-04

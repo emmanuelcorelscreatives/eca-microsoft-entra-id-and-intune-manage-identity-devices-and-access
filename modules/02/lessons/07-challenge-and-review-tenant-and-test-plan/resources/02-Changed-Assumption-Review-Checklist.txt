@@ -1,0 +1,34 @@
+Microsoft Entra ID and Intune: Manage Identity, Devices and Access — Lesson 7: Challenge and review: Tenant and test plan
+Resource: Changed-Assumption Review Checklist
+Purpose: Provide a repeatable review sequence whenever an entitlement, supported platform, or recovery-access assumption changes.
+
+CHANGED-ASSUMPTION REVIEW
+
+[ ] Identify the exact plan claim affected by the new input.
+[ ] Preserve the original expected value and its evidence date.
+[ ] Record the changed input, source owner, date, and evidence reference.
+[ ] Verify that the administrative session is connected to the intended tenant.
+[ ] Use the inventory source that matches the capability being checked.
+[ ] Review bundled products and service plans before declaring an entitlement unavailable.
+[ ] Treat missing portal permission as Inconclusive, not as proof that the entitlement is absent.
+[ ] Record the actual observed result without forcing the worked-example outcome.
+[ ] Start the recovery check in a genuinely fresh browser context.
+[ ] Authenticate with the emergency account's own approved credential and authentication method.
+[ ] Verify the required role from the emergency account session through "Entra ID" > "Roles & admins" > "Your Role".
+[ ] Never substitute an existing normal-administrator session for recovery proof.
+[ ] Record a timestamp with its time zone and a minimal evidence reference.
+[ ] Sign out of the emergency account and close the private session after the check.
+[ ] Mark affected work Confirmed, Simulated, Failed, Blocked, or Inconclusive according to the observation.
+[ ] Correct only rows that depend on the changed assumption.
+[ ] Retain the expected result, observed result, correction reason, owner, and evidence reference.
+[ ] Search the completed plan for contradictory statuses before accepting the correction.
+
+DECISION RULES
+Confirmed: Current evidence matches the plan's expected result.
+Changed: A prerequisite or capability recorded by the plan is no longer true.
+Simulated: The scenario remains in the plan, but the tenant cannot execute it as a live practical activity.
+Failed: The required test was attempted and did not satisfy its expected result.
+Blocked: Work must stop because a safety or recovery prerequisite is not satisfied.
+Inconclusive: Available evidence cannot establish the result; obtain an authorized verification before changing the claim.
+
+Verified course plan date: 2026-11-04

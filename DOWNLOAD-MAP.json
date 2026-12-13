@@ -1,0 +1,730 @@
+{
+  "description": "Cumulative learner file inventory. Hashes pin file bytes; Git HEAD identifies the revision containing this map. No live delivery claim.",
+  "original_downloads": [
+    {
+      "module": 2,
+      "lesson": 2,
+      "original_download_name": "Tenant-inventory.txt",
+      "repo_path": "modules/02/lessons/02-tenant-inventory/resources/01-Tenant-inventory.txt",
+      "sha256": "f60ccd6709e84da2c274b801f0a6f0f740fd34e461621a5baf98ff5bb783e167",
+      "bytes": 3202
+    },
+    {
+      "module": 2,
+      "lesson": 3,
+      "original_download_name": "Lab Access Role Matrix",
+      "repo_path": "modules/02/lessons/03-access-roles/resources/01-Lab-Access-Role-Matrix.txt",
+      "sha256": "fbeabb62292ad248146bef17c10e9a42b944c624837f2ba8961ce9a46d8964a6",
+      "bytes": 3474
+    },
+    {
+      "module": 2,
+      "lesson": 3,
+      "original_download_name": "Access Assignment Verification Checklist",
+      "repo_path": "modules/02/lessons/03-access-roles/resources/02-Access-Assignment-Verification-Checklist.txt",
+      "sha256": "ff2ccb3e00e74784793e641f8ed0c5cd11153d58dc1258306d370cd104d27365",
+      "bytes": 2659
+    },
+    {
+      "module": 2,
+      "lesson": 4,
+      "original_download_name": "Test personas and device scenarios",
+      "repo_path": "modules/02/lessons/04-test-accounts/resources/01-Test-personas-and-device-scenarios.txt",
+      "sha256": "63de2968db3ac9b233712825ef05ea585c77fd415752f33b34cd85e096ad0d43",
+      "bytes": 1801
+    },
+    {
+      "module": 2,
+      "lesson": 5,
+      "original_download_name": "Emergency access verification record",
+      "repo_path": "modules/02/lessons/05-emergency-access/resources/01-Emergency-access-verification-record.txt",
+      "sha256": "f966b18789a15a9c0693685355e2bf7d7b9d13d1af5cb740f93ef9354b636e30",
+      "bytes": 2029
+    },
+    {
+      "module": 2,
+      "lesson": 6,
+      "original_download_name": "Tenant lab plan and access matrix",
+      "repo_path": "modules/02/lessons/06-guided-build-tenant-and-test-plan/resources/01-Tenant-lab-plan-and-access-matrix.txt",
+      "sha256": "61b90cb9797fbf27f0df8c3e107cb7e73c4033aac89d0656b1cffcfe98fb21c1",
+      "bytes": 5048
+    },
+    {
+      "module": 2,
+      "lesson": 7,
+      "original_download_name": "Tenant Plan Challenge Review Worksheet",
+      "repo_path": "modules/02/lessons/07-challenge-and-review-tenant-and-test-plan/resources/01-Tenant-Plan-Challenge-Review-Worksheet.txt",
+      "sha256": "b5827fd43bd3824a80778cbb9528043fcd4637428c5b70c6529723167ca0e0f1",
+      "bytes": 3889
+    },
+    {
+      "module": 2,
+      "lesson": 7,
+      "original_download_name": "Changed-Assumption Review Checklist",
+      "repo_path": "modules/02/lessons/07-challenge-and-review-tenant-and-test-plan/resources/02-Changed-Assumption-Review-Checklist.txt",
+      "sha256": "b030c39df614fbf12b884521025d9c9376ab59fd625ca4c8a286864290eaa20b",
+      "bytes": 2424
+    },
+    {
+      "module": 3,
+      "lesson": 8,
+      "original_download_name": "Lifecycle request and observation worksheet",
+      "repo_path": "modules/03/lessons/08-user-lifecycle/resources/01-Lifecycle-request-and-observation-worksheet.txt",
+      "sha256": "1f7eaa449b85a6e5bfcbda77d16292a1d0367a5e54ea1a399fd0158a8cd3a100",
+      "bytes": 1965
+    },
+    {
+      "module": 3,
+      "lesson": 9,
+      "original_download_name": "Lab group rules",
+      "repo_path": "modules/03/lessons/09-groups/resources/01-Lab-group-rules.txt",
+      "sha256": "ff2cd044675248493f7a03ce112299c015d8facf6a8b0de3b0ee244e287c5e13",
+      "bytes": 2091
+    },
+    {
+      "module": 3,
+      "lesson": 10,
+      "original_download_name": "Standard-user authentication and recovery worksheet",
+      "repo_path": "modules/03/lessons/10-authentication-methods/resources/01-Standard-user-authentication-and-recovery-worksheet.txt",
+      "sha256": "05b5345493041dfbc24b91996d56b5cd588f0d46426c0d8bc0c7ce94427061ac",
+      "bytes": 1353
+    },
+    {
+      "module": 3,
+      "lesson": 11,
+      "original_download_name": "Sign-in evidence worksheet",
+      "repo_path": "modules/03/lessons/11-sign-in-evidence/resources/01-Sign-in-evidence-worksheet.txt",
+      "sha256": "b2af96c89d020b90ef0f9f0ff95b6ec40b7662507c44a4a2e6cfc578927089a3",
+      "bytes": 3859
+    },
+    {
+      "module": 3,
+      "lesson": 11,
+      "original_download_name": "Controlled sign-in test checklist",
+      "repo_path": "modules/03/lessons/11-sign-in-evidence/resources/02-Controlled-sign-in-test-checklist.txt",
+      "sha256": "df2222851f8a4977b45566cfaf9e7c8ed16c8ef1f72b8275964cb690052491b2",
+      "bytes": 2828
+    },
+    {
+      "module": 3,
+      "lesson": 12,
+      "original_download_name": "lifecycle-evidence.txt",
+      "repo_path": "modules/03/lessons/12-guided-build-identity-lifecycle-and-authentication/resources/01-lifecycle-evidence.txt",
+      "sha256": "8a723c427b2fddbf3b9a9d7b20087f8b624925490f136323c0f922318ee8d4f2",
+      "bytes": 2490
+    },
+    {
+      "module": 3,
+      "lesson": 13,
+      "original_download_name": "Lifecycle sign-in correction worksheet",
+      "repo_path": "modules/03/lessons/13-challenge-and-review-identity-lifecycle-and-authentication/resources/01-Lifecycle-sign-in-correction-worksheet.txt",
+      "sha256": "8c4bded949c586c660af00d6395dff1113fca3feb3601512a497394115269b17",
+      "bytes": 2037
+    },
+    {
+      "module": 4,
+      "lesson": 14,
+      "original_download_name": "Policy-scope worksheet",
+      "repo_path": "modules/04/lessons/14-policy-scope/resources/01-Policy-scope-worksheet.txt",
+      "sha256": "0dc6ff4a0f1ab489ca54d96c0a91716e272435a24613cd0e293bb5aeb609fdc8",
+      "bytes": 2951
+    },
+    {
+      "module": 4,
+      "lesson": 15,
+      "original_download_name": "Report-only interpretation practice",
+      "repo_path": "modules/04/lessons/15-report-only-evaluation/resources/01-Report-only-interpretation-practice.txt",
+      "sha256": "69d035965d11640a34072efd63283b93df9247be8be51bbc9eafeeb7397fad31",
+      "bytes": 3111
+    },
+    {
+      "module": 4,
+      "lesson": 16,
+      "original_download_name": "emergency-exclusion-check.txt",
+      "repo_path": "modules/04/lessons/16-exclusions/resources/01-emergency-exclusion-check.txt",
+      "sha256": "b4fc5a380416823b099f1307eaed52b60a64331417063e8960bec18991e3be06",
+      "bytes": 2876
+    },
+    {
+      "module": 4,
+      "lesson": 17,
+      "original_download_name": "Policy overlap example and event record",
+      "repo_path": "modules/04/lessons/17-policy-conflicts/resources/01-Policy-overlap-example-and-event-record.txt",
+      "sha256": "a7ffc80373ac217b1bce25fc21415c1e0170366d614ab8b68e6bbf5ed220511f",
+      "bytes": 2157
+    },
+    {
+      "module": 4,
+      "lesson": 18,
+      "original_download_name": "Conditional Access pilot evidence worksheet",
+      "repo_path": "modules/04/lessons/18-guided-build-conditional-access-design/resources/01-Conditional-Access-pilot-evidence-worksheet.txt",
+      "sha256": "1dfa2ab5421df757aebc36b3fd00e7c49e22286da78122e32c914c0522aee4b7",
+      "bytes": 2253
+    },
+    {
+      "module": 4,
+      "lesson": 19,
+      "original_download_name": "Conditional Access negative-test review",
+      "repo_path": "modules/04/lessons/19-challenge-and-review-conditional-access-design/resources/01-Conditional-Access-negative-test-review.txt",
+      "sha256": "fd80f8de10a16ea5fff6b6363cb2fb65876bcef258efc42a25af57cca6dbc4cc",
+      "bytes": 1816
+    },
+    {
+      "module": 5,
+      "lesson": 20,
+      "original_download_name": "enrollment-route-selection.txt",
+      "repo_path": "modules/05/lessons/20-enrollment-methods/resources/01-enrollment-route-selection.txt",
+      "sha256": "b7b50babacb3f5b7e5f47d1538eb250b128c2f4f02e3e52db84b8dc5e35e27a9",
+      "bytes": 2408
+    },
+    {
+      "module": 5,
+      "lesson": 21,
+      "original_download_name": "Ownership-lab-worksheet.txt",
+      "repo_path": "modules/05/lessons/21-ownership/resources/01-Ownership-lab-worksheet.txt",
+      "sha256": "c563a747f063462a83c9b5839b3472e2a383bee39fcc39f0c0c14f700bd9887b",
+      "bytes": 3675
+    },
+    {
+      "module": 5,
+      "lesson": 22,
+      "original_download_name": "Pilot configuration profile record",
+      "repo_path": "modules/05/lessons/22-profiles/resources/01-Pilot-configuration-profile-record.txt",
+      "sha256": "10a2d1d382961cca5e9209f94586665b99e837b0e29b92c551e78393e35640a1",
+      "bytes": 1263
+    },
+    {
+      "module": 5,
+      "lesson": 23,
+      "original_download_name": "Single-device assignment diagnostic record",
+      "repo_path": "modules/05/lessons/23-enrollment-diagnostics/resources/01-Single-device-assignment-diagnostic-record.txt",
+      "sha256": "eebb232e137cfd1e0226e748f2eb929fd4c207d9cf61d81230bd46968f0edefb",
+      "bytes": 1741
+    },
+    {
+      "module": 5,
+      "lesson": 24,
+      "original_download_name": "Targeted device build record",
+      "repo_path": "modules/05/lessons/24-guided-build-device-enrollment-and-ownership/resources/01-Targeted-device-build-record.txt",
+      "sha256": "86ec4eae6e7494533c0d1c24ed44d78730ccaa1a5f8e4e3e4264af85e484babc",
+      "bytes": 1459
+    },
+    {
+      "module": 5,
+      "lesson": 25,
+      "original_download_name": "Targeting repair evidence worksheet",
+      "repo_path": "modules/05/lessons/25-challenge-and-review-device-enrollment-and-ownership/resources/01-Targeting-repair-evidence-worksheet.txt",
+      "sha256": "da10819c31e7b7aafd3bddcad3795832d19d408f8a308e526523d6450ca16b6c",
+      "bytes": 2024
+    },
+    {
+      "module": 6,
+      "lesson": 26,
+      "original_download_name": "Secure Boot compliance rule record",
+      "repo_path": "modules/06/lessons/26-compliance-rules/resources/01-Secure-Boot-compliance-rule-record.txt",
+      "sha256": "cc4b82fc87517e369cc0a7617a2519450cd3b4d3a1ba831d8d0af6077b3c9c0a",
+      "bytes": 2289
+    },
+    {
+      "module": 6,
+      "lesson": 27,
+      "original_download_name": "Windows firewall remediation.txt",
+      "repo_path": "modules/06/lessons/27-grace-and-remediation/resources/01-Windows-firewall-remediation.txt",
+      "sha256": "6848a89ce7309d5fd40928e70c471ce8a8df8214ba9ed67b130ba70f208d1d8a",
+      "bytes": 1636
+    },
+    {
+      "module": 6,
+      "lesson": 28,
+      "original_download_name": "Application protection and device compliance comparison worksheet",
+      "repo_path": "modules/06/lessons/28-application-protection/resources/01-Application-protection-and-device-compliance-comparison-worksheet.txt",
+      "sha256": "65607d96b1ba5bfa0c4f9893f8720f76590d27a7a8dca225374abe465bf1f272",
+      "bytes": 1718
+    },
+    {
+      "module": 6,
+      "lesson": 28,
+      "original_download_name": "Protection-boundary verification checklist",
+      "repo_path": "modules/06/lessons/28-application-protection/resources/02-Protection-boundary-verification-checklist.txt",
+      "sha256": "d884b57531fda80496b3312e8ec4f43b5e96b7d18af8ceb23b5a29e8e82bc4a2",
+      "bytes": 1775
+    },
+    {
+      "module": 6,
+      "lesson": 29,
+      "original_download_name": "Pilot compliance-access record",
+      "repo_path": "modules/06/lessons/29-access-integration/resources/01-Pilot-compliance-access-record.txt",
+      "sha256": "141c1e5abc4981e23dd9e472bc5744b06d02415d7215b4e61119e9335ab919bf",
+      "bytes": 1915
+    },
+    {
+      "module": 6,
+      "lesson": 30,
+      "original_download_name": "Controlled compliance access test record",
+      "repo_path": "modules/06/lessons/30-guided-build-compliance-and-application-protection/resources/01-Controlled-compliance-access-test-record.txt",
+      "sha256": "61179fa927b961929fbf5692dcdebcaab399d345797974920fbcdb0aa03bbd91",
+      "bytes": 2441
+    },
+    {
+      "module": 6,
+      "lesson": 31,
+      "original_download_name": "Compliance remediation comparison",
+      "repo_path": "modules/06/lessons/31-challenge-and-review-compliance-and-application-protection/resources/01-Compliance-remediation-comparison.txt",
+      "sha256": "f59281612492d91289ff8fa775d4820e8adfcd7d45f99f803e665a09c17daa3f",
+      "bytes": 1855
+    },
+    {
+      "module": 7,
+      "lesson": 32,
+      "original_download_name": "Test app assignment record",
+      "repo_path": "modules/07/lessons/32-application-deployment/resources/01-Test-app-assignment-record.txt",
+      "sha256": "bc864b51a502a6f1afc8509427d53599f9b56652e308db0237e5b3eec2846b6d",
+      "bytes": 1036
+    },
+    {
+      "module": 7,
+      "lesson": 33,
+      "original_download_name": "pilot-update-record",
+      "repo_path": "modules/07/lessons/33-update-strategy/resources/01-pilot-update-record.txt",
+      "sha256": "8a5946fb56344d4ab0b13f9aa563b370da1664c2c5d0a12e97f4557dce424281",
+      "bytes": 1654
+    },
+    {
+      "module": 7,
+      "lesson": 33,
+      "original_download_name": "pilot-update-simulated-example",
+      "repo_path": "modules/07/lessons/33-update-strategy/resources/02-pilot-update-simulated-example.txt",
+      "sha256": "a8a8007c2b8cde4dcbd64198ea9622b0d7011699702df1292cbf66cb49fd9751",
+      "bytes": 1008
+    },
+    {
+      "module": 7,
+      "lesson": 34,
+      "original_download_name": "Lab report-state worksheet",
+      "repo_path": "modules/07/lessons/34-reporting/resources/01-Lab-report-state-worksheet.txt",
+      "sha256": "6718d3623ac9b825afb01d6a5f145f9987f345c17487d6dfbcc8a0e73a5ee685",
+      "bytes": 1586
+    },
+    {
+      "module": 7,
+      "lesson": 35,
+      "original_download_name": "practice-evidence-raw.csv",
+      "repo_path": "modules/07/lessons/35-data-handling/resources/01-practice-evidence-raw.csv",
+      "sha256": "37fd4d256ecfacf0efc52e34171dbeff0c77a1900f1854dd2a5caf34811456ec",
+      "bytes": 681
+    },
+    {
+      "module": 7,
+      "lesson": 35,
+      "original_download_name": "shareable-evidence.csv",
+      "repo_path": "modules/07/lessons/35-data-handling/resources/02-shareable-evidence.csv",
+      "sha256": "0512db1cc3a9b04443025b533e15e991a82f462adfd19950967f91dca0df9a51",
+      "bytes": 432
+    },
+    {
+      "module": 7,
+      "lesson": 35,
+      "original_download_name": "evidence-manifest.txt",
+      "repo_path": "modules/07/lessons/35-data-handling/resources/03-evidence-manifest.txt",
+      "sha256": "5a9a0c46269d66bc086b901fa541fdaf8c624930fc43c0716a4a485f6575991c",
+      "bytes": 993
+    },
+    {
+      "module": 7,
+      "lesson": 35,
+      "original_download_name": "evidence-review-checklist.txt",
+      "repo_path": "modules/07/lessons/35-data-handling/resources/04-evidence-review-checklist.txt",
+      "sha256": "fadc7e46e5802f0740b854053ef8b2e12cb09a594d05703cd780e7399fd33679",
+      "bytes": 1095
+    },
+    {
+      "module": 7,
+      "lesson": 36,
+      "original_download_name": "Lab Status App package files",
+      "repo_path": "modules/07/lessons/36-guided-build-apps-updates-and-reporting/resources/01-Lab-Status-App-package-files.txt",
+      "sha256": "3712f8d9a4e76ca8c53dc4c62d4870d28124dd741edcb82a047f03033b999df8",
+      "bytes": 1293
+    },
+    {
+      "module": 7,
+      "lesson": 36,
+      "original_download_name": "App assignment investigation record",
+      "repo_path": "modules/07/lessons/36-guided-build-apps-updates-and-reporting/resources/02-App-assignment-investigation-record.txt",
+      "sha256": "be74161f33757f31034cc153ade5ee70c339407824d8af16e9779aba761e9bc7",
+      "bytes": 1726
+    },
+    {
+      "module": 7,
+      "lesson": 37,
+      "original_download_name": "App report and device reconciliation",
+      "repo_path": "modules/07/lessons/37-challenge-and-review-apps-updates-and-reporting/resources/01-App-report-and-device-reconciliation.txt",
+      "sha256": "c69c58e2bdc137939fdd007e49bf5ef9919371895d86301e5b079449343c944f",
+      "bytes": 2102
+    },
+    {
+      "module": 8,
+      "lesson": 38,
+      "original_download_name": "Staged rollout gate worksheet",
+      "repo_path": "modules/08/lessons/38-staged-rollout/resources/01-Staged-rollout-gate-worksheet.txt",
+      "sha256": "dea37f8a1dd7ffa72fa9f21dda7e56b2b317ba39b63030ee1ec5685a3948a2f1",
+      "bytes": 5770
+    },
+    {
+      "module": 8,
+      "lesson": 38,
+      "original_download_name": "Acceptance gate review checklist",
+      "repo_path": "modules/08/lessons/38-staged-rollout/resources/02-Acceptance-gate-review-checklist.txt",
+      "sha256": "a90238600e9e1470c996cbf514405a391cd60767819beb36029c5fee96e33101",
+      "bytes": 1974
+    },
+    {
+      "module": 8,
+      "lesson": 39,
+      "original_download_name": "Controlled assignment rollback record",
+      "repo_path": "modules/08/lessons/39-rollback/resources/01-Controlled-assignment-rollback-record.txt",
+      "sha256": "1d127f3bde75b93bcf2365013ce792cd1c9a244235209a84556b078961c1b2ad",
+      "bytes": 1877
+    },
+    {
+      "module": 8,
+      "lesson": 40,
+      "original_download_name": "Emergency access exercise record",
+      "repo_path": "modules/08/lessons/40-emergency-exercise/resources/01-Emergency-access-exercise-record.txt",
+      "sha256": "0987f4ccbaed0ed2335f80b0ea7f6ebf995643f4c5fa687de7d31be264d7ac11",
+      "bytes": 1986
+    },
+    {
+      "module": 8,
+      "lesson": 41,
+      "original_download_name": "Lab change record",
+      "repo_path": "modules/08/lessons/41-audit-record/resources/01-Lab-change-record.txt",
+      "sha256": "a2867b2a7d4b645a56022bccae979553867d393f9f1a36a0c3a8d9955ac0b2f2",
+      "bytes": 2349
+    },
+    {
+      "module": 8,
+      "lesson": 42,
+      "original_download_name": "safe-change-lab.txt",
+      "repo_path": "modules/08/lessons/42-guided-build-safe-changes-and-recovery/resources/01-safe-change-lab.txt",
+      "sha256": "81135ced0d80a364434749a38fb5a57944b42eb72ea5136096e1b5b36cc91732",
+      "bytes": 2676
+    },
+    {
+      "module": 8,
+      "lesson": 43,
+      "original_download_name": "Recovery-route review",
+      "repo_path": "modules/08/lessons/43-challenge-and-review-safe-changes-and-recovery/resources/01-Recovery-route-review.txt",
+      "sha256": "3c9bad5e0c3c687cb0f662d2a8aa5bdd8a6772081a9c8923bbe44ac35f900551",
+      "bytes": 2867
+    },
+    {
+      "module": 9,
+      "lesson": 44,
+      "original_download_name": "Scenario matrix starter",
+      "repo_path": "modules/09/lessons/44-scenario-matrix/resources/01-Scenario-matrix-starter.txt",
+      "sha256": "f49b3db173b4189450973f86716465c23b4f0d0c7a07f5263bb867dfc3285dad",
+      "bytes": 1647
+    },
+    {
+      "module": 9,
+      "lesson": 45,
+      "original_download_name": "Lifecycle review worksheet",
+      "repo_path": "modules/09/lessons/45-lifecycle-review/resources/01-Lifecycle-review-worksheet.txt",
+      "sha256": "46d212555ac2fa8c8f77522343a39059ac252623981f2a973c1d7c1b320e0560",
+      "bytes": 1292
+    },
+    {
+      "module": 9,
+      "lesson": 46,
+      "original_download_name": "Lab operating guide template",
+      "repo_path": "modules/09/lessons/46-handover/resources/01-Lab-operating-guide-template.txt",
+      "sha256": "e9fa41c5dde9e75c220bbc22927be5497d200aebfa388b720de8e02d7d016d03",
+      "bytes": 5894
+    },
+    {
+      "module": 9,
+      "lesson": 47,
+      "original_download_name": "decision-review-template.txt",
+      "repo_path": "modules/09/lessons/47-decision-review/resources/01-decision-review-template.txt",
+      "sha256": "2d2941a32a5e1ee97c4c6b90abed51d3c4dcd12cb15ac9108e0c7a90c562786c",
+      "bytes": 3046
+    },
+    {
+      "module": 9,
+      "lesson": 48,
+      "original_download_name": "start-here-template",
+      "repo_path": "modules/09/lessons/48-guided-build-capstone-access-proof/resources/01-start-here-template.txt",
+      "sha256": "dddad7fdbaea465c1892c9524bf961aebed8772a9203e2787e6d7b3651713792",
+      "bytes": 1662
+    },
+    {
+      "module": 9,
+      "lesson": 48,
+      "original_download_name": "capstone-record-templates",
+      "repo_path": "modules/09/lessons/48-guided-build-capstone-access-proof/resources/02-capstone-record-templates.txt",
+      "sha256": "6456bd80f4e4a9c8915fd6d01aeb8ccc0b85b548f0ee39a420b6864553cb61ab",
+      "bytes": 3277
+    },
+    {
+      "module": 9,
+      "lesson": 49,
+      "original_download_name": "Capstone claim-review worksheet",
+      "repo_path": "modules/09/lessons/49-challenge-and-review-capstone-access-proof/resources/01-Capstone-claim-review-worksheet.txt",
+      "sha256": "27bf75a3d0a264befed85a5a535a1f7cade7d5da6291ea527a543164b0adbf15",
+      "bytes": 1368
+    },
+    {
+      "module": 9,
+      "lesson": 49,
+      "original_download_name": "Eight-check capstone reviewer sheet",
+      "repo_path": "modules/09/lessons/49-challenge-and-review-capstone-access-proof/resources/02-Eight-check-capstone-reviewer-sheet.txt",
+      "sha256": "8fa2dd8122ec94acf67d084109e2889ac9c8ef5c3afde70cbe05bb8b6f2f998c",
+      "bytes": 1903
+    }
+  ],
+  "replacements": [],
+  "offline_companions": [
+    {
+      "directory": "labs/access-proof",
+      "lessons": [
+        6,
+        12,
+        18,
+        24,
+        30,
+        36,
+        42,
+        44,
+        48,
+        49
+      ],
+      "status": "GIT_ONLY_OFFLINE_COMPANION_NOT_A_DELIVERED_DOWNLOAD",
+      "files": [
+        {
+          "path": "labs/access-proof/README.md",
+          "sha256": "fdae3cce7b20a107fa9f810f626f80294e7ca82268afac328924c8fee44895d8",
+          "bytes": 10233
+        },
+        {
+          "path": "labs/access-proof/access_lab.py",
+          "sha256": "182a0dd937fae7459121ff7dbbb3ba492f49172d3c42403ff89d8b18e07891b2",
+          "bytes": 3692
+        },
+        {
+          "path": "labs/access-proof/cases.json",
+          "sha256": "3e6b92da4107615c63f944ae56cd6f417d822c5bd016c792b93743ce081d064b",
+          "bytes": 7242
+        },
+        {
+          "path": "labs/access-proof/test_access_lab.py",
+          "sha256": "8a7a3c7eeabd0ea3caff61843565d4690a2eeda6166716c15be2624632edfccf",
+          "bytes": 3970
+        }
+      ]
+    },
+    {
+      "directory": "labs/app-report-reconciliation",
+      "lessons": [
+        36,
+        37
+      ],
+      "status": "GIT_ONLY_OFFLINE_COMPANION_NOT_A_DELIVERED_DOWNLOAD",
+      "files": [
+        {
+          "path": "labs/app-report-reconciliation/README.md",
+          "sha256": "0812cd642d7a2f872fb0c42b884e3cd1ebd53ddeb859d99efd3bc26edb096a56",
+          "bytes": 7294
+        },
+        {
+          "path": "labs/app-report-reconciliation/reconcile.py",
+          "sha256": "a2c4902212ee578e10a71903e98f83b338cd8f3487c592553d63ce560a32ae1f",
+          "bytes": 3128
+        },
+        {
+          "path": "labs/app-report-reconciliation/seeded-evidence.json",
+          "sha256": "0c506b7f1bc955bb89b885393f2b3bba81ddee1b139c86995d049debe36cd158",
+          "bytes": 3021
+        },
+        {
+          "path": "labs/app-report-reconciliation/test_reconcile.py",
+          "sha256": "1dbc0cca0a6c3ca34bc96087957e750f466f105e61935b4da5fb099f676bbde5",
+          "bytes": 3764
+        }
+      ]
+    },
+    {
+      "directory": "labs/quality-update-evidence",
+      "lessons": [
+        33
+      ],
+      "status": "GIT_ONLY_OFFLINE_COMPANION_NOT_A_DELIVERED_DOWNLOAD",
+      "files": [
+        {
+          "path": "labs/quality-update-evidence/README.md",
+          "sha256": "c195ab56ea15ff6c9ad5fadf5fc1e70e56d7d2c49c94b2b40777ef1971b084d8",
+          "bytes": 11441
+        },
+        {
+          "path": "labs/quality-update-evidence/decide.py",
+          "sha256": "4562a4f5c0c43fce2de51d0ec4c220e2b40a2474c0613c85549a90df866e06b8",
+          "bytes": 7501
+        },
+        {
+          "path": "labs/quality-update-evidence/seeded-snapshots.json",
+          "sha256": "551b6dd591d1708ba1be6761023ebd5c4b87ff1b3f4af6a48984ee61ce29f081",
+          "bytes": 21193
+        },
+        {
+          "path": "labs/quality-update-evidence/test_decide.py",
+          "sha256": "bb4d026c115a2f8acb044716bee485dd76e832f7d25541518d87b448e60aa62c",
+          "bytes": 6121
+        }
+      ]
+    },
+    {
+      "directory": "labs/change-evidence-review",
+      "lessons": [
+        38,
+        39,
+        40
+      ],
+      "status": "GIT_ONLY_OFFLINE_COMPANION_NOT_A_DELIVERED_DOWNLOAD",
+      "files": [
+        {
+          "path": "labs/change-evidence-review/README.md",
+          "sha256": "b4f21dc41be0f0f871b7e4d160dcbd9fae769dccb5ca323eb594321922642b40",
+          "bytes": 2919
+        },
+        {
+          "path": "labs/change-evidence-review/decisions-solution.csv",
+          "sha256": "60a44b6bcfe1a4d32d9dc1bf5583cd6c7fbf04e7a08c7f8adaa1335f17299e0b",
+          "bytes": 752
+        },
+        {
+          "path": "labs/change-evidence-review/decisions-starter.csv",
+          "sha256": "3c67f9bf571a9887110e0736be25e675b26eff213096e35f59e52575ade8d89b",
+          "bytes": 290
+        },
+        {
+          "path": "labs/change-evidence-review/evidence-packet.md",
+          "sha256": "a60479d3e7079560b2b636fedb0a121340121679cf378eab1cb65f525656018c",
+          "bytes": 7999
+        },
+        {
+          "path": "labs/change-evidence-review/solution.md",
+          "sha256": "a01e271543bc2b2a5dcc0d7f105d6b9e3ec5976255d32d5f00915e01ac47c3b6",
+          "bytes": 8182
+        },
+        {
+          "path": "labs/change-evidence-review/starter.md",
+          "sha256": "3f04f12dd21984c8b35ae96b4ffbfbea80669b6b1f26c1c9f0637c2f18cef5c5",
+          "bytes": 2741
+        },
+        {
+          "path": "labs/change-evidence-review/test_materials.py",
+          "sha256": "1eb5133dd398b5f688b67ec8d2f9cde0963291c652b30130fb1a3966fc3fced4",
+          "bytes": 5163
+        }
+      ]
+    },
+    {
+      "directory": "labs/capstone-handover",
+      "lessons": [
+        44,
+        45,
+        46,
+        47,
+        48,
+        49
+      ],
+      "status": "GIT_ONLY_OFFLINE_COMPANION_NOT_A_DELIVERED_DOWNLOAD",
+      "files": [
+        {
+          "path": "labs/capstone-handover/Capstone-access-proof/01-tenant-plan/plan.md",
+          "bytes": 2016,
+          "sha256": "40856ac0b38a14de64029bed220451891bb516486ea44ac13aab74fe0787df53"
+        },
+        {
+          "path": "labs/capstone-handover/Capstone-access-proof/02-identity/lifecycle.md",
+          "bytes": 1605,
+          "sha256": "8482ebbf2fd33348ffbc872dd0c700e3d2b05c1455331ca5f265e8bb4d8213a8"
+        },
+        {
+          "path": "labs/capstone-handover/Capstone-access-proof/03-conditional-access/configuration.md",
+          "bytes": 1361,
+          "sha256": "c1b8cc1803bfa33bcd123a1e9beb2ee63743c5e60710e0f6409c0fdd78bc787a"
+        },
+        {
+          "path": "labs/capstone-handover/Capstone-access-proof/04-devices/inventory.md",
+          "bytes": 517,
+          "sha256": "d446ae6af31e3038a935dce419d655dcea4e7ce4dd4f2faede690fe08b5a451c"
+        },
+        {
+          "path": "labs/capstone-handover/Capstone-access-proof/05-compliance/compliance.md",
+          "bytes": 659,
+          "sha256": "1a4a7d34403bd579138ba91cd330e3dd9e457a58eb739b1b1e5c1451e8328fdc"
+        },
+        {
+          "path": "labs/capstone-handover/Capstone-access-proof/06-apps-and-reports/targets.md",
+          "bytes": 758,
+          "sha256": "f4bf2318552512fca4805ba433317a09b9170b20f72c1bc6a8ad4b29760ef074"
+        },
+        {
+          "path": "labs/capstone-handover/Capstone-access-proof/07-safe-changes/recovery.md",
+          "bytes": 1008,
+          "sha256": "e7407b4c21891cbf016941c024e16bd59197e8049515435acc5b25fc5dc4fee5"
+        },
+        {
+          "path": "labs/capstone-handover/Capstone-access-proof/08-handover/evidence-index.csv",
+          "bytes": 694,
+          "sha256": "7fdc6fef8bfd6feb87a9c6141dcf24543e30a6e3e45ac1a803a32b5c9b419599"
+        },
+        {
+          "path": "labs/capstone-handover/Capstone-access-proof/08-handover/initial-matrix.csv",
+          "bytes": 301,
+          "sha256": "a225100b727356601117b09352b9e6e84d7a66869d06d659378c6a885587095b"
+        },
+        {
+          "path": "labs/capstone-handover/Capstone-access-proof/08-handover/operating-guide.md",
+          "bytes": 2120,
+          "sha256": "eb7cc8b164bcdf08862f557d31f1885b1c37b51d5d2790ffca5b41fa1ce973b6"
+        },
+        {
+          "path": "labs/capstone-handover/Capstone-access-proof/START-HERE.md",
+          "bytes": 1633,
+          "sha256": "6ec62638975d0ba7f2338792429fad856b372da61cc3849445ec7cc5391902da"
+        },
+        {
+          "path": "labs/capstone-handover/Capstone-access-proof/evidence-redacted/initial.json",
+          "bytes": 1756,
+          "sha256": "336c9e657418df20a8974bdc8ebc0782a5145dc400e2fd1e57e68e4e494a9bf4"
+        },
+        {
+          "path": "labs/capstone-handover/Capstone-access-proof/evidence-redacted/supplement.json",
+          "bytes": 968,
+          "sha256": "bed73868b8f15f11849abc4dc315409a41b0bbbc4b3d9db1d0aabf9e20ec2b4f"
+        },
+        {
+          "path": "labs/capstone-handover/README.md",
+          "bytes": 1930,
+          "sha256": "30fa7bd9d227742f29af8b2343ea8ed0fbbb4cc497da2dbdb3aa764abd13195a"
+        },
+        {
+          "path": "labs/capstone-handover/solution.md",
+          "bytes": 6548,
+          "sha256": "de2a32a81102fd08636c6a8c93e0f15084757aef912eb29540d2eb3058688afd"
+        },
+        {
+          "path": "labs/capstone-handover/starter.md",
+          "bytes": 1913,
+          "sha256": "430d044a95a46fed2f99bf6dc1ed5406ebad58e7ed45e3e23d57a004ec7e6ccc"
+        },
+        {
+          "path": "labs/capstone-handover/test_packet.py",
+          "bytes": 3532,
+          "sha256": "96d9e7f49fc0a4a433999bc3fe1f3e0d99e099fbe241ab74d655454bce980fe3"
+        }
+      ]
+    }
+  ]
+}

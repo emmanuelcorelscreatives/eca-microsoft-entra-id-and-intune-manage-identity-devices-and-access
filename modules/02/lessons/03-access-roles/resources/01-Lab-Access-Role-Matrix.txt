@@ -1,0 +1,75 @@
+Microsoft Entra ID and Intune: Manage Identity, Devices and Access — Lesson 3: Access roles
+Resource: Lab Access Role Matrix
+Purpose: Document each administrative responsibility, its named operator, required permissions, scope, verification result, and exceptions.
+
+Workbook name: Lab-Access-Matrix.xlsx
+Worksheet: Access Matrix
+
+Columns:
+1. Responsibility
+2. Named operator
+3. Required tasks
+4. Selected role
+5. Assignment method
+6. Administrative scope
+7. Resource scope
+8. Scope tag
+9. Expected allowed action
+10. Expected denied action
+11. Exception or dependency
+12. Exception owner
+13. Review condition
+14. Verification location
+15. Verification status
+
+Example rows:
+
+Responsibility: Identity administration
+Named operator: identity.operator@contoso.onmicrosoft.com
+Required tasks: Manage controlled lab identities, groups, licenses, and supported password resets
+Selected role: User Administrator
+Assignment method: Direct Microsoft Entra role assignment
+Administrative scope: Directory
+Resource scope: Training tenant
+Scope tag: Not applicable
+Expected allowed action: Manage the lab identities supported by User Administrator
+Expected denied action: Assign administrative roles, manage multifactor authentication policy, or manage Intune profiles
+Exception or dependency: Direct assignment used for the controlled lab
+Exception owner: Lab owner
+Review condition: Replace with the approved scalable assignment model before expansion
+Verification location: Entra ID > Users > identity operator > Assigned roles
+Verification status: Pending
+
+Responsibility: Device administration
+Named operator: device.operator@contoso.onmicrosoft.com
+Required tasks: Manage lab enrollment, configuration, and compliance objects
+Selected role: Policy and Profile Manager
+Assignment method: Intune role assignment through Intune-Lab-Device-Operators
+Administrative scope: Intune-Lab-Device-Operators
+Resource scope: Lab-Managed-Devices
+Scope tag: Lab
+Expected allowed action: Manage supported policy, profile, and enrollment objects for the lab scope
+Expected denied action: Assign Microsoft Entra administrative roles or administer unrelated devices
+Exception or dependency: Use Default only if the Lab scope tag is unavailable
+Exception owner: Lab owner
+Review condition: Create or select a dedicated lab tag before non-lab objects enter the tenant
+Verification location: Intune > Tenant administration > Roles > Admin permissions
+Verification status: Pending
+
+Responsibility: Reporting
+Named operator: reports.operator@contoso.onmicrosoft.com
+Required tasks: Read Microsoft Entra sign-in and audit evidence and scoped Intune status evidence
+Selected role: Reports Reader plus Read Only Operator
+Assignment method: Direct Reports Reader assignment and Intune-Lab-Report-Readers group assignment
+Administrative scope: Directory reporting and Intune-Lab-Report-Readers
+Resource scope: Lab-Managed-Devices
+Scope tag: Lab
+Expected allowed action: Read supported identity logs and scoped Intune information
+Expected denied action: Change identities, policies, profiles, applications, devices, or role assignments
+Exception or dependency: Read Only Operator exposes broader read-only Intune information than one report page
+Exception owner: Lab owner
+Review condition: Reassess if the reporting requirement becomes narrower or the tenant expands
+Verification location: Entra assigned roles and Intune Admin permissions
+Verification status: Pending
+
+Verified course plan date: 2026-11-04

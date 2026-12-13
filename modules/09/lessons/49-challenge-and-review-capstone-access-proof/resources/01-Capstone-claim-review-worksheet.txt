@@ -1,0 +1,7 @@
+Microsoft Entra ID and Intune: Manage Identity, Devices and Access — Lesson 49: Challenge and review: Capstone access proof
+Resource: Capstone claim-review worksheet
+Purpose: Provide a repeatable row format for checking each final access claim and preserving revisions.
+
+Create one row per distinct access claim and test condition. Columns: Claim ID | Test account role | Target application | Target resource | Device and other relevant conditions | Policy name and state at test time | Included scope and relevant exclusions | Fresh-attempt steps | Expected result: Allow or Block | Observed screen response | Observed sign-in status and failure reason | Applicable policy results | Event date and time | Correlation ID and evidence reference | Test operator | Review status: Verified or Open | Original evidence reference | Reason for revision | Retest event reference. Keep the expected and observed fields separate. Enter an observed result only after inspecting the matching attempt. Preserve earlier references when a row is revised. A sign-in record’s Conditional Access tab shows the policy results for that event; report-only evaluation does not itself enforce a block. ([learn.microsoft.com](https://learn.microsoft.com/en-us/entra/identity/monitoring-health/concept-sign-in-log-activity-details?utm_source=openai))
+
+Verified course plan date: 2026-11-04

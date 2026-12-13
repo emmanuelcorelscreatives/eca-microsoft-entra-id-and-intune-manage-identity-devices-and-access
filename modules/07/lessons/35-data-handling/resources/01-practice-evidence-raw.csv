@@ -1,0 +1,9 @@
+Microsoft Entra ID and Intune: Manage Identity, Devices and Access — Lesson 35: Data handling
+Resource: practice-evidence-raw.csv
+Purpose: Fictional practice data for following the Excel removal and export demonstration; not an Intune-generated result.
+
+Scenario,User principal name,Device name,Serial number,Intune device ID,Setting compliance state,Noncompliant setting,Noncompliant policy
+Pilot A,pilot-a@example.com,SAMPLE-DEVICE-A,SAMPLE-SERIAL-A,SAMPLE-ID-A,Noncompliant,Require encryption,Lab compliance baseline
+Pilot B,pilot-b@example.com,SAMPLE-DEVICE-B,SAMPLE-SERIAL-B,SAMPLE-ID-B,Error,Require encryption,Lab compliance baseline
+
+Verified course plan date: 2026-11-04

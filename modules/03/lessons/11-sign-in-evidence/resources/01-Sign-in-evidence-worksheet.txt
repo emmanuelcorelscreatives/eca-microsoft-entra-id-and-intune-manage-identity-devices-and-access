@@ -1,0 +1,106 @@
+Microsoft Entra ID and Intune: Manage Identity, Devices and Access — Lesson 11: Sign-in evidence
+Resource: Sign-in evidence worksheet
+Purpose: Record controlled test actions and connect each authentication outcome to the correct Microsoft Entra sign-in record.
+
+SIGN-IN EVIDENCE WORKSHEET
+
+Lab tenant: [tenant name]
+Standard test user: [user display name]
+Test username: [username]
+Reporting administrator: [administrator display name]
+Administrator portal time zone: [time zone shown by the administrator’s computer]
+Test target: https://mysignins.microsoft.com
+
+IMPORTANT
+Do not record passwords, one-time verification codes, Authenticator approval numbers, QR codes, recovery codes, or pictures of authentication notifications.
+
+EVENT RECORD
+
+Test label: [S1 / C1 / F1]
+Intended action: [completed authentication / challenge not completed / primary authentication failed]
+Test user: [user]
+Target application: [application]
+Test start time: [date, time, time zone]
+Test end time: [date, time, time zone]
+
+Displayed event date and time: [value]
+User: [value]
+Application: [value]
+Status: [Success or Failure]
+Authentication requirement: [returned value]
+Primary authentication: [method and result]
+Additional verification: [method and result, or not reached]
+Sign-in error code: [value or none]
+Failure reason: [returned value or none]
+Additional details: [returned value or none]
+Request ID: [value]
+Correlation ID: [value]
+Classification: [Successful / Challenged / Failed]
+Evidence note: [brief explanation based on the authentication sequence]
+
+TEST ROWS
+
+S1 – completed authentication
+Start time: [value]
+End time: [value]
+Displayed event time: [value]
+Application: [value]
+Status: [value]
+Authentication requirement: [value]
+Primary authentication: [value]
+Additional verification: [value]
+Error code: [value]
+Failure reason: [value]
+Request ID: [value]
+Correlation ID: [value]
+Classification: Successful
+Evidence note: All authentication steps required by the event were satisfied.
+
+C1 – challenge not completed
+Start time: [value]
+End time: [value]
+Displayed event time: [value]
+Application: [value]
+Status: [value]
+Authentication requirement: [value]
+Primary authentication: [value]
+Additional verification: [value]
+Error code: [value]
+Failure reason: [value]
+Request ID: [value]
+Correlation ID: [value]
+Classification: Challenged
+Evidence note: Primary authentication succeeded, another proof was requested, and the full sequence did not complete successfully.
+
+F1 – primary authentication failed
+Start time: [value]
+End time: [value]
+Displayed event time: [value]
+Application: [value]
+Status: [value]
+Authentication requirement: [value]
+Primary authentication: [value]
+Additional verification: [not reached, if supported by the event]
+Error code: [value]
+Failure reason: [value]
+Request ID: [value]
+Correlation ID: [value]
+Classification: Failed
+Evidence note: Primary authentication failed before a later verification step was successfully reached.
+
+DECISION ROUTINE
+
+1. Record the test label and start time before performing the action.
+2. Open "Entra ID" > "Monitoring & health" > "Sign-in logs".
+3. Use the interactive user sign-ins view.
+4. Filter by the test user and a narrow date range.
+5. Match the user, application, and displayed event time.
+6. Record the Status, Request ID, Correlation ID, and returned error information.
+7. Read Authentication Details in sequence.
+8. Classify the event:
+   - Successful: Every required authentication step was satisfied.
+   - Challenged: Primary authentication succeeded, another proof was requested, and that proof did not complete successfully.
+   - Failed: Primary authentication failed before a later challenge was successfully reached.
+9. If the evidence does not fit the test, inspect another nearby event rather than forcing a classification.
+
+Verified course plan date: 2026-11-04

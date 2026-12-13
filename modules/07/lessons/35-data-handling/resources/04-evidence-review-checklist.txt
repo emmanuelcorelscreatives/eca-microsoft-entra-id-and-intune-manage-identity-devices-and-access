@@ -1,0 +1,16 @@
+Microsoft Entra ID and Intune: Manage Identity, Devices and Access — Lesson 35: Data handling
+Resource: evidence-review-checklist.txt
+Purpose: Final checks to apply to a real lab export before sharing.
+
+[ ] The source report, filters, and generated time are recorded.
+[ ] The unredacted download and working copy are in an access-restricted location.
+[ ] Each shared row has a consistent neutral alias; the source mapping remains restricted.
+[ ] Unneeded user, email, device-name, serial-number, device-ID, and network-address fields are deleted, not hidden.
+[ ] Remaining policy names, setting names, notes, and filenames reveal no confidential values.
+[ ] No passwords, recovery codes, access tokens, or other secrets appear in the shared files.
+[ ] Reported outcomes have not been changed during redaction.
+[ ] The saved CSV has been reopened as text and every line reviewed.
+[ ] The shareable location contains only approved files and has the intended recipients.
+[ ] The manifest identifies how an authorized reviewer can locate the retained source.
+
+Verified course plan date: 2026-11-04

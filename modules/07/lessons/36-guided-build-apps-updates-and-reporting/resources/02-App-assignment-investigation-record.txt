@@ -1,0 +1,34 @@
+Microsoft Entra ID and Intune: Manage Identity, Devices and Access — Lesson 36: Guided build: Apps, updates and reporting
+Resource: App assignment investigation record
+Purpose: Connect assignment, reported status, device evidence, and the detection-rule correction without inventing results or exposing identifiers in the shareable copy.
+
+App: Lab Status App
+Pilot group, shareable label: __________
+Test device, shareable label: __________
+Assignment intent: Required, device-only pilot group
+Package file confirmed before upload: __________
+Install command checked: __________
+Original detection path: C:\ProgramData\LabStatusApp
+Original detection filename: expected.txt
+
+Before correction — observation time: __________
+Device Install status and details, exactly observed: __________
+Managed Apps installation details, exactly observed: __________
+Reported error code, if displayed: __________
+Actual installed.txt presence and contents: __________
+Actual expected.txt presence: __________
+Relevant device-log observation and time, if inspected: __________
+
+Change saved at: __________
+Detection filename after correction: installed.txt
+Other app settings changed: __________
+
+After correction — observation time: __________
+Device Install status and details, exactly observed: __________
+Managed Apps installation details, exactly observed: __________
+Actual installed.txt presence and contents: __________
+Remaining discrepancy or follow-up, if any: __________
+
+Shareable-copy check: Replace sign-in names and full device identifiers consistently; remove unrelated log entries; retain the before-and-after rule values and observation times. Leave any unobserved result blank.
+
+Verified course plan date: 2026-11-04

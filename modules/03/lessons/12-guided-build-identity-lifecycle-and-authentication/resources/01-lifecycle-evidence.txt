@@ -1,0 +1,51 @@
+Microsoft Entra ID and Intune: Manage Identity, Devices and Access — Lesson 12: Guided build: Identity lifecycle and authentication
+Resource: lifecycle-evidence.txt
+Purpose: Record the requested and observed states of one lab persona during onboarding and offboarding, without storing credentials.
+
+Lifecycle request reference: [reference from lab plan]
+Test date and time zone: [actual]
+Persona display name: Alex Rivera
+Actual user principal name: [copy from tenant]
+Planned group or groups: [exact names from request]
+Approved authentication method: [from authentication plan]
+Primary sign-in destination: myaccount.microsoft.com
+Additional requested application and destination, if any: [exact name and address]
+
+ONBOARDING — requested state
+Account: enabled
+Group membership: [requested group or groups]
+Authentication registration: [approved method and any requested recovery method]
+Primary destination: new sign-in allowed
+Additional application, if named: [requested outcome]
+
+ONBOARDING — observed state
+Account created; observed time: [ ]
+Actual user principal name: [ ]
+Account enabled; observed value and time: [ ]
+Group membership; exact group, observed value and time: [ ]
+Security info method or methods listed; observed value and time: [ ]
+Fresh private-session primary destination; actual result and time: [ ]
+Additional verification prompt; appeared or did not appear: [ ]
+Additional application, if tested; actual result and time: [ ]
+Matching interactive sign-in; time, application, status, methods used: [actual values or pending]
+Onboarding request matched? [yes/no/pending]; difference, if any: [ ]
+
+OFFBOARDING — requested state
+Named membership: removed
+Account: disabled
+Sessions: revocation requested
+Primary destination: new sign-in denied
+Additional application, if tested during onboarding: [requested outcome]
+
+OFFBOARDING — observed state
+Named membership removed; observed group, value and time: [ ]
+Account enabled; observed value and time: [ ]
+Revoke sessions action; requested time and actual portal response: [ ]
+Fresh private-session primary destination; actual message, result and time: [ ]
+Additional application, if tested; actual result and time: [ ]
+Matching interactive sign-in; time, application, status, failure reason: [actual values or pending]
+Offboarding request matched? [yes/no/pending]; difference, if any: [ ]
+
+Do not enter passwords, setup codes, approval details, or recovery secrets.
+
+Verified course plan date: 2026-11-04

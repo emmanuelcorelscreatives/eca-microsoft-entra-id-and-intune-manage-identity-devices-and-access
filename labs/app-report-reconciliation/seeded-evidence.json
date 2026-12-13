@@ -1,0 +1,112 @@
+[
+  {
+    "device": "LAB-WIN-01",
+    "assignment": "required-pilot",
+    "payload_present": true,
+    "detection_filename": "expected.txt",
+    "report": "failed",
+    "report_is_current": true,
+    "device_test": "opens",
+    "device_test_is_current": true,
+    "id": "A01-wrong-detection"
+  },
+  {
+    "device": "LAB-WIN-01",
+    "assignment": "required-pilot",
+    "payload_present": true,
+    "detection_filename": "installed.txt",
+    "report": "failed",
+    "report_is_current": false,
+    "device_test": "opens",
+    "device_test_is_current": true,
+    "id": "A02-corrected-stale-report"
+  },
+  {
+    "device": "LAB-WIN-01",
+    "assignment": "required-pilot",
+    "payload_present": true,
+    "detection_filename": "installed.txt",
+    "report": "pending",
+    "report_is_current": true,
+    "device_test": "opens",
+    "device_test_is_current": true,
+    "id": "A03-pending-after-request"
+  },
+  {
+    "device": "LAB-WIN-01",
+    "assignment": "required-pilot",
+    "payload_present": true,
+    "detection_filename": "installed.txt",
+    "report": "installed",
+    "report_is_current": true,
+    "device_test": "opens",
+    "device_test_is_current": true,
+    "id": "A04-consistent-pilot"
+  },
+  {
+    "device": "LAB-WIN-02",
+    "assignment": "outside-pilot",
+    "payload_present": false,
+    "detection_filename": "installed.txt",
+    "report": "pending",
+    "report_is_current": false,
+    "device_test": "not-observed",
+    "device_test_is_current": false,
+    "id": "A05-outside-pilot"
+  },
+  {
+    "device": "LAB-WIN-01",
+    "assignment": "required-pilot",
+    "payload_present": true,
+    "detection_filename": "installed.txt",
+    "report": "failed",
+    "report_is_current": true,
+    "device_test": "opens",
+    "device_test_is_current": true,
+    "id": "A06-current-conflict"
+  },
+  {
+    "device": "LAB-WIN-01",
+    "assignment": "required-pilot",
+    "payload_present": true,
+    "detection_filename": "installed.txt",
+    "report": "installed",
+    "report_is_current": true,
+    "device_test": "fails",
+    "device_test_is_current": true,
+    "id": "A07-functional-failure"
+  },
+  {
+    "device": "LAB-WIN-01",
+    "assignment": "required-pilot",
+    "payload_present": false,
+    "detection_filename": "installed.txt",
+    "report": "failed",
+    "report_is_current": true,
+    "device_test": "not-observed",
+    "device_test_is_current": false,
+    "id": "A08-no-payload"
+  },
+  {
+    "device": "LAB-WIN-01",
+    "assignment": "required-pilot",
+    "payload_present": true,
+    "detection_filename": "installed.txt",
+    "report": "installed",
+    "report_is_current": true,
+    "device_test": "not-observed",
+    "device_test_is_current": false,
+    "id": "A09-test-not-observed"
+  },
+  {
+    "device": "LAB-WIN-01",
+    "assignment": "required-pilot",
+    "payload_present": true,
+    "detection_filename": "installed.txt",
+    "report": "installed",
+    "report_is_current": true,
+    "device_test": "opens",
+    "device_test_is_current": false,
+    "id": "A10-old-functional-test"
+  }
+]

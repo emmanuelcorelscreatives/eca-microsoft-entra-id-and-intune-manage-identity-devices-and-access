@@ -1,0 +1,21 @@
+Microsoft Entra ID and Intune: Manage Identity, Devices and Access — Lesson 26: Compliance rules
+Resource: Secure Boot compliance rule record
+Purpose: Record the pilot boundary, expected states, and observed device evidence without treating an unreported status as a result.
+
+Policy name: Lab Windows Secure Boot pilot
+Platform: Windows 10 and later
+Assigned pilot device group: ____________________
+Intended enrolled Windows device name: ____________________
+Group membership checked: ____________________
+Required setting: Require Secure Boot to be enabled on the device = Require
+Other health settings in this policy: Not configured
+Locally observed Secure Boot State: ____________________
+Expected setting result when a supported, targeted device reports Secure Boot enabled: compliant
+Expected setting result when a supported, targeted device reports Secure Boot disabled: noncompliant
+Policy setting result, if reported: ____________________
+Last contacted, if reported: ____________________
+Comparison of observed local state with reported policy setting result: ____________________
+
+Source notes: Microsoft documents the Windows Secure Boot compliance setting and its Require value. ([learn.microsoft.com](https://learn.microsoft.com/en-us/intune/device-security/compliance/ref-windows-settings)) Microsoft describes the policy wizard’s platform, settings, assignment, and review steps. ([learn.microsoft.com](https://learn.microsoft.com/en-us/intune/device-security/compliance/create-policy?trk=article-ssr-frontend-pulse_little-text-block)) Windows System Information displays Secure Boot State after running msinfo32. ([support.microsoft.com](https://support.microsoft.com/en-gb/servicing/os/secure-boot/2025/06/windows-devices-for-home-users-businesses-and-schools-with-microsoft-managed-updates)) Intune’s policy report separates policy status from overall device compliance and includes Last contacted. ([learn.microsoft.com](https://learn.microsoft.com/en-us/intune/intune-service/protect/compliance-policy-monitor)) Compliance reports reflect device check-in rather than an immediate result from saving a policy. ([learn.microsoft.com](https://learn.microsoft.com/en-us/intune/intune-service/protect/compliance-policy-monitor))
+
+Verified course plan date: 2026-11-04

@@ -1,0 +1,21 @@
+Microsoft Entra ID and Intune: Manage Identity, Devices and Access — Lesson 37: Challenge and review: Apps, updates and reporting
+Resource: App report and device reconciliation
+Purpose: Record both observations and the reason for the final decision without treating pending or missing data as a completed result.
+
+App: ______
+Intended managed device: ______
+Intended group and assignment type: ______
+Actual assignment before check: ______
+Device membership observed: ______
+First app-specific device report: status ______; status details ______; last check-in ______; inspection time ______
+First Windows Installed apps observation: ______; observation time ______
+Correction made, or reason for no change: ______; saved at ______
+Sync requested at: ______
+Second app-specific device report: status ______; status details ______; last check-in ______; inspection time ______
+Second Windows observation and app test: ______; observation time ______
+Conclusion supported by both sources: ______
+If unresolved, precise next check: ______
+
+Use the selected app's device-specific report rather than an aggregate count to identify the test device. ([learn.microsoft.com](https://learn.microsoft.com/en-us/intune/app-management/monitor-assignments?utm_source=openai)) Verify the saved app assignment before changing its target. ([learn.microsoft.com](https://learn.microsoft.com/en-us/intune/app-management/deployment/quickstart-add-assign?utm_source=openai)) Check the managed device's group membership directly. ([learn.microsoft.com](https://learn.microsoft.com/intune/device-management/reports/overview?utm_source=openai)) A device sync requests updated processing but is not an immediate installation verdict. ([learn.microsoft.com](https://learn.microsoft.com/en-us/intune/user-help/device-actions/sync-device-windows?utm_source=openai)) Keep discovered-app inventory separate from app-installation reporting when interpreting a targeting change. ([learn.microsoft.com](https://learn.microsoft.com/en-us/intune/app-management/discovered-apps?utm_source=openai))
+
+Verified course plan date: 2026-11-04

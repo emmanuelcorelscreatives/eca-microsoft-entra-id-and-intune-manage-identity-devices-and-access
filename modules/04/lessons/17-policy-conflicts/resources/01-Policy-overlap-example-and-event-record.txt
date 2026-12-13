@@ -1,0 +1,38 @@
+Microsoft Entra ID and Intune: Manage Identity, Devices and Access — Lesson 17: Policy conflicts
+Resource: Policy overlap example and event record
+Purpose: Work through two applicable policies and record a separate, evidence-based explanation for a real sign-in.
+
+ILLUSTRATIVE EXAMPLE — not a tenant sign-in record
+Request: one test user accessing one test app.
+Policy A: On; user and app match; no excluding condition; require multifactor authentication.
+Policy B: On; user and app match; no excluding condition; require device to be marked as compliant.
+Case 1: MFA satisfied = Yes; device marked compliant = No. Policy A requirement = Met. Policy B requirement = Not met. Combined outcome of these policies = Blocked by unmet Policy B requirement.
+Case 2: MFA satisfied = Yes; device marked compliant = Yes. Policy A requirement = Met. Policy B requirement = Met. Combined outcome of these policies = Neither A nor B blocks access.
+Block variant: Policy A MFA requirement met; applicable Policy B uses Block access. Combined outcome = Blocked. If Policy B does not apply, it contributes no block to this request.
+
+RECORD FOR ONE ACTUAL SIGN-IN — fill from the selected event
+Event time:
+User:
+Resource:
+Overall sign-in status:
+Failure reason, if present:
+Device compliance shown in this event:
+Authentication evidence shown in this event:
+Policy 1 name:
+Policy 1 state (On, Report-only, or Off):
+Policy 1 match, exclusion, or condition evidence:
+Policy 1 access control:
+Policy 1 result in the event:
+Policy 2 name:
+Policy 2 state (On, Report-only, or Off):
+Policy 2 match, exclusion, or condition evidence:
+Policy 2 access control:
+Policy 2 result in the event:
+Other applicable enforced policies, if any:
+Combined explanation based on applicable enforced policies:
+Does that explanation agree with the event's overall status?
+If not, which event detail or policy assessment needs another look?
+
+Interpretation check: A policy's Success does not override another applicable policy's Failure. Not Applied is not an enforced requirement for this event. A Report-only evaluation does not itself enforce a block.
+
+Verified course plan date: 2026-11-04

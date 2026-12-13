@@ -1,0 +1,77 @@
+Microsoft Entra ID and Intune: Manage Identity, Devices and Access — Lesson 21: Ownership
+Resource: Ownership-lab-worksheet.txt
+Purpose: Record each lab device’s real-world ownership, intended management boundary, observed Intune classification, and verification evidence.
+
+TEST-DEVICE OWNERSHIP WORKSHEET
+
+Use one section per device. The two scenarios below are planning examples, not observed Intune results. Replace the descriptions with devices and platforms from your lab plan. Leave observed fields empty until you check the matching device record.
+
+SCENARIO 1 — COMPANY-OWNED TEST DEVICE
+Scenario description: Company-owned Windows 11 test laptop
+Lab device name, if assigned:
+Platform: Windows 11
+Private inventory or asset reference:
+Real-world owner: Organization
+Ownership evidence and where to find it: Lab asset record or other documented organization-ownership evidence
+Planned ownership: Corporate
+Planned enrollment route from test plan:
+Intended management boundary: Organization-managed test device; device-level inventory and management actions supported by its enrollment.
+Expected support responsibility: Organization supports the managed test device.
+Observed Intune ownership:
+Date checked:
+Identifiers checked against inventory:
+Enrollment profile shown, if any:
+Original value, if corrected:
+Verified value after correction, if applicable:
+Verification status: Pending / Verified / Mismatch to resolve
+Mismatch owner and follow-up, if needed:
+
+SCENARIO 2 — PERSONALLY OWNED TEST DEVICE
+Scenario description: Personally owned Android test phone
+Lab device name, if assigned:
+Platform: Android, if supported in this lab
+Private inventory reference:
+Real-world owner: Test user
+Ownership evidence and where to find it: Documented test-user ownership and approved lab-use record
+Planned ownership: Personal
+Planned enrollment route from test plan: Personally owned Android work profile, if selected for this lab
+Intended management boundary: Manage the work profile and its work apps and data; do not treat the personal side as an organization-owned device.
+Expected support responsibility: Support the managed work area; personal use and personal data remain outside that boundary.
+Observed Intune ownership:
+Date checked:
+Identifiers checked against inventory:
+Enrollment profile shown, if any:
+Original value, if corrected:
+Verified value after correction, if applicable:
+Verification status: Pending / Verified / Mismatch to resolve
+Mismatch owner and follow-up, if needed:
+
+REPEAT FOR EACH ADDITIONAL LAB DEVICE
+Scenario description:
+Lab device name, if assigned:
+Platform:
+Private inventory or asset reference:
+Real-world owner:
+Ownership evidence and where to find it:
+Planned ownership: Corporate / Personal
+Planned enrollment route from test plan:
+Intended management boundary:
+Expected support responsibility:
+Observed Intune ownership:
+Date checked:
+Identifiers checked against inventory:
+Enrollment profile shown, if any:
+Original value, if corrected:
+Verified value after correction, if applicable:
+Verification status: Pending / Verified / Mismatch to resolve
+Mismatch owner and follow-up, if needed:
+
+CHECK BEFORE MARKING VERIFIED
+[ ] The selected Intune record matches the planned device using available identifiers.
+[ ] Real-world ownership has supporting evidence outside the Intune ownership label.
+[ ] Planned and observed ownership have been compared.
+[ ] The intended management boundary fits the device and its enrollment route.
+[ ] Any correction was authorized, saved, and read back from the device record.
+[ ] Any unresolved mismatch remains visible and has an owner for follow-up.
+
+Verified course plan date: 2026-11-04

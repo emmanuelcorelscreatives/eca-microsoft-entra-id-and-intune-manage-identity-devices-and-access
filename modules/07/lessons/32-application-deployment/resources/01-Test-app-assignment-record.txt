@@ -1,0 +1,20 @@
+Microsoft Entra ID and Intune: Manage Identity, Devices and Access — Lesson 32: Application deployment
+Resource: Test app assignment record
+Purpose: Record the controlled app target and distinguish the saved assignment from an installation result.
+
+App name: ____________________
+Publisher shown in catalog: ____________________
+Platform and app type: ____________________
+Permitted for this lab: Yes / No
+Assignment type: ____________________
+Target group name: ____________________
+Group type: User / Device
+Intended test device or user: ____________________
+Other group members checked: Yes / No
+Expected behavior on the intended target: ____________________
+Saved assignment checked in Intune on: ____________________
+Group and assignment type shown on saved page: ____________________
+Actual device installation result: Not checked / ____________________
+Note: Record an installation result only after observing it. A saved assignment records the intended target, not proof of installation.
+
+Verified course plan date: 2026-11-04

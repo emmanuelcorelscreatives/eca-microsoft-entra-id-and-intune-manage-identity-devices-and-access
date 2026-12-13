@@ -1,0 +1,18 @@
+Microsoft Entra ID and Intune: Manage Identity, Devices and Access — Lesson 33: Update strategy
+Resource: pilot-update-simulated-example
+Purpose: Provide a clearly simulated, completed comparison for practicing the installation decision.
+
+SIMULATED EXAMPLE — not a live device result
+Pilot device: disposable Windows 11 version 25H2 device
+Before pilot, Update history: KB5124008, recorded as the baseline
+After pilot, Update history: KB5127648, installed October 15, 2026
+Required restart: complete
+Test application after restart: opened
+Comparison: the after-pilot entry was absent from the baseline
+Installation check: passed in this simulated example
+Post-update app check: passed in this simulated example
+Wider assignment: on hold pending a separate expansion decision
+
+For your own record, replace every example observation with what your device actually displays. If no new applicable update installs, mark the installation check pending rather than passed.
+
+Verified course plan date: 2026-11-04

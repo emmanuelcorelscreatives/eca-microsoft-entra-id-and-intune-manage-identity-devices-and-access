@@ -1,0 +1,40 @@
+Microsoft Entra ID and Intune: Manage Identity, Devices and Access — Lesson 5: Emergency access
+Resource: Emergency access verification record
+Purpose: Record custody and independent test outcomes without storing recovery secrets.
+
+Training tenant identifier: __________
+Review owner: __________
+
+Account 1 username: __________
+Cloud-only onmicrosoft.com account confirmed: Yes / No
+Active Global Administrator assignment confirmed: Yes / No
+Authorized custodians: __________
+Protected key storage reference, not a PIN or location code: __________
+Separate credential available to authorized custodians: Yes / No
+Fresh browser sign-in with its own security key: Pass / Fail / Not tested
+Administrative view reached in that account’s session: Pass / Fail / Not tested
+Test date and time: __________
+Sign-in log event reference: __________
+Follow-up owner and action if either test failed: __________
+
+Account 2 username: __________
+Cloud-only onmicrosoft.com account confirmed: Yes / No
+Active Global Administrator assignment confirmed: Yes / No
+Authorized custodians: __________
+Protected key storage reference, not a PIN or location code: __________
+Separate credential available to authorized custodians: Yes / No
+Fresh browser sign-in with its own security key: Pass / Fail / Not tested
+Administrative view reached in that account’s session: Pass / Fail / Not tested
+Test date and time: __________
+Sign-in log event reference: __________
+Follow-up owner and action if either test failed: __________
+
+EmergencyAccess membership checked for both accounts: Yes / No
+Existing enforced restrictive policies reviewed for recovery-account access: Yes / No / None present
+Unexpected-use monitoring owner: __________
+Next test date, no later than 90 days after a successful test: __________
+Additional review triggered by staffing, credential, or access-policy change: __________
+
+Never enter passwords, Temporary Access Pass codes, security-key PINs, or photographs of keys in this record.
+
+Verified course plan date: 2026-11-04

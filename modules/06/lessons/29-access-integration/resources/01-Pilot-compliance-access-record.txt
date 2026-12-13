@@ -1,0 +1,35 @@
+Microsoft Entra ID and Intune: Manage Identity, Devices and Access — Lesson 29: Access integration
+Resource: Pilot compliance-access record
+Purpose: Record the narrow policy scope, observed device state, report-only evaluation, and expected outcomes without confusing a prediction with a tested result.
+
+Lab device name: __________
+Intune compliance policy assigned to that device: __________
+Observed overall device status: __________
+Last observed check-in: __________
+Existing Conditional Access pilot policy: __________
+Included test user or group: __________
+Excluded emergency-access accounts: __________
+Selected test resource: __________
+Relevant existing conditions: __________
+Grant controls selected: __________
+If multiple grant controls are selected, combination setting: __________
+Saved policy state: Report-only / Other: __________
+Scope reviewed after saving: Yes / No
+
+Pilot sign-in event
+Test user: __________
+Resource shown in event: __________
+Device recognized in Device info: __________
+Device compliance information shown in event: __________
+Pilot policy evaluation in Report-only: __________
+Overall sign-in result, recorded separately: __________
+
+Predictions to check against later tests
+In-scope user + test app + recognized compliant device: compliant-device requirement should be satisfied.
+In-scope user + test app + device recognized as not compliant: compliant-device requirement should fail; if enforced, that requirement would prevent access.
+Excluded emergency-access account: this policy should not apply.
+Out-of-scope user or app: this policy should not apply.
+
+If an observation differs from a prediction, compare the saved user and resource assignments, exclusions, conditions, grant-control combination, and sign-in Device info before changing the policy. Keep other applicable policies separate from this pilot policy's evaluation.
+
+Verified course plan date: 2026-11-04

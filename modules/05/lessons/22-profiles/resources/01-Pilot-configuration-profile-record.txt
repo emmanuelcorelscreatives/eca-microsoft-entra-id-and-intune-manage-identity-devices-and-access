@@ -1,0 +1,20 @@
+Microsoft Entra ID and Intune: Manage Identity, Devices and Access — Lesson 22: Profiles
+Resource: Pilot configuration profile record
+Purpose: Record the configured value, narrow assignment, and comparison-device boundary using actual lab names.
+
+Profile name: Windows pilot - Edge home button
+Platform: Windows 10 and later
+Profile type: Settings catalog
+Setting: Microsoft Edge — Show Home button on toolbar (device-level, regular policy)
+Configured value: Enabled
+Included device group (actual tenant name): ____________________
+Intended pilot device (actual tenant name): ____________________
+Pilot device present in included group's members when checked: Yes / No
+Comparison device (actual tenant name): ____________________
+Comparison device absent from included group's members when checked: Yes / No
+Other members found in included group: ____________________
+Saved profile properties checked for setting and value: Yes / No
+Saved profile properties checked for included group: Yes / No
+Assignment expectation: The pilot device is targeted by this profile through the included device group; the comparison device is not targeted by this profile. This record does not assert that a device has applied the setting.
+
+Verified course plan date: 2026-11-04

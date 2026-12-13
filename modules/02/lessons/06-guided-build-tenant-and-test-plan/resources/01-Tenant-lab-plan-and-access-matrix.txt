@@ -1,0 +1,73 @@
+Microsoft Entra ID and Intune: Manage Identity, Devices and Access — Lesson 6: Guided build: Tenant and test plan
+Resource: Tenant lab plan and access matrix
+Purpose: A copyable worksheet for assembling completed preflight inputs into planned, traceable lab tests.
+
+TENANT LAB PLAN — WORKSHEET
+Lab label: [non-sensitive lab label]
+Plan owner: [name or team]
+Preflight record date and location: [date and protected record location]
+Purpose: connect preflight facts to planned tests. This file does not record test outcomes.
+
+PREFLIGHT INPUTS
+Entra license capability and target-user coverage: [copy from inventory]
+Intune license capability and intended-user coverage: [copy from inventory]
+Available device platforms and device labels: [copy from device plan]
+Unavailable platforms: [list]
+Identity responsibility and assigned role: [copy from role record]
+Device responsibility and assigned role: [copy from role record]
+Reporting responsibility and assigned read roles: [copy from role record]
+Test-persona labels and private cross-reference location: [copy from test plan]
+Recovery A: [independent verification date/reference and authorized custodian]
+Recovery B: [independent verification date/reference and authorized custodian]
+Do not include passwords, recovery codes, or authentication secrets.
+
+CAPABILITY REGISTER
+Feature | entitled or simulated | supporting preflight fact | affected tests
+Standard sign-in evidence | [route] | [role and available record] | [IDs]
+Conditional Access | [route] | [Entra ID P1 coverage for target users, or reason for simulation] | [IDs]
+Windows device management | [route] | [Intune coverage and available device, or reason for simulation] | [IDs]
+Compliance-to-access test | [route] | [both required routes above, or reason for simulation] | [IDs]
+Test-app distribution | [route] | [Intune coverage and intended device, or reason for simulation] | [IDs]
+Personal-phone scenario | [route] | [available phone, or reason for paper simulation] | [IDs]
+Intune read-only evidence | [route] | [assigned reporting permission, or pending status] | [IDs]
+
+OPERATOR MAP
+Identity operator | [assigned role; not merely proposed] | [responsibility]
+Device operator | [assigned role; not merely proposed] | [responsibility]
+Reporting operator | [assigned read roles; not merely proposed] | [evidence responsibility]
+Recovery A and B | emergency use only | [verification-record references]
+
+PERSONAS AND DEVICE SCENARIOS
+Standard | [private cross-reference] | ordinary sign-in subject
+Device | [private cross-reference] | intended managed-device user
+Unauthorized | [private cross-reference] | negative-access subject
+None | sign-in test makes no device-management claim
+Win-L1 | [platform and availability]; do not equate available with managed
+Phone-N | [availability]; if unavailable, paper scenario only
+
+RECOVERY ROUTE
+Recovery A | [verification reference] | [authorized custodian]
+Recovery B | [verification reference] | [authorized custodian]
+Restrictive-policy plan: preserve emergency-access exclusion.
+Recovery status for planning: [ready from both prior checks, or blocker with missing fact]
+
+ACCESS MATRIX — INTENDED RESULTS, NOT OBSERVED RESULTS
+For every row record: ID | persona | device | requested action | capability route | intended result | evidence to collect | evidence reader.
+T1 | Standard | None | standard sign-in | [identity/authentication route] | allowed as planned | sign-in record | [operator]
+T2 | Device | Win-L1 | managed-device access | [Intune + Conditional Access, or simulated] | allowed when planned requirements are met | device state + sign-in record | [operator]
+T3 | Unauthorized | None | request target app | [planned policy route, or simulated] | blocked if planned policy applies | applicable policy + sign-in record, or paper worksheet | [operator]
+T4 | Standard | Phone-N | personal-phone scenario | [live only if supported; otherwise simulated] | [intended decision] | [actual evidence type, or paper worksheet] | [operator]
+T5 | Device | Win-L1 | receive assigned test app | [Intune, or simulated] | assigned target receives app | assignment + device-side information, or paper worksheet | [operator]
+T6 | Recovery A/B | independent route | administrative recovery | prior independent checks | recovery available as documented | both prior verification-record references | [authorized owner]
+
+FINAL PLAN CHECK
+[ ] Every planned feature says entitled or simulated and cites its supporting preflight fact.
+[ ] Every live row traces to all required capabilities and an available platform.
+[ ] Every persona and device label traces to the earlier test plan.
+[ ] Every evidence task has an assigned reader with the required access.
+[ ] Simulated rows ask for paper evidence, not invented portal or device results.
+[ ] Both recovery references are present; any missing independent check is marked as a blocker.
+[ ] Intended results are not written as observed outcomes.
+[ ] The saved file contains no credentials or recovery codes.
+
+Verified course plan date: 2026-11-04

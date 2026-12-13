@@ -1,0 +1,16 @@
+Microsoft Entra ID and Intune: Manage Identity, Devices and Access — Lesson 28: Application protection
+Resource: Application protection and device compliance comparison worksheet
+Purpose: Record the distinct scope, target, enrollment expectation, control, and evidence for the lab’s app-level and device-level scenarios.
+
+Scenario,Protected object,Policy location,Assignment target,Enrollment expectation,Control,Evidence,Conclusion,Evidence state
+Personal Android with protected Edge,Organization data in Microsoft Edge,Apps > Protection,Licensed user and Microsoft Edge,No Intune enrollment required,Restrict copy and paste to policy managed apps,Protected-app behavior,App-level protection,Planned
+Enrolled Android operating-system check,Managed Android device,Devices > Compliance,Intended managed device or assigned user,Applicable enrollment required,Minimum OS version,Actual device compliance details,Managed-device compliance,Planned
+Rooted device app check,Organization data in a supported app,Apps > Protection > Conditional launch,User and supported app,No Intune enrollment required,Jailbroken/rooted devices with Block access,Protected-app access result,App-level protection,Planned
+Rooted managed device check,Managed device,Devices > Compliance,Assigned managed device or user,Applicable enrollment required,Rooted devices with Block,Device compliance status,Managed-device compliance,Planned
+
+Evidence state values:
+Planned = The scenario and expected evidence are documented but no live result has been observed.
+Observed = The actual app behavior or device status has been recorded.
+Not exercised = The scenario was deliberately not run in the current lab.
+
+Verified course plan date: 2026-11-04

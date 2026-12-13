@@ -1,0 +1,48 @@
+Microsoft Entra ID and Intune: Manage Identity, Devices and Access — Lesson 42: Guided build: Safe changes and recovery
+Resource: safe-change-lab.txt
+Purpose: Record the controlled change, independent recovery check, observed sign-ins, and audit trail without storing secrets.
+
+SAFE CHANGE AND RECOVERY — TRAINING TENANT
+
+Change owner: [name or approved lab identifier]
+Training tenant: [approved tenant identifier]
+Dedicated test administrator: [account identifier]
+Emergency account used for recovery check: [account identifier; never record credentials]
+Policy name: LAB - Admin portal lockout drill
+Intended include: dedicated test administrator only
+Intended exclude: established emergency-access accounts
+Target resource: Microsoft Admin Portals
+Acceptance sign-in: Azure portal at portal.azure.com
+Control: Block access
+
+BEFORE THE CHANGE
+Existing-policy review and relevant policy states: [observations]
+Baseline test-administrator portal attempt — time, observed result, sign-in reference: [observations]
+Independent emergency-account fresh sign-in — time, authentication result, policy-page access: [observations]
+Stop condition: Do not enable the lab block if baseline access or independent recovery access fails.
+
+PLANNED RECOVERY
+From a new emergency-account session, open Entra ID > Conditional Access > Policies > LAB - Admin portal lockout drill. Set Enable policy to Off; save and confirm the saved state. Repeat the test-administrator portal sign-in in a new private session.
+
+CHANGE AND FAILURE TEST
+Saved policy scope reviewed while Off — time and reviewer: [observations]
+Policy switched On — time and actor: [observations]
+Fresh test-administrator portal attempt — time and observed result: [observations]
+Matching sign-in event — resource, Conditional Access policy result, correlation ID: [observations]
+
+RECOVERY AND RECHECK
+New emergency-account sign-in after policy activation — time and observed result: [observations]
+Policy switched Off and saved — time and actor: [observations]
+Fresh test-administrator portal recheck — time and observed result: [observations]
+Matching post-recovery sign-in event — resource, policy details, correlation ID: [observations]
+
+AUDIT REFERENCES
+Policy creation: [event reference, if present]
+Switch to On: [event time, actor, modified-property reference]
+Switch to Off: [event time, actor, modified-property reference]
+Final policy state: [observed state]
+Conclusion: [write only the outcome supported by the browser checks and records]
+
+Keep authentication secrets out of this file. Preserve evidence according to the lab’s approved handling rules.
+
+Verified course plan date: 2026-11-04

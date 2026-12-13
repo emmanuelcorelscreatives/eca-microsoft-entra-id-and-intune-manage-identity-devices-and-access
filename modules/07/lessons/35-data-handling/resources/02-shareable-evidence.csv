@@ -1,0 +1,9 @@
+Microsoft Entra ID and Intune: Manage Identity, Devices and Access — Lesson 35: Data handling
+Resource: shareable-evidence.csv
+Purpose: Expected redacted output from the fictional practice file.
+
+Scenario,Setting compliance state,Noncompliant setting,Noncompliant policy
+Pilot A,Noncompliant,Require encryption,Lab compliance baseline
+Pilot B,Error,Require encryption,Lab compliance baseline
+
+Verified course plan date: 2026-11-04

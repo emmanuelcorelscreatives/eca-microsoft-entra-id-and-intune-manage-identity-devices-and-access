@@ -1,0 +1,48 @@
+Microsoft Entra ID and Intune: Manage Identity, Devices and Access — Lesson 48: Guided build: Capstone access proof
+Resource: capstone-record-templates
+Purpose: Fillable configuration, evidence, decision, recovery, and handover records.
+
+CONFIGURATION RECORD — one row per relevant item
+Key | Exact tenant item name | Item type | Recorded state and capture time | Included users/devices/apps | Exclusions | Required control or assignment | Owner | Stage record | Evidence IDs
+[ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ]
+
+EVIDENCE INDEX — one row per claimed result
+Evidence ID | Scenario and test time zone | Expected result | Observed result, or NOT OBSERVED | Source interface and event time | Redacted file | Configuration key(s) | What the source establishes | Limit or open question
+[ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ]
+For sign-in evidence, capture the actual event's status and applicable policy details; a device compliance report alone does not establish an access block. Microsoft documents the sign-in detail and Conditional Access views. ([learn.microsoft.com](https://learn.microsoft.com/en-us/entra/identity/monitoring-health/concept-sign-in-log-activity-details?utm_source=openai))
+
+DECISION RECORD
+Decision ID: [ ]
+Decision owner and date: [ ]
+Decision: [accept / hold / revert / other]
+Evidence IDs considered: [ ]
+Remaining gap or simulated limit: [ ]
+Condition before wider use: [ ]
+Next review owner and date: [ ]
+
+RECOVERY GUIDE
+Trigger: [observable symptom and affected test scope]
+First check: [sign-in event and relevant configuration key]
+Authorized responder: [role/contact]
+Independent recovery route: [reference to protected procedure; never put credentials in this pack]
+Controlled action and approval: [ ]
+Repeat test and evidence IDs: [ ]
+Record of change and notification: [ ]
+Emergency access material stays in its separately protected location. Microsoft advises independent emergency access and monitoring of its use. ([learn.microsoft.com](https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/security-emergency-access?utm_source=openai))
+
+OPERATING GUIDE
+Routine owner: [ ]
+Identity/group review: [record and cadence]
+Policy scope/exclusion review: [record and cadence]
+Device compliance and assignment review: [record and cadence]
+Application/update review: [record and cadence]
+Licensing or platform dependency: [record and owner]
+First support checks: [sign-in event, policy details, device state, assignment]
+Escalation and recovery reference: [ ]
+Next review date: [ ]
+
+COLLECTION NOTES
+In Microsoft Entra admin center, sign-in and audit activity appears under Entra ID > Monitoring & health; the portal offers JSON or CSV downloads. Review exported fields before sharing. ([learn.microsoft.com](https://learn.microsoft.com/entra/identity/monitoring-health/howto-access-activity-logs?utm_source=openai))
+In Microsoft Intune admin center, a compliance policy's Monitor view and View report provide policy-level device results. A policy result does not by itself represent compliance with every other policy. ([learn.microsoft.com](https://learn.microsoft.com/en-us/intune/intune-service/protect/compliance-policy-monitor?utm_source=openai))
+
+Verified course plan date: 2026-11-04

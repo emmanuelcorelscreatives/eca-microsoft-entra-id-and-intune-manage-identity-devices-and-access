@@ -1,0 +1,19 @@
+Microsoft Entra ID and Intune: Manage Identity, Devices and Access — Lesson 25: Challenge and review: Device enrollment and ownership
+Resource: Targeting repair evidence worksheet
+Purpose: Record the assignment change and both devices’ observed before-and-after states without treating a saved assignment as a device result.
+
+Profile name: __________
+Setting and configured value, unchanged throughout: __________
+Intended device: __________  Intended device group: __________
+Unrelated device: __________  Unrelated device group: __________
+BEFORE correction — included groups: __________  excluded groups or filters: __________  assignment capture time: __________
+BEFORE — intended device: observation time __________; last check-in __________; profile present? __________; setting status __________; device-side observation __________
+BEFORE — unrelated device: observation time __________; last check-in __________; profile present? __________; setting status __________; device-side observation __________
+Change made: removed __________ from included groups; retained __________; any other scope changed? __________; saved at __________
+AFTER correction — included groups: __________  excluded groups or filters: __________  assignment capture time: __________
+AFTER — intended device: observation time __________; last check-in __________; profile present? __________; setting status __________; device-side observation __________
+AFTER — unrelated device: observation time __________; last check-in __________; profile present? __________; setting status __________; device-side observation __________
+Decision: Intended device still receives the setting? __________  Unrelated device no longer targeted by this profile? __________  Residual setting or another source to investigate? __________
+Evidence files or capture references: before assignment __________; after assignment __________; intended before/after __________; unrelated before/after __________.
+
+Verified course plan date: 2026-11-04

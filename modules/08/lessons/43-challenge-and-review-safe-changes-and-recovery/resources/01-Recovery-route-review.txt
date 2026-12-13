@@ -1,0 +1,43 @@
+Microsoft Entra ID and Intune: Manage Identity, Devices and Access — Lesson 43: Challenge and review: Safe changes and recovery
+Resource: Recovery-route review
+Purpose: Privately record the failed dependency, corrected recovery route, and evidence from the controlled exercise without storing emergency credentials.
+
+LAB RECOVERY-ROUTE REVIEW
+
+Exercise date and time zone: __________
+Authorized recovery operator: __________
+Named lab policy: __________
+Affected regular administrator: __________
+Emergency account identifier, restricted record only: __________
+Approved credential retrieval procedure location, not the credential: __________
+
+FLAWED DEPENDENCY
+Original plan step: Keep the administrator tab open so you can turn off the restrictive policy.
+Why this is not proof of recovery: The existing session may no longer be usable and does not test an independent emergency sign-in.
+Original controlled failed-access event reference and time: __________
+Observed failure or interruption: __________
+
+CORRECTED ROUTE AND STOP POINTS
+1. Authorized operator follows the approved emergency-account retrieval process. Stop if authorization or the method is unavailable.
+2. Start a separate fresh browser session and authenticate as the emergency account. Stop if authentication fails or the signed-in account is not the intended account.
+3. Reach Entra ID > Conditional Access > Policies and locate the exact named lab policy. Stop if the account cannot reach or manage it.
+4. Check the policy state and documented emergency-access exclusion. If the named policy is still enforcing the identified controlled failure, set Enable policy to Off and save. Otherwise record that no change was made. Do not alter unrelated policies.
+5. Start another fresh session as the affected regular administrator and test the same administrative destination. Stop and investigate if access still fails; do not count the old tab as a pass.
+
+OBSERVED EVIDENCE — COMPLETE ONLY AFTER THE ACTION
+Fresh emergency sign-in time, result, and sign-in-event reference: __________
+Emergency-account identity confirmed in portal: Yes / No / Not run
+Named policy reachable and manageable: Yes / No / Not run
+Policy state found: On / Off / Not checked
+Policy action: Set to Off / No change / Not run
+If changed, policy audit-event reference, time, and actor: __________
+Fresh regular-administrator sign-in time, result, and sign-in-event reference: __________
+Ordinary administrative destination reachable: Yes / No / Not run
+Remaining failed check and approved escalation route, if applicable: __________
+
+Review decision: Recovery route demonstrated / Incomplete / Not run
+Reviewer and review date: __________
+
+Keep passwords, passkeys, security-key images, authentication prompts, and recovery secrets out of this worksheet and any shareable evidence.
+
+Verified course plan date: 2026-11-04

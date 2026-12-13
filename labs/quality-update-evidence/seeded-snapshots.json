@@ -1,0 +1,858 @@
+[
+  {
+    "id": "Q01-consistent",
+    "start_at": "2026-10-15T09:00:00Z",
+    "review_at": "2026-10-15T10:30:00Z",
+    "targeting": {
+      "device": "LAB-WIN-01",
+      "captured_at": "2026-10-15T10:20:00Z",
+      "group": "LAB-DISPOSABLE-WIN11",
+      "members": [
+        "LAB-WIN-01"
+      ],
+      "active_rings": [
+        "LAB-WIN11-Quality-Pilot"
+      ],
+      "autopatch": false,
+      "check_in": "succeeded"
+    },
+    "baseline": {
+      "device": "LAB-WIN-01",
+      "captured_at": "2026-10-15T08:50:00Z",
+      "entries": [
+        {
+          "id": "TRAINING-Q-SEP",
+          "kind": "quality",
+          "installed_at": "2026-09-17T10:00:00Z"
+        }
+      ]
+    },
+    "after": {
+      "device": "LAB-WIN-01",
+      "captured_at": "2026-10-15T10:20:00Z",
+      "entries": [
+        {
+          "id": "TRAINING-Q-SEP",
+          "kind": "quality",
+          "installed_at": "2026-09-17T10:00:00Z"
+        },
+        {
+          "id": "TRAINING-Q-OCT",
+          "kind": "quality",
+          "installed_at": "2026-10-15T10:00:00Z"
+        }
+      ]
+    },
+    "restart": {
+      "device": "LAB-WIN-01",
+      "captured_at": "2026-10-15T10:15:00Z",
+      "update_id": "TRAINING-Q-OCT",
+      "status": "complete",
+      "completed_at": "2026-10-15T10:10:00Z"
+    },
+    "app": {
+      "device": "LAB-WIN-01",
+      "captured_at": "2026-10-15T10:25:00Z",
+      "update_id": "TRAINING-Q-OCT",
+      "result": "opens"
+    }
+  },
+  {
+    "id": "Q02-assigned-only",
+    "start_at": "2026-10-15T09:00:00Z",
+    "review_at": "2026-10-15T10:30:00Z",
+    "targeting": {
+      "device": "LAB-WIN-01",
+      "captured_at": "2026-10-15T10:20:00Z",
+      "group": "LAB-DISPOSABLE-WIN11",
+      "members": [
+        "LAB-WIN-01"
+      ],
+      "active_rings": [
+        "LAB-WIN11-Quality-Pilot"
+      ],
+      "autopatch": false,
+      "check_in": "assigned"
+    },
+    "baseline": {
+      "device": "LAB-WIN-01",
+      "captured_at": "2026-10-15T08:50:00Z",
+      "entries": [
+        {
+          "id": "TRAINING-Q-SEP",
+          "kind": "quality",
+          "installed_at": "2026-09-17T10:00:00Z"
+        }
+      ]
+    },
+    "after": null,
+    "restart": null,
+    "app": null
+  },
+  {
+    "id": "Q03-settings-succeeded-no-new-update",
+    "start_at": "2026-10-15T09:00:00Z",
+    "review_at": "2026-10-15T10:30:00Z",
+    "targeting": {
+      "device": "LAB-WIN-01",
+      "captured_at": "2026-10-15T10:20:00Z",
+      "group": "LAB-DISPOSABLE-WIN11",
+      "members": [
+        "LAB-WIN-01"
+      ],
+      "active_rings": [
+        "LAB-WIN11-Quality-Pilot"
+      ],
+      "autopatch": false,
+      "check_in": "succeeded"
+    },
+    "baseline": {
+      "device": "LAB-WIN-01",
+      "captured_at": "2026-10-15T08:50:00Z",
+      "entries": [
+        {
+          "id": "TRAINING-Q-SEP",
+          "kind": "quality",
+          "installed_at": "2026-09-17T10:00:00Z"
+        }
+      ]
+    },
+    "after": {
+      "device": "LAB-WIN-01",
+      "captured_at": "2026-10-15T10:20:00Z",
+      "entries": [
+        {
+          "id": "TRAINING-Q-SEP",
+          "kind": "quality",
+          "installed_at": "2026-09-17T10:00:00Z"
+        }
+      ]
+    },
+    "restart": null,
+    "app": null
+  },
+  {
+    "id": "Q04-restart-pending",
+    "start_at": "2026-10-15T09:00:00Z",
+    "review_at": "2026-10-15T10:30:00Z",
+    "targeting": {
+      "device": "LAB-WIN-01",
+      "captured_at": "2026-10-15T10:20:00Z",
+      "group": "LAB-DISPOSABLE-WIN11",
+      "members": [
+        "LAB-WIN-01"
+      ],
+      "active_rings": [
+        "LAB-WIN11-Quality-Pilot"
+      ],
+      "autopatch": false,
+      "check_in": "succeeded"
+    },
+    "baseline": {
+      "device": "LAB-WIN-01",
+      "captured_at": "2026-10-15T08:50:00Z",
+      "entries": [
+        {
+          "id": "TRAINING-Q-SEP",
+          "kind": "quality",
+          "installed_at": "2026-09-17T10:00:00Z"
+        }
+      ]
+    },
+    "after": {
+      "device": "LAB-WIN-01",
+      "captured_at": "2026-10-15T10:20:00Z",
+      "entries": [
+        {
+          "id": "TRAINING-Q-SEP",
+          "kind": "quality",
+          "installed_at": "2026-09-17T10:00:00Z"
+        },
+        {
+          "id": "TRAINING-Q-OCT",
+          "kind": "quality",
+          "installed_at": "2026-10-15T10:00:00Z"
+        }
+      ]
+    },
+    "restart": {
+      "device": "LAB-WIN-01",
+      "captured_at": "2026-10-15T10:15:00Z",
+      "update_id": "TRAINING-Q-OCT",
+      "status": "pending",
+      "completed_at": null
+    },
+    "app": null
+  },
+  {
+    "id": "Q05-app-unobserved",
+    "start_at": "2026-10-15T09:00:00Z",
+    "review_at": "2026-10-15T10:30:00Z",
+    "targeting": {
+      "device": "LAB-WIN-01",
+      "captured_at": "2026-10-15T10:20:00Z",
+      "group": "LAB-DISPOSABLE-WIN11",
+      "members": [
+        "LAB-WIN-01"
+      ],
+      "active_rings": [
+        "LAB-WIN11-Quality-Pilot"
+      ],
+      "autopatch": false,
+      "check_in": "succeeded"
+    },
+    "baseline": {
+      "device": "LAB-WIN-01",
+      "captured_at": "2026-10-15T08:50:00Z",
+      "entries": [
+        {
+          "id": "TRAINING-Q-SEP",
+          "kind": "quality",
+          "installed_at": "2026-09-17T10:00:00Z"
+        }
+      ]
+    },
+    "after": {
+      "device": "LAB-WIN-01",
+      "captured_at": "2026-10-15T10:20:00Z",
+      "entries": [
+        {
+          "id": "TRAINING-Q-SEP",
+          "kind": "quality",
+          "installed_at": "2026-09-17T10:00:00Z"
+        },
+        {
+          "id": "TRAINING-Q-OCT",
+          "kind": "quality",
+          "installed_at": "2026-10-15T10:00:00Z"
+        }
+      ]
+    },
+    "restart": {
+      "device": "LAB-WIN-01",
+      "captured_at": "2026-10-15T10:15:00Z",
+      "update_id": "TRAINING-Q-OCT",
+      "status": "complete",
+      "completed_at": "2026-10-15T10:10:00Z"
+    },
+    "app": null
+  },
+  {
+    "id": "Q06-app-fails",
+    "start_at": "2026-10-15T09:00:00Z",
+    "review_at": "2026-10-15T10:30:00Z",
+    "targeting": {
+      "device": "LAB-WIN-01",
+      "captured_at": "2026-10-15T10:20:00Z",
+      "group": "LAB-DISPOSABLE-WIN11",
+      "members": [
+        "LAB-WIN-01"
+      ],
+      "active_rings": [
+        "LAB-WIN11-Quality-Pilot"
+      ],
+      "autopatch": false,
+      "check_in": "succeeded"
+    },
+    "baseline": {
+      "device": "LAB-WIN-01",
+      "captured_at": "2026-10-15T08:50:00Z",
+      "entries": [
+        {
+          "id": "TRAINING-Q-SEP",
+          "kind": "quality",
+          "installed_at": "2026-09-17T10:00:00Z"
+        }
+      ]
+    },
+    "after": {
+      "device": "LAB-WIN-01",
+      "captured_at": "2026-10-15T10:20:00Z",
+      "entries": [
+        {
+          "id": "TRAINING-Q-SEP",
+          "kind": "quality",
+          "installed_at": "2026-09-17T10:00:00Z"
+        },
+        {
+          "id": "TRAINING-Q-OCT",
+          "kind": "quality",
+          "installed_at": "2026-10-15T10:00:00Z"
+        }
+      ]
+    },
+    "restart": {
+      "device": "LAB-WIN-01",
+      "captured_at": "2026-10-15T10:15:00Z",
+      "update_id": "TRAINING-Q-OCT",
+      "status": "complete",
+      "completed_at": "2026-10-15T10:10:00Z"
+    },
+    "app": {
+      "device": "LAB-WIN-01",
+      "captured_at": "2026-10-15T10:25:00Z",
+      "update_id": "TRAINING-Q-OCT",
+      "result": "fails"
+    }
+  },
+  {
+    "id": "Q07-baseline-missing",
+    "start_at": "2026-10-15T09:00:00Z",
+    "review_at": "2026-10-15T10:30:00Z",
+    "targeting": {
+      "device": "LAB-WIN-01",
+      "captured_at": "2026-10-15T10:20:00Z",
+      "group": "LAB-DISPOSABLE-WIN11",
+      "members": [
+        "LAB-WIN-01"
+      ],
+      "active_rings": [
+        "LAB-WIN11-Quality-Pilot"
+      ],
+      "autopatch": false,
+      "check_in": "succeeded"
+    },
+    "baseline": null,
+    "after": {
+      "device": "LAB-WIN-01",
+      "captured_at": "2026-10-15T10:20:00Z",
+      "entries": [
+        {
+          "id": "TRAINING-Q-SEP",
+          "kind": "quality",
+          "installed_at": "2026-09-17T10:00:00Z"
+        },
+        {
+          "id": "TRAINING-Q-OCT",
+          "kind": "quality",
+          "installed_at": "2026-10-15T10:00:00Z"
+        }
+      ]
+    },
+    "restart": {
+      "device": "LAB-WIN-01",
+      "captured_at": "2026-10-15T10:15:00Z",
+      "update_id": "TRAINING-Q-OCT",
+      "status": "complete",
+      "completed_at": "2026-10-15T10:10:00Z"
+    },
+    "app": {
+      "device": "LAB-WIN-01",
+      "captured_at": "2026-10-15T10:25:00Z",
+      "update_id": "TRAINING-Q-OCT",
+      "result": "opens"
+    }
+  },
+  {
+    "id": "Q08-after-stale",
+    "start_at": "2026-10-15T09:00:00Z",
+    "review_at": "2026-10-15T10:30:00Z",
+    "targeting": {
+      "device": "LAB-WIN-01",
+      "captured_at": "2026-10-15T10:20:00Z",
+      "group": "LAB-DISPOSABLE-WIN11",
+      "members": [
+        "LAB-WIN-01"
+      ],
+      "active_rings": [
+        "LAB-WIN11-Quality-Pilot"
+      ],
+      "autopatch": false,
+      "check_in": "succeeded"
+    },
+    "baseline": {
+      "device": "LAB-WIN-01",
+      "captured_at": "2026-10-15T08:50:00Z",
+      "entries": [
+        {
+          "id": "TRAINING-Q-SEP",
+          "kind": "quality",
+          "installed_at": "2026-09-17T10:00:00Z"
+        }
+      ]
+    },
+    "after": {
+      "device": "LAB-WIN-01",
+      "captured_at": "2026-10-15T09:50:00Z",
+      "entries": [
+        {
+          "id": "TRAINING-Q-SEP",
+          "kind": "quality",
+          "installed_at": "2026-09-17T10:00:00Z"
+        }
+      ]
+    },
+    "restart": {
+      "device": "LAB-WIN-01",
+      "captured_at": "2026-10-15T10:15:00Z",
+      "update_id": "TRAINING-Q-OCT",
+      "status": "complete",
+      "completed_at": "2026-10-15T10:10:00Z"
+    },
+    "app": {
+      "device": "LAB-WIN-01",
+      "captured_at": "2026-10-15T10:25:00Z",
+      "update_id": "TRAINING-Q-OCT",
+      "result": "opens"
+    }
+  },
+  {
+    "id": "Q09-wrong-device",
+    "start_at": "2026-10-15T09:00:00Z",
+    "review_at": "2026-10-15T10:30:00Z",
+    "targeting": {
+      "device": "LAB-WIN-01",
+      "captured_at": "2026-10-15T10:20:00Z",
+      "group": "LAB-DISPOSABLE-WIN11",
+      "members": [
+        "LAB-WIN-01"
+      ],
+      "active_rings": [
+        "LAB-WIN11-Quality-Pilot"
+      ],
+      "autopatch": false,
+      "check_in": "succeeded"
+    },
+    "baseline": {
+      "device": "LAB-WIN-01",
+      "captured_at": "2026-10-15T08:50:00Z",
+      "entries": [
+        {
+          "id": "TRAINING-Q-SEP",
+          "kind": "quality",
+          "installed_at": "2026-09-17T10:00:00Z"
+        }
+      ]
+    },
+    "after": {
+      "device": "LAB-WIN-02",
+      "captured_at": "2026-10-15T10:20:00Z",
+      "entries": [
+        {
+          "id": "TRAINING-Q-SEP",
+          "kind": "quality",
+          "installed_at": "2026-09-17T10:00:00Z"
+        },
+        {
+          "id": "TRAINING-Q-OCT",
+          "kind": "quality",
+          "installed_at": "2026-10-15T10:00:00Z"
+        }
+      ]
+    },
+    "restart": {
+      "device": "LAB-WIN-01",
+      "captured_at": "2026-10-15T10:15:00Z",
+      "update_id": "TRAINING-Q-OCT",
+      "status": "complete",
+      "completed_at": "2026-10-15T10:10:00Z"
+    },
+    "app": {
+      "device": "LAB-WIN-01",
+      "captured_at": "2026-10-15T10:25:00Z",
+      "update_id": "TRAINING-Q-OCT",
+      "result": "opens"
+    }
+  },
+  {
+    "id": "Q10-competing-rings",
+    "start_at": "2026-10-15T09:00:00Z",
+    "review_at": "2026-10-15T10:30:00Z",
+    "targeting": {
+      "device": "LAB-WIN-01",
+      "captured_at": "2026-10-15T10:20:00Z",
+      "group": "LAB-DISPOSABLE-WIN11",
+      "members": [
+        "LAB-WIN-01"
+      ],
+      "active_rings": [
+        "LAB-WIN11-Quality-Pilot",
+        "OTHER-RING"
+      ],
+      "autopatch": false,
+      "check_in": "succeeded"
+    },
+    "baseline": {
+      "device": "LAB-WIN-01",
+      "captured_at": "2026-10-15T08:50:00Z",
+      "entries": [
+        {
+          "id": "TRAINING-Q-SEP",
+          "kind": "quality",
+          "installed_at": "2026-09-17T10:00:00Z"
+        }
+      ]
+    },
+    "after": {
+      "device": "LAB-WIN-01",
+      "captured_at": "2026-10-15T10:20:00Z",
+      "entries": [
+        {
+          "id": "TRAINING-Q-SEP",
+          "kind": "quality",
+          "installed_at": "2026-09-17T10:00:00Z"
+        },
+        {
+          "id": "TRAINING-Q-OCT",
+          "kind": "quality",
+          "installed_at": "2026-10-15T10:00:00Z"
+        }
+      ]
+    },
+    "restart": {
+      "device": "LAB-WIN-01",
+      "captured_at": "2026-10-15T10:15:00Z",
+      "update_id": "TRAINING-Q-OCT",
+      "status": "complete",
+      "completed_at": "2026-10-15T10:10:00Z"
+    },
+    "app": {
+      "device": "LAB-WIN-01",
+      "captured_at": "2026-10-15T10:25:00Z",
+      "update_id": "TRAINING-Q-OCT",
+      "result": "opens"
+    }
+  },
+  {
+    "id": "Q11-app-before-restart",
+    "start_at": "2026-10-15T09:00:00Z",
+    "review_at": "2026-10-15T10:30:00Z",
+    "targeting": {
+      "device": "LAB-WIN-01",
+      "captured_at": "2026-10-15T10:20:00Z",
+      "group": "LAB-DISPOSABLE-WIN11",
+      "members": [
+        "LAB-WIN-01"
+      ],
+      "active_rings": [
+        "LAB-WIN11-Quality-Pilot"
+      ],
+      "autopatch": false,
+      "check_in": "succeeded"
+    },
+    "baseline": {
+      "device": "LAB-WIN-01",
+      "captured_at": "2026-10-15T08:50:00Z",
+      "entries": [
+        {
+          "id": "TRAINING-Q-SEP",
+          "kind": "quality",
+          "installed_at": "2026-09-17T10:00:00Z"
+        }
+      ]
+    },
+    "after": {
+      "device": "LAB-WIN-01",
+      "captured_at": "2026-10-15T10:20:00Z",
+      "entries": [
+        {
+          "id": "TRAINING-Q-SEP",
+          "kind": "quality",
+          "installed_at": "2026-09-17T10:00:00Z"
+        },
+        {
+          "id": "TRAINING-Q-OCT",
+          "kind": "quality",
+          "installed_at": "2026-10-15T10:00:00Z"
+        }
+      ]
+    },
+    "restart": {
+      "device": "LAB-WIN-01",
+      "captured_at": "2026-10-15T10:15:00Z",
+      "update_id": "TRAINING-Q-OCT",
+      "status": "complete",
+      "completed_at": "2026-10-15T10:10:00Z"
+    },
+    "app": {
+      "device": "LAB-WIN-01",
+      "captured_at": "2026-10-15T10:05:00Z",
+      "update_id": "TRAINING-Q-OCT",
+      "result": "opens"
+    }
+  },
+  {
+    "id": "Q12-existing-entry-not-pilot",
+    "start_at": "2026-10-15T09:00:00Z",
+    "review_at": "2026-10-15T10:30:00Z",
+    "targeting": {
+      "device": "LAB-WIN-01",
+      "captured_at": "2026-10-15T10:20:00Z",
+      "group": "LAB-DISPOSABLE-WIN11",
+      "members": [
+        "LAB-WIN-01"
+      ],
+      "active_rings": [
+        "LAB-WIN11-Quality-Pilot"
+      ],
+      "autopatch": false,
+      "check_in": "succeeded"
+    },
+    "baseline": {
+      "device": "LAB-WIN-01",
+      "captured_at": "2026-10-15T08:50:00Z",
+      "entries": [
+        {
+          "id": "TRAINING-Q-SEP",
+          "kind": "quality",
+          "installed_at": "2026-09-17T10:00:00Z"
+        }
+      ]
+    },
+    "after": {
+      "device": "LAB-WIN-01",
+      "captured_at": "2026-10-15T10:20:00Z",
+      "entries": [
+        {
+          "id": "TRAINING-Q-SEP",
+          "kind": "quality",
+          "installed_at": "2026-09-17T10:00:00Z"
+        },
+        {
+          "id": "TRAINING-DRIVER",
+          "kind": "other",
+          "installed_at": "2026-10-15T10:00:00Z"
+        }
+      ]
+    },
+    "restart": null,
+    "app": null
+  },
+  {
+    "id": "Q13-report-unconfirmed-despite-device",
+    "start_at": "2026-10-15T09:00:00Z",
+    "review_at": "2026-10-15T10:30:00Z",
+    "targeting": {
+      "device": "LAB-WIN-01",
+      "captured_at": "2026-10-15T10:20:00Z",
+      "group": "LAB-DISPOSABLE-WIN11",
+      "members": [
+        "LAB-WIN-01"
+      ],
+      "active_rings": [
+        "LAB-WIN11-Quality-Pilot"
+      ],
+      "autopatch": false,
+      "check_in": "assigned"
+    },
+    "baseline": {
+      "device": "LAB-WIN-01",
+      "captured_at": "2026-10-15T08:50:00Z",
+      "entries": [
+        {
+          "id": "TRAINING-Q-SEP",
+          "kind": "quality",
+          "installed_at": "2026-09-17T10:00:00Z"
+        }
+      ]
+    },
+    "after": {
+      "device": "LAB-WIN-01",
+      "captured_at": "2026-10-15T10:20:00Z",
+      "entries": [
+        {
+          "id": "TRAINING-Q-SEP",
+          "kind": "quality",
+          "installed_at": "2026-09-17T10:00:00Z"
+        },
+        {
+          "id": "TRAINING-Q-OCT",
+          "kind": "quality",
+          "installed_at": "2026-10-15T10:00:00Z"
+        }
+      ]
+    },
+    "restart": {
+      "device": "LAB-WIN-01",
+      "captured_at": "2026-10-15T10:15:00Z",
+      "update_id": "TRAINING-Q-OCT",
+      "status": "complete",
+      "completed_at": "2026-10-15T10:10:00Z"
+    },
+    "app": {
+      "device": "LAB-WIN-01",
+      "captured_at": "2026-10-15T10:25:00Z",
+      "update_id": "TRAINING-Q-OCT",
+      "result": "opens"
+    }
+  },
+  {
+    "id": "Q14-restart-not-required",
+    "start_at": "2026-10-15T09:00:00Z",
+    "review_at": "2026-10-15T10:30:00Z",
+    "targeting": {
+      "device": "LAB-WIN-01",
+      "captured_at": "2026-10-15T10:20:00Z",
+      "group": "LAB-DISPOSABLE-WIN11",
+      "members": [
+        "LAB-WIN-01"
+      ],
+      "active_rings": [
+        "LAB-WIN11-Quality-Pilot"
+      ],
+      "autopatch": false,
+      "check_in": "succeeded"
+    },
+    "baseline": {
+      "device": "LAB-WIN-01",
+      "captured_at": "2026-10-15T08:50:00Z",
+      "entries": [
+        {
+          "id": "TRAINING-Q-SEP",
+          "kind": "quality",
+          "installed_at": "2026-09-17T10:00:00Z"
+        }
+      ]
+    },
+    "after": {
+      "device": "LAB-WIN-01",
+      "captured_at": "2026-10-15T10:20:00Z",
+      "entries": [
+        {
+          "id": "TRAINING-Q-SEP",
+          "kind": "quality",
+          "installed_at": "2026-09-17T10:00:00Z"
+        },
+        {
+          "id": "TRAINING-Q-OCT",
+          "kind": "quality",
+          "installed_at": "2026-10-15T10:00:00Z"
+        }
+      ]
+    },
+    "restart": {
+      "device": "LAB-WIN-01",
+      "captured_at": "2026-10-15T10:15:00Z",
+      "update_id": "TRAINING-Q-OCT",
+      "status": "not-required",
+      "completed_at": null
+    },
+    "app": {
+      "device": "LAB-WIN-01",
+      "captured_at": "2026-10-15T10:25:00Z",
+      "update_id": "TRAINING-Q-OCT",
+      "result": "opens"
+    }
+  },
+  {
+    "id": "Q15-two-new-quality-updates",
+    "start_at": "2026-10-15T09:00:00Z",
+    "review_at": "2026-10-15T10:30:00Z",
+    "targeting": {
+      "device": "LAB-WIN-01",
+      "captured_at": "2026-10-15T10:20:00Z",
+      "group": "LAB-DISPOSABLE-WIN11",
+      "members": [
+        "LAB-WIN-01"
+      ],
+      "active_rings": [
+        "LAB-WIN11-Quality-Pilot"
+      ],
+      "autopatch": false,
+      "check_in": "succeeded"
+    },
+    "baseline": {
+      "device": "LAB-WIN-01",
+      "captured_at": "2026-10-15T08:50:00Z",
+      "entries": [
+        {
+          "id": "TRAINING-Q-SEP",
+          "kind": "quality",
+          "installed_at": "2026-09-17T10:00:00Z"
+        }
+      ]
+    },
+    "after": {
+      "device": "LAB-WIN-01",
+      "captured_at": "2026-10-15T10:20:00Z",
+      "entries": [
+        {
+          "id": "TRAINING-Q-SEP",
+          "kind": "quality",
+          "installed_at": "2026-09-17T10:00:00Z"
+        },
+        {
+          "id": "TRAINING-Q-OCT",
+          "kind": "quality",
+          "installed_at": "2026-10-15T10:00:00Z"
+        },
+        {
+          "id": "TRAINING-Q-SECOND",
+          "kind": "quality",
+          "installed_at": "2026-10-15T10:01:00Z"
+        }
+      ]
+    },
+    "restart": {
+      "device": "LAB-WIN-01",
+      "captured_at": "2026-10-15T10:15:00Z",
+      "update_id": "TRAINING-Q-OCT",
+      "status": "complete",
+      "completed_at": "2026-10-15T10:10:00Z"
+    },
+    "app": {
+      "device": "LAB-WIN-01",
+      "captured_at": "2026-10-15T10:25:00Z",
+      "update_id": "TRAINING-Q-OCT",
+      "result": "opens"
+    }
+  },
+  {
+    "id": "Q16-no-post-restart-history",
+    "start_at": "2026-10-15T09:00:00Z",
+    "review_at": "2026-10-15T10:30:00Z",
+    "targeting": {
+      "device": "LAB-WIN-01",
+      "captured_at": "2026-10-15T10:20:00Z",
+      "group": "LAB-DISPOSABLE-WIN11",
+      "members": [
+        "LAB-WIN-01"
+      ],
+      "active_rings": [
+        "LAB-WIN11-Quality-Pilot"
+      ],
+      "autopatch": false,
+      "check_in": "succeeded"
+    },
+    "baseline": {
+      "device": "LAB-WIN-01",
+      "captured_at": "2026-10-15T08:50:00Z",
+      "entries": [
+        {
+          "id": "TRAINING-Q-SEP",
+          "kind": "quality",
+          "installed_at": "2026-09-17T10:00:00Z"
+        }
+      ]
+    },
+    "after": {
+      "device": "LAB-WIN-01",
+      "captured_at": "2026-10-15T10:05:00Z",
+      "entries": [
+        {
+          "id": "TRAINING-Q-SEP",
+          "kind": "quality",
+          "installed_at": "2026-09-17T10:00:00Z"
+        },
+        {
+          "id": "TRAINING-Q-OCT",
+          "kind": "quality",
+          "installed_at": "2026-10-15T10:00:00Z"
+        }
+      ]
+    },
+    "restart": {
+      "device": "LAB-WIN-01",
+      "captured_at": "2026-10-15T10:15:00Z",
+      "update_id": "TRAINING-Q-OCT",
+      "status": "complete",
+      "completed_at": "2026-10-15T10:10:00Z"
+    },
+    "app": {
+      "device": "LAB-WIN-01",
+      "captured_at": "2026-10-15T10:25:00Z",
+      "update_id": "TRAINING-Q-OCT",
+      "result": "opens"
+    }
+  }
+]

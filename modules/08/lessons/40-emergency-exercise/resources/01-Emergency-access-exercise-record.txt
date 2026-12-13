@@ -1,0 +1,37 @@
+Microsoft Entra ID and Intune: Manage Identity, Devices and Access — Lesson 40: Emergency exercise
+Resource: Emergency access exercise record
+Purpose: Record independent results for each protected account in an authorized, access-controlled location.
+
+Exercise date and time zone: ______
+Authorized operator: ______
+Designated lab-only policy identifier, stored securely: ______
+Approved starting policy state: Report-only
+
+Protected account 1 — identifier or approved reference: ______
+Fresh session opened with ordinary administrator session closed: Yes / No
+Own credential and registered authentication method available: Yes / No
+Fresh sign-in completed: Yes / No; observed time: ______
+Admin center identity confirmed: Yes / No
+Policy save to Off completed and saved state verified: Yes / No; time: ______
+Policy save back to Report-only completed and saved state verified: Yes / No; time: ______
+Sign-in event reference: ______; audit event references: ______
+Outcome: Passed / Incomplete / Failed; observed stopping point: ______
+All InPrivate windows closed before account 2: Yes / No
+
+Protected account 2 — identifier or approved reference: ______
+New fresh session opened: Yes / No
+Own credential and registered authentication method available: Yes / No
+Fresh sign-in completed: Yes / No; observed time: ______
+Admin center identity confirmed: Yes / No
+Policy save to Off completed and saved state verified: Yes / No; time: ______
+Policy save back to Report-only completed and saved state verified: Yes / No; time: ______
+Sign-in event reference: ______; audit event references: ______
+Outcome: Passed / Incomplete / Failed; observed stopping point: ______
+
+Final lab policy state verified as Report-only: Yes / No
+Both accounts passed independently: Yes / No
+Follow-up owner and secure case reference, if needed: ______
+
+Never enter passwords, passkey details, recovery codes, or unredacted confidential values in a shareable copy.
+
+Verified course plan date: 2026-11-04

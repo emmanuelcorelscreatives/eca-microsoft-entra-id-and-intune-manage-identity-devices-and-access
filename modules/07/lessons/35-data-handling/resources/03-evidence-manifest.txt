@@ -1,0 +1,14 @@
+Microsoft Entra ID and Intune: Manage Identity, Devices and Access — Lesson 35: Data handling
+Resource: evidence-manifest.txt
+Purpose: Template to accompany a reviewed, shareable export while directing authorized reviewers to the retained source.
+
+Source report: Noncompliant devices and settings
+Report generated time: [enter the time shown for your report, including its time zone]
+Filters used: [enter the actual platform and setting-state filters]
+Shareable file: shareable-evidence.csv
+Changes made: Removed user sign-in names, device names, serial numbers, and device IDs. Replaced source-row identity with neutral scenario aliases. Reported states were not changed.
+Restricted original and alias mapping: Restricted lab records; request access from the authorized lab administrator.
+Final file review: [record reviewer and review date after reopening the CSV as text]
+Sharing location and recipients: [enter the approved location and recipients]
+
+Verified course plan date: 2026-11-04

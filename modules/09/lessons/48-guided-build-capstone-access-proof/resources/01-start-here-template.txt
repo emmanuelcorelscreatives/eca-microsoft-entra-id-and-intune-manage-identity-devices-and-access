@@ -1,0 +1,24 @@
+Microsoft Entra ID and Intune: Manage Identity, Devices and Access — Lesson 48: Guided build: Capstone access proof
+Resource: start-here-template
+Purpose: A copy-ready entry point for the final pack.
+
+START HERE — CAPSTONE ACCESS PROOF
+Pack owner: [role or approved contact]
+Pack date and time zone: [value]
+Training tenant alias: [non-sensitive alias]
+Sharing location and permitted recipients: [value]
+
+Purpose: This pack records the lab configuration, observed test results, decisions, recovery route, and operating handover. It is not approval for a wider rollout.
+
+Read in this order:
+1. Configuration record: find the policy, assignment, owner, scope, and recorded state.
+2. Evidence index: find each test's expectation, observation, source, event time, and redacted file.
+3. Decision record: find accepted limits and conditions for any future change.
+4. Recovery guide: find the controlled response to an unexpected restriction.
+5. Operating guide: find routine checks, support ownership, and review dates.
+
+Stage outputs: 01 tenant plan and access matrix; 02 identity lifecycle and authentication; 03 Conditional Access; 04 enrollment and ownership; 05 compliance and application protection; 06 applications, updates, and reports; 07 safe changes and recovery; 08 scenario tests, cleanup, and handover.
+
+Evidence convention: E-[number] identifies a shareable evidence item. The evidence index, not a file name alone, connects it to a configuration entry and a test. Replace every bracketed field before delivery. Mark an unperformed or simulated test explicitly; do not describe it as an observed tenant result.
+
+Verified course plan date: 2026-11-04

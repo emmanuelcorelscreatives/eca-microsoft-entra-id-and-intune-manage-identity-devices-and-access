@@ -1,0 +1,34 @@
+Microsoft Entra ID and Intune: Manage Identity, Devices and Access — Lesson 41: Audit record
+Resource: Lab change record
+Purpose: A compact, reusable record linking a requested lab change to its configuration evidence, access test, and accountable decision.
+
+CHANGE ID: [unique lab reference]
+POLICY OR OBJECT: [name]
+REQUEST REFERENCE: [request or lab-plan reference]
+REQUESTER: [name or role from request; otherwise not recorded]
+OPERATOR: [accountable person]
+LOGGED ACTOR: [account shown in audit event]
+DECISION OWNER: [person or role]
+REASON AND EXPECTED ACCESS OUTCOME: [from request]
+
+BEFORE: [specific property path and old value established by evidence]
+AFTER: [same property path and new value established by evidence]
+AUDIT EVIDENCE: [activity; target; event time and time zone; event identifier if displayed]
+
+TEST PERSONA AND TARGET APP: [restricted identifiers or lab labels]
+TEST TIME AND TIME ZONE: [time shown for matching event]
+OVERALL SIGN-IN STATUS: [observed value, or not yet established]
+CHANGED POLICY RESULT: [observed value, or not shown]
+OTHER RELEVANT POLICY RESULT: [only if applicable]
+SIGN-IN EVIDENCE: [Correlation ID or Request ID from the selected event]
+EXPECTED VERSUS OBSERVED: [one sentence; distinguish observation from inference]
+
+FOLLOW-UP OR DECISION: [retain, investigate, or hold; include next action]
+APPROVAL STATUS: [approved with real reference, or pending]
+DECISION TIME AND TIME ZONE: [when an actual decision is made]
+
+Review before sharing: keep a restricted copy with the real evidence references. In a separate shareable copy, replace confidential account, user, device, and raw event identifiers with neutral labels. Preserve the configuration comparison and the accurately bounded access conclusion.
+
+Microsoft documents the audit-log filters and the Modified properties comparison for Conditional Access changes. ([learn.microsoft.com](https://learn.microsoft.com/en-us/entra/identity/monitoring-health/how-to-view-applied-conditional-access-policies?utm_source=openai)) Microsoft documents sign-in event details, per-policy Conditional Access results, event identifiers, and portal time-zone behavior. ([learn.microsoft.com](https://learn.microsoft.com/en-us/entra/identity/monitoring-health/concept-sign-in-log-activity-details?utm_source=openai))
+
+Verified course plan date: 2026-11-04

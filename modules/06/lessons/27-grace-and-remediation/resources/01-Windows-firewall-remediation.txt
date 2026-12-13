@@ -1,0 +1,14 @@
+Microsoft Entra ID and Intune: Manage Identity, Devices and Access — Lesson 27: Grace and remediation
+Resource: Windows firewall remediation.txt
+Purpose: A user-ready example to adapt to the saved lab schedule and the requirement actually reported for the affected device.
+
+Device: Your assigned Windows test device.
+Requirement: Windows Firewall must be on.
+Timing: In this example, the policy schedules the device to be marked noncompliant after two days if the requirement remains unmet. Fix the issue promptly and follow any date shown for your device in Company Portal. If the policy schedule is zero days, replace this line with: Act as soon as the issue appears; this policy has no scheduled grace period.
+
+1. On the affected device, open Company Portal > Devices, select your device, and under Device status select Check access. Read the unmet requirement and any date shown.
+2. If the unmet requirement is Windows Firewall, open Windows Security > Firewall & network protection. Select the relevant network profile. If Microsoft Defender Firewall is Off and the control is available, turn it On.
+3. Return to Company Portal on the same device and select Check access again. Wait for the check to finish and read the updated status and any remaining requirements.
+4. If you cannot change the firewall setting, or the firewall is On but the same requirement remains flagged after a fresh check, contact the lab support owner. Provide the device name, the Company Portal requirement and status, and what Windows Security shows. Do not turn off the firewall or work around managed settings.
+
+Verified course plan date: 2026-11-04

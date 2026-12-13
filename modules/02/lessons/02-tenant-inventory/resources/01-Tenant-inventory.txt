@@ -1,0 +1,67 @@
+Microsoft Entra ID and Intune: Manage Identity, Devices and Access — Lesson 2: Tenant inventory
+Resource: Tenant-inventory.txt
+Purpose: Private, read-only preflight record to complete from the authorized tenant, device settings, and checked documentation.
+
+TENANT INVENTORY — PRIVATE WORKING COPY
+Date checked:
+Authorized lab tenant name:
+Tenant ID: [copy from Entra ID > Overview > Properties; keep private]
+Microsoft Entra page checked / date:
+
+LICENSES AND ENVIRONMENT
+Entra product or bundle name as displayed:
+Available quantity as displayed:
+Assigned quantity as displayed:
+Product available in tenant: [observed / not visible to this account / pending]
+Intune product or bundle name as displayed:
+Available quantity as displayed:
+Assigned quantity as displayed:
+Product available in tenant: [observed / not visible to this account / pending]
+Source page / date for each product: Billing > Licenses > All products / 
+License assigned to intended test user: check after account creation
+Intune MDM authority as displayed:
+Intune service release:
+Total licensed users as displayed:
+Total Intune licenses as displayed:
+Intune source page / date: Tenant administration > Tenant status > Tenant details / 
+Microsoft Learn page reviewed: Microsoft Intune licensing
+Date reviewed:
+Exercise requiring an unavailable capability:
+Exercise mode: [live / fixture or simulation / pending]
+
+ADMINISTRATIVE ACCESS — OBSERVE, DO NOT CHANGE
+Signed-in account identifier, private copy only:
+Entra role name(s) as displayed:
+Scope of each assignment:
+Assignment state, if displayed: [active / eligible / other displayed state]
+Role assignment list: [observed / assignment list not visible]
+Entra source page / date: Entra ID > Roles & admins > Your Role / 
+Intune permissions relevant to inventory, as displayed:
+Intune scope limitations, if displayed:
+Intune source page / date: Tenant administration > Roles > My permissions / 
+Visibility or permission gaps:
+
+DEVICE CANDIDATE — REPEAT THIS BLOCK FOR EACH DEVICE
+Private device reference, not a serial number:
+Platform:
+Operating system edition and version:
+Operating system build, if applicable:
+Version source on device / date:
+Disposable lab device: [yes / no / pending]
+Authorized to manage and reset: [yes / no / pending]
+Available for course exercises: [yes / no / pending]
+Microsoft Learn supported-platform entry checked / date:
+Support result for this device and intended scenario: [record specific observation / support check pending]
+Intune platform restriction and ownership observation:
+Restriction assignment result: [observed / pending user and assignment check / not visible]
+Device source page / date: Devices > Enrollment > Device platform restriction / 
+Remaining dependency or reason to use a fixture or simulation:
+
+FINAL READ-THROUGH
+Each license quantity has a source page and check date: [yes / pending]
+Entra roles and Intune permissions are recorded separately: [yes / pending]
+Each listed device has its version, reset authorization, support check, and restriction note: [yes / pending]
+Unobserved values remain marked pending or not visible: [yes / pending]
+Working copy stored privately:
+
+Verified course plan date: 2026-11-04

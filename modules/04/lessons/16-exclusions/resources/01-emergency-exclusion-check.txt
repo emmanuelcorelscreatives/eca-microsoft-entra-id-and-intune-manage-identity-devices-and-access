@@ -1,0 +1,58 @@
+Microsoft Entra ID and Intune: Manage Identity, Devices and Access — Lesson 16: Exclusions
+Resource: emergency-exclusion-check.txt
+Purpose: Record the narrow exclusion, comparison tests, independent recovery sign-ins, and evidence without storing credentials.
+
+EMERGENCY-ACCESS EXCLUSION CHECK
+
+Tenant or lab identifier: ____________________
+Review date and time zone: ____________________
+Reviewer: ____________________
+Protected recovery procedure location (reference only; no secrets): ____________________
+Authorized maintainer of exclusions: ____________________
+
+RESTRICTIVE POLICY
+Exact policy name: ____________________
+State observed (Report-only or On): ____________________
+Targeted resource: ____________________
+Restrictive control: ____________________
+Reason these recovery identities need exclusion: ____________________
+Included ordinary test-user audience: ____________________
+
+RECOVERY IDENTITY 1
+Exact sign-in name (keep this file in the lab’s approved location): ____________________
+Saved exclusion confirmed? Date/time and observation: ____________________
+What If resource, platform, client app, and other relevant conditions: ____________________
+What If policy placement and displayed reason: ____________________
+Independent sign-in date/time and observed result: ____________________
+Matching sign-in-log time and event reference: ____________________
+
+RECOVERY IDENTITY 2
+Exact sign-in name: ____________________
+Saved exclusion confirmed? Date/time and observation: ____________________
+What If resource, platform, client app, and other relevant conditions: ____________________
+What If policy placement and displayed reason: ____________________
+Independent sign-in date/time and observed result: ____________________
+Matching sign-in-log time and event reference: ____________________
+
+ORDINARY TEST USER COMPARISON
+Test identity reference: ____________________
+Same What If resource and conditions used? ____________________
+Policy placement and displayed reason: ____________________
+
+OTHER RESTRICTIVE POLICIES CHECKED
+Policy name | State | Recovery identities outside scope? | Observation/date
+____________________ | __________ | __________ | ____________________
+____________________ | __________ | __________ | ____________________
+
+If a dedicated emergency-access group is used:
+Group name: ____________________
+Membership checked on: ____________________
+Membership limited to the two dedicated recovery identities? ____________________
+Who can change membership? ____________________
+
+Open discrepancy and owner, if any: ____________________
+Next scheduled validation: ____________________
+
+Do not store passwords, authentication codes, security-key recovery material, or full protected recovery instructions in this file. Record observations as observed; leave checks blank until performed.
+
+Verified course plan date: 2026-11-04

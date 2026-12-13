@@ -1,0 +1,37 @@
+[
+  {
+    "id": "S1",
+    "evidence_type": "OFFLINE_SIMULATION",
+    "time_utc": "2026-10-22T10:16:00Z",
+    "persona": "Reader-X",
+    "app": "Notes App",
+    "resource": "Notes API",
+    "device": null,
+    "device_compliance": null,
+    "session": "fresh-interactive",
+    "screen": "denied",
+    "overall": "failure",
+    "failure_reason": "app assignment required; no qualifying assignment",
+    "policy_results": {
+      "CA-REPORT-DENY": "report-only-would-block"
+    }
+  },
+  {
+    "id": "S2",
+    "evidence_type": "OFFLINE_SIMULATION",
+    "time_utc": "2026-10-22T10:24:00Z",
+    "persona": "Pilot-A",
+    "app": "Notes App",
+    "resource": "Notes API",
+    "device": "LAB-WIN-01",
+    "device_compliance": "compliant",
+    "session": "fresh-interactive",
+    "screen": "denied",
+    "overall": "failure",
+    "failure_reason": "maintenance access block",
+    "policy_results": {
+      "CA-PILOT": "satisfied",
+      "CA-MAINT": "enforced-block"
+    }
+  }
+]

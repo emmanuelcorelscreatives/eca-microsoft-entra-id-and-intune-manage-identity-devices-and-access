@@ -1,0 +1,42 @@
+Microsoft Entra ID and Intune: Manage Identity, Devices and Access — Lesson 33: Update strategy
+Resource: pilot-update-record
+Purpose: Record a one-device Windows quality-update pilot and its pause decision.
+
+Windows quality-update pilot record
+Pilot date and time: __________
+Disposable device group: __________
+Test device name: __________
+Windows version and edition: __________
+Update ring: __________
+Other update ring targeting this device? __________
+
+Before assignment
+Most recent quality update shown in Update history: __________
+Installation date shown: __________
+
+Pilot sequence
+1. Confirm the disposable group contains only intended test devices.
+2. Assign the pilot ring only to that group.
+3. Confirm the intended device appears in ring targeting and check-in views.
+4. On the device, check Windows Update; complete any required restart.
+5. Reopen Update history and compare it with the baseline.
+6. Open the test application after the update.
+7. Record the pause decision. Do not add another group as part of this pilot.
+
+Observed result
+Ring check-in status and observation time: __________
+Windows Update message or state observed: __________
+New quality-update name or KB number, if present: __________
+Installation date shown for that update: __________
+Was the entry absent from the baseline? __________
+Required restart completed? __________
+Test application opened after update? __________
+
+Decision
+Installation check: Passed / Pending / Failed
+Post-update app check: Passed / Pending / Failed
+One-device pilot: Passed / On hold
+Wider assignment: On hold
+Reason and next check: __________
+
+Verified course plan date: 2026-11-04

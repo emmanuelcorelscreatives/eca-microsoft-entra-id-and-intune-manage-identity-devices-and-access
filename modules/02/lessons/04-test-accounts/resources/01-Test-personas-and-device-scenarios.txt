@@ -1,0 +1,22 @@
+Microsoft Entra ID and Intune: Manage Identity, Devices and Access — Lesson 4: Test accounts
+Resource: Test personas and device scenarios
+Purpose: Record the lab users, their accountable owners, and three reproducible user–device situations without storing credentials or claiming test outcomes.
+
+PERSONAS
+Display name | Exact verified sign-in name | Named owner | Purpose | Account checked in Entra?
+Lab Pilot User | Enter the full value shown in the tenant | Enter an actual responsible person | Intended pilot user | Date and check performed
+Lab Outside User | Enter the full value shown in the tenant | Enter an actual responsible person | User outside intended pilot | Date and check performed
+
+DEVICE
+Scenario ID | Actual device name or inventory reference | Platform | Ownership from inventory | Named custodian | Status
+D1 | Enter the actual reference | Windows, if using the demonstrated example | Enter the actual ownership | Enter an actual responsible person | Planned, or checked against an actual Intune record
+
+PLANNED SITUATIONS
+Situation | Persona | Device scenario | One variable being tested | Observation after a future test
+Baseline | Lab Pilot User | D1 | Intended user and intended device state | Leave blank
+Device contrast | Lab Pilot User | D1 | Same user and device; device-health requirement not met | Leave blank
+Identity contrast | Lab Outside User | D1 | Different user; same device and intended device state | Leave blank
+
+Completion check: Confirm both full sign-in names against the actual Entra user records. Supply a named owner for each account and a named custodian for D1. Mark any unavailable device as planned. Keep passwords out of this worksheet, and do not fill observations before running the corresponding tests.
+
+Verified course plan date: 2026-11-04

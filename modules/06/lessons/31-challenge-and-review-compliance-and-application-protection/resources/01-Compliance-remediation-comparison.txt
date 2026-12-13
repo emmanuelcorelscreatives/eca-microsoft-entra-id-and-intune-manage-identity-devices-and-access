@@ -1,0 +1,38 @@
+Microsoft Entra ID and Intune: Manage Identity, Devices and Access — Lesson 31: Challenge and review: Compliance and application protection
+Resource: Compliance remediation comparison
+Purpose: Keep the intended condition, reported device state, and matching access decision together without treating a check-in or bypass as remediation.
+
+Protected test app: __________
+Test user: __________
+Test device identifier: __________
+Assigned Windows compliance policy: __________
+Required setting and value: __________
+Conditional Access policy and grant requirement: __________
+
+Attempt 1 — after the attempted check, before the setting correction
+Company Portal check time and actual status: __________
+Intune setting status and last contact: __________
+Intune overall device compliance: __________
+Fresh app attempt time and actual result: __________
+Matching sign-in event identifier or time: __________
+Device identity shown in event: __________
+Conditional Access policy result: __________
+Expected result and reason: __________
+
+Correction actually made on the device: __________
+Was a managed or conflicting setting observed? __________
+
+Attempt 2 — after the correction
+Company Portal check time and actual status: __________
+Intune setting status and last contact: __________
+Intune overall device compliance: __________
+Fresh app attempt time and actual result: __________
+Matching sign-in event identifier or time: __________
+Device identity and compliance shown in event: __________
+Conditional Access policy result: __________
+Any other failing control: __________
+
+Decision: Did the intended device condition pass, and did a fresh sign-in evaluate the intended policy? __________
+If not, name the remaining failing or pending observation rather than recording an expected result as observed: __________
+
+Verified course plan date: 2026-11-04

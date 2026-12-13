@@ -1,0 +1,23 @@
+Microsoft Entra ID and Intune: Manage Identity, Devices and Access — Lesson 36: Guided build: Apps, updates and reporting
+Resource: Lab Status App package files
+Purpose: Provide the exact, limited-purpose install and uninstall files and the packaging command used in the demonstration.
+
+Create C:\LabAppSource\install.cmd with these lines:
+@echo off
+if not exist C:\ProgramData\LabStatusApp mkdir C:\ProgramData\LabStatusApp
+echo lab-version-1>C:\ProgramData\LabStatusApp\installed.txt
+if errorlevel 1 exit /b 1
+exit /b 0
+
+Create C:\LabAppSource\uninstall.cmd with these lines:
+@echo off
+if exist C:\ProgramData\LabStatusApp\installed.txt del /q C:\ProgramData\LabStatusApp\installed.txt
+if exist C:\ProgramData\LabStatusApp rmdir C:\ProgramData\LabStatusApp
+exit /b 0
+
+Keep IntuneWinAppUtil.exe outside C:\LabAppSource. With the tool extracted to C:\Tools, run on the packaging machine:
+C:\Tools\IntuneWinAppUtil.exe -c C:\LabAppSource -s C:\LabAppSource\install.cmd -o C:\LabAppOutput -q
+
+Upload C:\LabAppOutput\install.intunewin only after confirming it was created. In Intune, use install command: cmd.exe /c install.cmd; uninstall command: cmd.exe /c uninstall.cmd; install behavior: System. Do not manually run the installer on the target device.
+
+Verified course plan date: 2026-11-04

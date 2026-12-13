@@ -1,0 +1,28 @@
+Microsoft Entra ID and Intune: Manage Identity, Devices and Access — Lesson 15: Report-only evaluation
+Resource: Report-only interpretation practice
+Purpose: Practice separating a recorded sign-in outcome from one proposed policy’s non-enforcing result.
+
+PRACTICE FIXTURE — NOT A LIVE SIGN-IN
+Proposed policy for Events A–C: Pilot MFA. Scope: pilot user and target app. Control: Require multifactor authentication. State: Report-only.
+Event A | Pilot user | Target app | No existing MFA claim | Recorded sign-in: Success | Pilot MFA: Report-only: User action required
+Event B | Pilot user | Target app | MFA claim already present | Recorded sign-in: Success | Pilot MFA: Report-only: Success
+Event C | Pilot user | Other app | Recorded sign-in: Success | Pilot MFA: Report-only: Not applied
+Event D | Separate hypothetical policy: Pilot Block | Pilot user | Target app | Control: Block access | Recorded sign-in: Success | Pilot Block: Report-only: Failure
+
+For each event, write: (1) What happened to the recorded request? (2) Did the named proposal match? (3) What would it require or do if enforced? (4) Does the report-only result itself prove that action was enforced?
+A: The request succeeded. Pilot MFA matched, but an interactive action would be needed to meet its requirement. That proposed requirement was not enforced by this policy. ([learn.microsoft.com](https://learn.microsoft.com/entra/identity/conditional-access/concept-conditional-access-report-only?WT.mc_id=EM-MVP-5003086))
+B: The request succeeded. Pilot MFA matched and its requirement was already satisfied. Report-only: Success does not establish that the proposal prompted the user. ([learn.microsoft.com](https://learn.microsoft.com/entra/identity/conditional-access/concept-conditional-access-report-only?WT.mc_id=EM-MVP-5003086))
+C: The request succeeded. Pilot MFA did not match this request because the app was outside its target. Not applied is not an access decision for the target app. ([learn.microsoft.com](https://learn.microsoft.com/entra/identity/conditional-access/concept-conditional-access-report-only?WT.mc_id=EM-MVP-5003086))
+D: The request succeeded. The separate Pilot Block proposal matched and would have blocked it if enforced; Report-only: Failure is not an actual block. ([learn.microsoft.com](https://learn.microsoft.com/entra/identity/conditional-access/concept-conditional-access-report-only?WT.mc_id=EM-MVP-5003086))
+
+YOUR EVENT — fill only from a real sign-in record, or write ‘practice fixture’ if using the events above.
+Event time: __________
+User: __________
+Application or resource: __________
+Recorded sign-in outcome: __________
+Proposed policy name: __________
+Report-only result: __________
+One-sentence interpretation: __________
+In the Microsoft Entra admin center, inspect the event through Entra ID > Monitoring & health > Sign-in logs, then compare its Basic info with the named policy’s report-only result. ([learn.microsoft.com](https://learn.microsoft.com/en-us/entra/identity/monitoring-health/concept-sign-in-log-activity-details))
+
+Verified course plan date: 2026-11-04

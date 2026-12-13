@@ -1,0 +1,37 @@
+Microsoft Entra ID and Intune: Manage Identity, Devices and Access — Lesson 20: Enrollment methods
+Resource: enrollment-route-selection.txt
+Purpose: Record a platform-matched enrollment decision and its observed prerequisites before attempting enrollment. Grounding for the Windows route, licensing, automatic-enrollment scope, join settings, and restrictions: ([learn.microsoft.com](https://learn.microsoft.com/en-us/intune/device-enrollment/windows/guide?utm_source=openai))
+
+ENROLLMENT-ROUTE SELECTION
+
+Authorized disposable test device: [device identifier used in the lab plan]
+Platform: [observed]
+Edition and version, if applicable: [observed on device]
+Existing work connection or device management: [observed; include any blocker]
+Declared lab ownership scenario: [from the approved lab plan]
+Enrolling standard lab user: [lab persona identifier]
+
+Candidate enrollment route: [platform-specific route and exact starting action]
+Reason this route fits this device: [existing or new device; relevant platform and scenario]
+Routes set aside: [route and the prerequisite or scenario it does not match]
+
+Prerequisite observations
+- Intune license assigned to enrolling user: [observed / pending; where checked]
+- Additional entitlement required by this route: [observed / pending / not applicable]
+- Tenant enrollment scope includes user: [observed / pending; where checked]
+- Device join or enrollment permission includes user: [observed / pending; where checked]
+- Applicable device-count limit has room: [observed / pending / not applicable]
+- Applicable platform and version restriction permits route: [observed / pending; policy name]
+- Applicable personal-device restriction permits route: [observed / pending / not applicable; policy name]
+- Platform-specific prerequisite: [observed / pending / not applicable]
+- Person responsible for confirming each pending item: [name or lab role]
+
+Decision: [Supported to attempt / Pending prerequisite checks / Simulation only]
+Blocking prerequisite, if any: [specific observation; otherwise none identified]
+Intended starting action: [exact control or platform route]
+Enrollment status: Not attempted
+
+Example of a conditional record, not a tenant result:
+If the standard lab user is outside the MDM user scope, record that scope as the blocker, choose Simulation only, and retain Not attempted as enrollment status.
+
+Verified course plan date: 2026-11-04

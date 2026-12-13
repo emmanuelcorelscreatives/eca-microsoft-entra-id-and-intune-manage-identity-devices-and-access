@@ -1,0 +1,93 @@
+Microsoft Entra ID and Intune: Manage Identity, Devices and Access — Lesson 46: Handover
+Resource: Lab operating guide template
+Purpose: A fillable handover guide and example register for the training tenant.
+
+LAB OPERATING GUIDE
+
+Document owner: [role]
+Last reviewed: [date]
+Approved storage and access: [location and authorized roles]
+
+1. PURPOSE AND SETUP
+Environment: training tenant
+Tenant reference: [approved internal reference; no public tenant identifier]
+Test platform, personas and app: [references to project plan]
+Prerequisites for operators: [roles, admin-center access, test device, restricted evidence access]
+Tenant inventory: [restricted or approved reference]
+Access matrix: [reference]
+
+2. OWNERS
+Identity and access: [owner role] | Backup: [role]
+Devices and apps: [owner role] | Backup: [role]
+Reporting: [owner role] | Backup: [role]
+Change authorization: [process or role]
+Review interval and change triggers: [interval; license, scope, staff or platform changes]
+
+3. POLICY AND ASSIGNMENT REGISTER
+Copy this entry for every active lab policy, profile and app assignment:
+Exact name: [read from tenant]
+Type and purpose: [Conditional Access, compliance, configuration or app assignment; specific purpose]
+Platform and targeted app, if applicable: [values]
+Included users, groups or devices: [exact approved references]
+Exclusions: [exception-register reference or none]
+Control or assigned setting: [value]
+Observed state: [On, Report-only, Off, or the applicable Intune status; verify in tenant]
+Owner: [role]
+Expected effect: [design]
+Observed evidence: [restricted reference or pending]
+Last checked: [date and reviewer]
+Historical or removed items: [separate change-record reference]
+
+Illustrative format only:
+Exact name: LAB-Require-Compliant-Device
+Type and purpose: Conditional Access; compliant-device check for [test app]
+Included group: [exact name from your lab]
+Control: [read from policy]
+Observed state: [read from tenant]
+Expected effect: [documented design]
+Observed evidence: [restricted reference or pending]
+
+4. EXCEPTIONS
+Affected policy: [exact name]
+Excluded account or group: [approved restricted reference]
+Specific reason: [reason]
+Owner and approval: [roles or record]
+Verification: [restricted evidence reference]
+Review date or trigger: [value]
+Removal condition: [value or not applicable]
+Emergency-account credentials and authentication secrets are not stored here.
+
+5. LICENSING AND ALTERNATIVES
+Capability | Product and enabled service checked | Benefiting test users or devices | Actual lab method | Evidence or open item
+Conditional Access | [confirm] | [references] | [live or simulated] | [reference]
+Intune management | [confirm] | [references] | [live or simulated] | [reference]
+Other lab feature | [confirm] | [references] | [live or simulated] | [reference]
+Entitlement owner: [role]
+Inventory last checked: [date]
+A simulated result must be identified as simulated; do not describe it as enforced access.
+
+6. ROUTINE CHECKS
+Interval and reviewer: [values]
+Identity: inspect relevant Entra sign-in events and policy details; compare with the expected test scope. Record findings at [location].
+Devices: inspect Intune compliance reporting, intended-device state and last contact. Record findings at [location].
+Apps: inspect the test-app installation or assignment report where applicable. Record findings at [location].
+Exceptions: review emergency-account use through the restricted process and check exception review dates.
+Escalation destination: [owner roles and approved contact reference]
+
+7. SUPPORT AND RECOVERY
+Access complaint: record time, app, persona, device and message in a restricted case; match the Entra sign-in event; inspect Conditional Access and device details; check Intune compliance and assignments; check entitlement and exception entries; route to the responsible owner; record outcome.
+Recovery authorized owner: [role]
+Protected emergency procedure: [restricted reference]
+Independent recovery verification: [restricted reference]
+Backup contact: [approved reference]
+Emergency use and resulting change record: [restricted location]
+Never store emergency credentials or methods in the shareable guide.
+
+8. EVIDENCE AND OPEN ISSUES
+Evidence: [short label] | [what it demonstrates] | [restricted original location] | [capture date]
+Open issue: [gap] | [operational effect] | [owner] | [next check or required action]
+Shareable-copy review: [reviewer and date]; remove confidential identity, device and sign-in values before sharing.
+
+Documentation checkpoints: Microsoft documents Conditional Access licensing under Microsoft Entra licensing. ([learn.microsoft.com](https://learn.microsoft.com/en-us/entra/fundamentals/licensing?utm_source=openai)) Intune licensing distinguishes its base plan and licensing of benefiting users or devices. ([learn.microsoft.com](https://learn.microsoft.com/en-us/intune/fundamentals/licensing?utm_source=openai)) Microsoft documents license checks in the Microsoft 365 admin center. ([learn.microsoft.com](https://learn.microsoft.com/entra/fundamentals/license-users-groups?utm_source=openai)) Its sign-in troubleshooting guidance uses the event’s Conditional Access details. ([learn.microsoft.com](https://learn.microsoft.com/en-us/entra/identity/conditional-access/troubleshoot-conditional-access?utm_source=openai)) Intune compliance documentation distinguishes policy-specific results from overall device compliance. ([learn.microsoft.com](https://learn.microsoft.com/en-us/intune/intune-service/protect/compliance-policy-monitor?utm_source=openai)) Microsoft’s emergency-access guidance calls for protected accounts, policy exclusions where needed, and sign-in monitoring. ([learn.microsoft.com](https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/security-emergency-access?utm_source=openai))
+
+Verified course plan date: 2026-11-04

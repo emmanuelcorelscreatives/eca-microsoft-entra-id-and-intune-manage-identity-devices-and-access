@@ -1,0 +1,22 @@
+Microsoft Entra ID and Intune: Manage Identity, Devices and Access — Lesson 10: Authentication methods
+Resource: Standard-user authentication and recovery worksheet
+Purpose: Record the lab method scope, enrollment checks, and controlled recovery test without retaining credentials.
+
+Standard test persona reference: __________
+Lab group used for method targeting: __________
+Group membership checked; administrators and unrelated users not included: Yes / No
+Microsoft Authenticator available to this persona: Yes / No
+Temporary Access Pass available to this persona: Yes / No
+Initial Authenticator registration challenge completed: Yes / No
+Original Authenticator registration removed for recovery exercise: Yes / No
+Requester's identity checked before issuing a pass: Yes / No
+One-time pass issued by authorized administrator: Yes / No
+Fresh-session pass sign-in reached the user's Security info page: Yes / No
+Replacement Authenticator registration challenge completed: Yes / No
+Old registration absent; replacement registration present: Yes / No
+Temporary Access Pass removed if still listed: Yes / No
+Final fresh-session check and observed prompt, if any: __________
+Authorized handoff owner and test date: __________
+Do not enter a pass value, password, QR code, or personal phone number in this worksheet.
+
+Verified course plan date: 2026-11-04

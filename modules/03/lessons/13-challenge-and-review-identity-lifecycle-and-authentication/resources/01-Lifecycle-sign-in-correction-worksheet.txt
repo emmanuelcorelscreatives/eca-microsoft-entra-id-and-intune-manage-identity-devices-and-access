@@ -1,0 +1,40 @@
+Microsoft Entra ID and Intune: Manage Identity, Devices and Access — Lesson 13: Challenge and review: Identity lifecycle and authentication
+Resource: Lifecycle sign-in correction worksheet
+Purpose: Keep the approved request, matched sign-in evidence, single correction, and retest together without assuming a successful result.
+
+LAB IDENTITY AND REQUEST
+Test account user principal name: ____________________
+Approved request or change reference: ____________________
+Effective request time: ____________________
+Requested lifecycle state at test time (enabled or disabled): ____________________
+Intended sign-in destination or application: ____________________
+
+FIRST FRESH TEST
+Test time and time zone: ____________________
+Destination used: ____________________
+Observed browser result: ____________________
+Matching sign-in event time: ____________________
+Matching event user and application: ____________________
+Event status: ____________________
+Sign-in error code, if present: ____________________
+Failure reason, if present: ____________________
+Correlation ID, if needed to distinguish events: ____________________
+
+DECISION AND SINGLE CORRECTION
+Actual account state or authentication dependency: ____________________
+Does a later approved request change the intended state? ____________________
+Evidence linking this dependency to the first attempt: ____________________
+One authorized correction made, or reason no correction was appropriate: ____________________
+Correction time and person who made it: ____________________
+
+REPEAT TEST
+Fresh test time and time zone: ____________________
+Same destination used: ____________________
+Observed browser result: ____________________
+Matching new sign-in event time: ____________________
+Matching event status: ____________________
+New error code and failure reason, if any: ____________________
+Conclusion limited to the destination actually tested: ____________________
+Remaining discrepancy or follow-up, if any: ____________________
+
+Verified course plan date: 2026-11-04

@@ -1,0 +1,41 @@
+Microsoft Entra ID and Intune: Manage Identity, Devices and Access — Lesson 7: Challenge and review: Tenant and test plan
+Resource: Tenant Plan Challenge Review Worksheet
+Purpose: Retain the original assumptions, compare expected and observed results, correct dependent access-matrix rows, and record the reason and evidence for each decision.
+
+WORKBOOK: Tenant-Lab-Plan.xlsx
+
+SHEET: Challenge Input
+Input type	Notice date	Evidence ID	Changed claim	Source owner	Recovery status
+SIMULATED ENTITLEMENT CHANGE	2026-11-04	LIC-2026-11-04-01	No qualifying Conditional Access entitlement remains after standalone products, bundled subscriptions, and service plans are reviewed	Licensing owner	Not stated — independent test required
+
+SHEET: Evidence Review
+Test ID	Original expectation	Changed input or test method	Observed result	Comparison	Evidence reference	Observed date and time zone	Decision
+ENT-01	Qualifying entitlement available for Conditional Access practical work	Review authorized product and service-plan inventory	Qualifying entitlement not available in the 2026-11-04 authorized inventory	Changed	LIC-2026-11-04-01	2026-11-04	Mark dependent practical rows Simulated until entitlement is confirmed
+REC-01	Fresh session authenticates and Your Role displays Global Administrator	Use a clean private browser context and the emergency account's independent authentication path	Fresh independent session authenticated; Global Administrator visible	Confirmed	REC-2026-11-04-01	2026-11-04 14:20 -05:00	Recovery assumption remains confirmed
+
+BLANK EVIDENCE ROW
+[Test ID]	[Original expectation]	[Changed input or test method]	[What was actually observed]	[Confirmed, Changed, Failed, Blocked, or Inconclusive]	[Evidence file, ticket, or record]	[Date, time, and time zone]	[Required correction]
+
+SHEET: Access Matrix
+Plan activity	Responsible identity or role	Required capability	Recovery dependency	Current status	Execution mode	Evidence reference	Correction reason
+Conditional Access practical work	Identity administration	Qualifying Microsoft Entra entitlement	Independent recovery must be confirmed before restrictive work	Simulated — qualifying entitlement unavailable in challenge evidence	Simulated until entitlement is restored and confirmed	LIC-2026-11-04-01	Authorized inventory no longer confirms the required entitlement
+Emergency tenant recovery	Emergency access account 1	Global Administrator and independent authentication path	None	Confirmed	Independent sign-in verified	REC-2026-11-04-01	Fresh-session authentication and role verification succeeded
+[Test activity]	[Responsible identity or role]	[Required capability]	[Recovery dependency]	[Confirmed, Simulated, Failed, Blocked, or Inconclusive]	[Hands-on or Simulated]	[Evidence reference]	[Reason for correction]
+
+SHEET: Change Log
+Review date	Test ID	Previous value	Corrected value	Reason	Evidence reference	Reviewer	Evidence owner
+2026-11-04	ENT-01	Hands-on	Simulated	Authorized inventory no longer confirms a qualifying entitlement	LIC-2026-11-04-01	[Reviewer]	[Licensing owner]
+2026-11-04	REC-01	Previous confirmation retained as history	Confirmed by fresh test	Independent recovery sign-in and role check completed	REC-2026-11-04-01	[Reviewer]	[Recovery process owner]
+[Date]	[Test ID]	[Previous value]	[Corrected value]	[Specific reason]	[Evidence reference]	[Reviewer]	[Evidence owner]
+
+SHEET: Consistency Check
+Check	Result	Notes
+Affected practical work has current entitlement evidence or Simulated status	Yes	
+Recovery confirmation has independent fresh-session evidence	Yes	
+Required recovery role was viewed from the emergency account session	Yes	
+Every correction has a reason and evidence reference	Yes	
+Original evidence remains available as history	Yes	
+Unrelated rows remain unchanged	Yes	
+No existing administrator session was accepted as recovery proof	Yes	
+
+Verified course plan date: 2026-11-04

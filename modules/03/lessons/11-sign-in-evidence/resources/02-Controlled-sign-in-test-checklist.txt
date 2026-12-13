@@ -1,0 +1,60 @@
+Microsoft Entra ID and Intune: Manage Identity, Devices and Access — Lesson 11: Sign-in evidence
+Resource: Controlled sign-in test checklist
+Purpose: Run the three authentication tests consistently while avoiding unnecessary failures and exposure of authentication secrets.
+
+CONTROLLED SIGN-IN TEST CHECKLIST
+
+Preparation
+[ ] Keep the reporting administrator session open at https://entra.microsoft.com.
+[ ] Open the sign-in evidence worksheet.
+[ ] Confirm the standard test user can use the authentication method configured in the previous lesson.
+[ ] Use a separate private browser window for each test.
+[ ] Do not record passwords, verification codes, approval numbers, QR codes, recovery codes, or Authenticator notifications.
+
+S1 – Completed authentication
+[ ] Record the start time.
+[ ] Go to https://mysignins.microsoft.com.
+[ ] Enter the correct username and password.
+[ ] Complete the configured additional verification.
+[ ] Confirm that the requested page opens.
+[ ] Record the end time.
+[ ] Sign out and close the private window.
+[ ] Find the matching interactive sign-in event.
+[ ] Record Basic info and Authentication Details.
+[ ] Classify the event from the returned evidence.
+
+C1 – Challenge not completed
+[ ] Record the start time.
+[ ] Open a new private window.
+[ ] Go to https://mysignins.microsoft.com.
+[ ] Enter the correct username and password.
+[ ] Continue until additional verification is requested.
+[ ] Do not approve, deny as suspicious, or enter a verification code.
+[ ] Cancel normally if that option is available; otherwise close the window.
+[ ] Record the time the attempt stopped.
+[ ] Find the matching interactive sign-in event.
+[ ] Confirm whether primary authentication succeeded and another proof was requested.
+[ ] Record Basic info and Authentication Details.
+[ ] Classify the event from the returned evidence.
+
+F1 – Primary authentication failed
+[ ] Record the start time.
+[ ] Open a new private window.
+[ ] Go to https://mysignins.microsoft.com.
+[ ] Enter the standard test username.
+[ ] Submit one deliberately incorrect password attempt.
+[ ] Do not repeat the failure.
+[ ] Record the end time and close the window.
+[ ] Find the matching interactive sign-in event.
+[ ] Record the error information and Authentication Details.
+[ ] Confirm that the sequence stopped at primary authentication.
+[ ] Classify the event from the returned evidence.
+
+Final comparison
+[ ] Successful is supported by completed required authentication steps.
+[ ] Challenged is supported by successful primary authentication followed by incomplete additional verification.
+[ ] Failed is supported by unsuccessful primary authentication.
+[ ] Each row includes the displayed timestamp, Request ID, and Correlation ID.
+[ ] No authentication secrets appear in the evidence.
+
+Verified course plan date: 2026-11-04

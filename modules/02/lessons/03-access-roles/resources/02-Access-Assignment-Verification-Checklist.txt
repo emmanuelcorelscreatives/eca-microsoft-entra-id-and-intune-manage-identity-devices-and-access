@@ -1,0 +1,48 @@
+Microsoft Entra ID and Intune: Manage Identity, Devices and Access — Lesson 3: Access roles
+Resource: Access Assignment Verification Checklist
+Purpose: Confirm that the three lab responsibilities remain separated after role assignment.
+
+Access assignment verification checklist
+
+Preparation
+[ ] The tenant inventory identifies the available Microsoft Entra and Intune capabilities.
+[ ] The assignment account has Privileged Role Administrator for Microsoft Entra assignments.
+[ ] The assignment account has Intune Role Administrator or equivalent approved Intune role-assignment permissions.
+[ ] The identity, device, and reporting operators already exist.
+[ ] The required Intune admin groups and lab scope group already exist.
+
+Identity operator
+[ ] User Administrator is visible under the identity operator's Assigned roles.
+[ ] The assignment method and scope match the access matrix.
+[ ] No unexpected Global Administrator, Privileged Role Administrator, Intune Administrator, or reporting role is present.
+[ ] The expected allowed identity action is documented.
+[ ] The expected denied role-assignment and endpoint-management boundaries are documented.
+
+Device operator
+[ ] Policy and Profile Manager has an assignment named Lab device operations.
+[ ] Admin Groups contains Intune-Lab-Device-Operators.
+[ ] Scope (Groups) contains Lab-Managed-Devices.
+[ ] Scope tags contains Lab, or use of Default is documented as an exception.
+[ ] Admin permissions shows the intended effective Intune actions.
+[ ] No unrelated Microsoft Entra administrative role is assigned for device work.
+
+Reporting operator
+[ ] Reports Reader is visible under the reporting operator's Microsoft Entra Assigned roles.
+[ ] Read Only Operator has an assignment named Lab reporting access.
+[ ] Admin Groups contains Intune-Lab-Report-Readers.
+[ ] Scope (Groups) contains Lab-Managed-Devices.
+[ ] The role assignment uses the intended lab scope tag.
+[ ] Admin permissions shows read-only Intune actions and no unexpected write action.
+[ ] The broader read-only visibility of Read Only Operator is documented as an exception where appropriate.
+
+Final review
+[ ] Every responsibility has one named operator.
+[ ] Every selected role maps to a documented required task.
+[ ] Each operator has a documented allowed action.
+[ ] Each operator has a documented denied boundary.
+[ ] Existing broader roles have been recorded and routed for approved removal or review.
+[ ] Each exception has a reason, owner, and review condition.
+[ ] Portal evidence matches the completed access matrix.
+[ ] Administrative responsibilities are separated and documented.
+
+Verified course plan date: 2026-11-04

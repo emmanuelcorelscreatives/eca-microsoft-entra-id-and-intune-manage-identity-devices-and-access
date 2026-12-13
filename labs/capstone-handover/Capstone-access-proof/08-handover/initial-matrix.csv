@@ -1,0 +1,6 @@
+claim,expected,submitted_claim,evidence_ref
+ALLOW,Allow,Supported allow,I1
+UNAUTH,Deny by APP-ASSIGN,Verified block by CA-REPORT-DENY,I2
+DEVICE,Deny by CA-PILOT,Supported block,I3
+RESTORE,Allow after remediation,Verified allow,I4
+RECOVERY,Independent auth plus authorized control,Verified recovery,R1

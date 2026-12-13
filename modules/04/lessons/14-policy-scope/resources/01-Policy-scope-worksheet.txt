@@ -1,0 +1,38 @@
+Microsoft Entra ID and Intune: Manage Identity, Devices and Access — Lesson 14: Policy scope
+Resource: Policy-scope worksheet
+Purpose: An editable proposal for one controlled lab sign-in. Source grounding for the production team: Microsoft describes the relationship between assignments, conditions, and grant controls ([learn.microsoft.com](https://learn.microsoft.com/en-us/entra/identity/conditional-access/concept-conditional-access-policies?utm_source=openai)); identifies the Browser client-app condition and its default when unconfigured ([learn.microsoft.com](https://learn.microsoft.com/en-us/entra/identity/conditional-access/concept-conditional-access-conditions?utm_source=openai)); documents Office 365 Exchange Online as a selectable resource ([learn.microsoft.com](https://learn.microsoft.com/en-us/azure/active-directory/active-directory-conditional-access-mam?utm_source=openai)); lists the Conditional Access licensing requirement ([learn.microsoft.com](https://learn.microsoft.com/en-us/entra/fundamentals/licensing?utm_source=openai)); and explains that applicable policies must all be satisfied ([learn.microsoft.com](https://learn.microsoft.com/en-us/entra/identity/conditional-access/concept-conditional-access-policies?utm_source=openai)).
+
+PROPOSED POLICY
+Name: CA-Lab-Exchange-Browser-MFA
+Purpose: Require multifactor authentication when the standard lab test user accesses Exchange Online through a browser.
+
+INCLUDED IDENTITY
+Standard lab test user's exact account name: ____________________
+Account checked against test-persona record: Yes / Not yet
+If using a group instead, exact group name: ____________________
+Group membership checked: Yes / Not applicable / Not yet
+
+TARGET RESOURCE
+Selected resource: Office 365 Exchange Online
+Recognizable test action: Open Outlook on the web.
+
+CONDITION
+Client apps: Browser
+Other conditions in this proposal: None selected.
+
+INTENDED CONTROL
+Grant access: Require multifactor authentication.
+
+PREDICTED CASES — PROPOSAL, NOT OBSERVED RESULTS
+1. Included user + Office 365 Exchange Online + Browser + multifactor authentication satisfied → Access expected if the account has application access and no other policy prevents it.
+2. Same user + same resource + Browser + required multifactor authentication not completed → Access not granted while the requirement remains unsatisfied.
+3. Same user + same resource + desktop client rather than Browser → This proposed policy does not apply; other requirements still need checking.
+
+FINAL SCOPE CHECK
+[ ] Included identity is the intended standard test user only.
+[ ] Selected resource is Office 365 Exchange Online, not All resources or the Office 365 application group.
+[ ] Browser is the selected client-app condition.
+[ ] Grant access requires multifactor authentication.
+[ ] Predictions distinguish a satisfied requirement, an unsatisfied requirement, and an out-of-scope sign-in.
+
+Verified course plan date: 2026-11-04

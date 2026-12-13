@@ -1,0 +1,162 @@
+Microsoft Entra ID and Intune: Manage Identity, Devices and Access — Lesson 38: Staged rollout
+Resource: Staged rollout gate worksheet
+Purpose: Plan measurable scope, allow, block, and operational acceptance checks before expanding a lab change to another test group.
+
+STAGED ROLLOUT GATE WORKSHEET
+
+CHANGE DETAILS
+Change ID: CHG-LAB-038
+Change or policy: CA-LAB-Require-Compliant-Device
+Protected resource: Office 365
+Emergency exclusion: SG-LAB-Emergency-Access
+Decision owner: ______________________________
+Evidence location: ____________________________
+
+STATUS VALUES
+Not run — The planned check has not been executed.
+Waiting — The action occurred, but required evidence is absent, pending, stale, or indeterminate.
+Pass — Every stated acceptance condition is satisfied by current evidence.
+Fail — At least one stated acceptance condition is not satisfied.
+
+DECISION VALUES
+Expand — Every critical scope, allow, block, and operational check is Pass.
+Pause — Any critical check is Fail, Waiting, or Not run.
+
+ROLLOUT GROUPS
+Ring 0: SG-LAB-R0-VALIDATION
+Ring 1: SG-LAB-R1-PILOT
+Ring 2: SG-LAB-R2-EXPANDED
+
+RING 0 — VALIDATION
+Target group: SG-LAB-R0-VALIDATION
+Planned personas: 2
+Gate start: ______________________________
+
+Scope check:
+- SG-LAB-R0-VALIDATION is included.
+- SG-LAB-R1-PILOT is not included.
+- SG-LAB-R2-EXPANDED is not included.
+- SG-LAB-Emergency-Access remains excluded.
+- The group contains exactly the two planned personas.
+- No planned persona belongs to another rollout ring.
+Status: Not run
+Evidence reference: __________________________
+
+Allow check:
+- Two of two planned sign-ins from the compliant device succeed.
+- The overall sign-in result is successful.
+- CA-LAB-Require-Compliant-Device appears in each matching event.
+- The compliant-device grant requirement is satisfied.
+Status: Not run
+Evidence reference: __________________________
+
+Block check:
+- Two of two planned sign-ins from the noncompliant scenario are denied.
+- CA-LAB-Require-Compliant-Device is responsible for each denial.
+- No password, disabled-account, or unrelated-policy failure is counted.
+Status: Not run
+Evidence reference: __________________________
+
+Operational check:
+- All four matching sign-in events are present.
+- Device compliance matches each documented scenario.
+- Device check-in evidence belongs to the current gate.
+- The emergency-access exclusion is still present.
+- No identity outside the active ring receives the policy.
+- There are zero unexplained or unreproducible outcomes.
+Status: Not run
+Evidence reference: __________________________
+
+Ring 0 decision: Pause
+Decision time: _______________________________
+Decision owner: ______________________________
+Notes: ______________________________________
+
+RING 1 — PILOT
+Target group: SG-LAB-R1-PILOT
+Planned personas: 4
+Prerequisite: Ring 0 decision is Expand.
+Gate start: ______________________________
+
+Scope check:
+- SG-LAB-R1-PILOT is added only after Ring 0 passes.
+- SG-LAB-R0-VALIDATION remains included.
+- SG-LAB-R2-EXPANDED remains outside scope.
+- SG-LAB-Emergency-Access remains excluded.
+- The pilot contains the four planned personas with no ring overlap.
+Status: Not run
+Evidence reference: __________________________
+
+Allow check:
+- Four of four compliant-device sign-ins succeed.
+- Every planned pilot scenario has a matching successful event.
+Status: Not run
+Evidence reference: __________________________
+
+Block check:
+- Two of two planned negative scenarios are denied.
+- The named policy and expected device condition explain each denial.
+Status: Not run
+Evidence reference: __________________________
+
+Operational check:
+- All expected events are present and belong to the Ring 1 window.
+- Device evidence is current for every tested scenario.
+- There are zero unexpected blocks, unexpected allows, or unexplained results.
+Status: Not run
+Evidence reference: __________________________
+
+Ring 1 decision: Pause
+Decision time: _______________________________
+Decision owner: ______________________________
+Notes: ______________________________________
+
+RING 2 — EXPANDED LAB
+Target group: SG-LAB-R2-EXPANDED
+Planned personas: 6
+Prerequisite: Ring 1 decision is Expand.
+Gate start: ______________________________
+
+Scope check:
+- SG-LAB-R2-EXPANDED is added only after Ring 1 passes.
+- Rings 0 and 1 remain included.
+- SG-LAB-Emergency-Access remains excluded.
+- Membership matches the six planned personas with no ring overlap.
+Status: Not run
+Evidence reference: __________________________
+
+Allow check:
+- Six of six compliant-device sign-ins succeed.
+- Every documented expanded-lab scenario has matching evidence.
+Status: Not run
+Evidence reference: __________________________
+
+Block check:
+- Two of two planned negative scenarios are denied for the expected reason.
+Status: Not run
+Evidence reference: __________________________
+
+Operational check:
+- All required sign-in and device evidence is present.
+- Evidence timestamps belong to the Ring 2 gate.
+- There are zero unresolved unexpected outcomes.
+Status: Not run
+Evidence reference: __________________________
+
+Ring 2 decision: Pause
+Decision time: _______________________________
+Decision owner: ______________________________
+Notes: ______________________________________
+
+MANDATORY PAUSE CONDITIONS
+- A future ring receives the change early.
+- An intended compliant scenario is blocked.
+- A planned noncompliant scenario is allowed.
+- The emergency-access exclusion is absent.
+- A different control caused the observed result.
+- Device compliance evidence is stale, Not evaluated, or otherwise indeterminate.
+- A required sign-in or device record is absent.
+- An outcome cannot be reproduced.
+- Any critical result remains Not run, Waiting, or Fail.
+
+Verified course plan date: 2026-11-04

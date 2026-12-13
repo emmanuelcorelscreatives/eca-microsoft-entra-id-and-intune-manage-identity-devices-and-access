@@ -1,0 +1,41 @@
+Microsoft Entra ID and Intune: Manage Identity, Devices and Access — Lesson 39: Rollback
+Resource: Controlled assignment rollback record
+Purpose: Record the starting assignment, temporary change, observed results, rollback, and verification without replacing actual evidence with expected outcomes.
+
+Profile name: ____________________
+Change owner: ____________________
+Original included group: ____________________
+Temporary included group: ____________________
+Pilot device identifier: ____________________
+Expansion device identifier: ____________________
+
+BEFORE CHANGE
+Capture location or file name: ____________________
+Captured at: ____________________
+Included groups: ____________________
+Exclusions and assignment filters: ____________________
+Pilot device reported status and check-in time: ____________________
+
+TEMPORARY CHANGE
+Added group: ____________________
+Saved at: ____________________
+Expanded assignment capture: ____________________
+Expansion device observed status and check-in time, if available: ____________________
+Reason to roll back; distinguish observation from suspected cause: ____________________
+
+ROLLBACK
+Group removed from assignment: ____________________
+Original group retained: ____________________
+Rollback saved at: ____________________
+Restored Properties capture: ____________________
+
+VERIFICATION
+Saved assignments match starting capture? ____________________
+Pilot device latest status and check-in time: ____________________
+Expansion device latest status and check-in time: ____________________
+Any report still awaiting a fresh check-in or generation? ____________________
+Any device setting requiring separate value verification? ____________________
+Relevant audit-log event times and details: ____________________
+Final outcome, including anything still pending: ____________________
+
+Verified course plan date: 2026-11-04

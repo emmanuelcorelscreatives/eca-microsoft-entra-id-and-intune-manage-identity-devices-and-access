@@ -1,0 +1,34 @@
+Microsoft Entra ID and Intune: Manage Identity, Devices and Access — Lesson 19: Challenge and review: Conditional Access design
+Resource: Conditional Access negative-test review
+Purpose: Record the scope correction and link each access conclusion to an actual test event.
+
+Pilot application/resource: __________
+Pilot block policy: __________  Policy state: __________
+Included test group: __________  Emergency-access exclusion preserved: Yes / No
+Allowed test identity: __________  Blocked test identity: __________
+Expected outcome — allowed identity: __________
+Expected outcome — blocked identity: __________
+Changed assignment found: __________
+
+Before correction — allowed identity
+Attempt time: __________  Application/resource in event: __________
+Overall sign-in outcome: __________  Pilot policy result: __________
+Other enforcing policy failures, if any: __________  Request ID: __________
+
+Correction made: __________  Group membership checked afterward: __________
+
+After correction — fresh allowed-identity attempt
+Attempt time: __________  Application/resource in event: __________
+Overall sign-in outcome: __________  Pilot policy result: __________
+Other relevant policy results: __________  Request ID: __________
+
+After correction — fresh blocked-identity attempt
+Attempt time: __________  Application/resource in event: __________
+Overall sign-in outcome: __________  Pilot policy result: __________
+Other relevant policy results: __________  Request ID: __________
+
+Decision: Does the allowed identity reach the intended application? __________
+Does an enforcing policy explain the blocked identity’s denial? __________
+If either answer is no, identify the mismatched event field or policy assignment before making another change: __________
+
+Verified course plan date: 2026-11-04

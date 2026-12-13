@@ -1,0 +1,323 @@
+[
+  {
+    "id": "C01-baseline",
+    "account_enabled": true,
+    "assigned": true,
+    "device": {
+      "enrolled": true,
+      "compliance": "compliant",
+      "app_protected": false
+    },
+    "policies": [
+      {
+        "name": "CA-Pilot-SharePoint",
+        "state": "enabled",
+        "included": true,
+        "excluded": false,
+        "control": "require-compliant"
+      }
+    ],
+    "persona": "Alex",
+    "device_label": "LAB-WIN-01",
+    "resource": "Pilot SharePoint"
+  },
+  {
+    "id": "C02-noncompliant",
+    "account_enabled": true,
+    "assigned": true,
+    "device": {
+      "enrolled": true,
+      "compliance": "noncompliant",
+      "app_protected": false
+    },
+    "policies": [
+      {
+        "name": "CA-Pilot-SharePoint",
+        "state": "enabled",
+        "included": true,
+        "excluded": false,
+        "control": "require-compliant"
+      }
+    ],
+    "persona": "Alex",
+    "device_label": "LAB-WIN-01",
+    "resource": "Pilot SharePoint"
+  },
+  {
+    "id": "C03-report-only",
+    "account_enabled": true,
+    "assigned": true,
+    "device": {
+      "enrolled": true,
+      "compliance": "noncompliant",
+      "app_protected": false
+    },
+    "policies": [
+      {
+        "name": "CA-Restricted-SharePoint",
+        "state": "report-only",
+        "included": true,
+        "excluded": false,
+        "control": "block"
+      }
+    ],
+    "persona": "Robin",
+    "device_label": "LAB-WIN-01",
+    "resource": "Pilot SharePoint"
+  },
+  {
+    "id": "C04-other-policy-block",
+    "account_enabled": true,
+    "assigned": true,
+    "device": {
+      "enrolled": true,
+      "compliance": "compliant",
+      "app_protected": false
+    },
+    "policies": [
+      {
+        "name": "CA-Pilot-SharePoint",
+        "state": "enabled",
+        "included": true,
+        "excluded": false,
+        "control": "require-compliant"
+      },
+      {
+        "name": "CA-Restricted-SharePoint",
+        "state": "enabled",
+        "included": true,
+        "excluded": false,
+        "control": "block"
+      }
+    ],
+    "persona": "Robin",
+    "device_label": "LAB-WIN-01",
+    "resource": "Pilot SharePoint"
+  },
+  {
+    "id": "C05-recovery-excluded",
+    "account_enabled": true,
+    "assigned": true,
+    "device": {
+      "enrolled": false,
+      "compliance": "unknown",
+      "app_protected": false
+    },
+    "policies": [
+      {
+        "name": "CA-Admin-Drill",
+        "state": "enabled",
+        "included": true,
+        "excluded": true,
+        "control": "block"
+      }
+    ],
+    "persona": "Recovery-A",
+    "device_label": "RECOVERY-DEVICE",
+    "resource": "Synthetic admin portal"
+  },
+  {
+    "id": "C06-offboarded",
+    "account_enabled": false,
+    "assigned": true,
+    "device": {
+      "enrolled": true,
+      "compliance": "compliant",
+      "app_protected": false
+    },
+    "policies": [
+      {
+        "name": "CA-Pilot-SharePoint",
+        "state": "enabled",
+        "included": true,
+        "excluded": false,
+        "control": "require-compliant"
+      }
+    ],
+    "persona": "Departed-A",
+    "device_label": "LAB-WIN-01",
+    "resource": "Pilot SharePoint"
+  },
+  {
+    "id": "C07-unassigned",
+    "account_enabled": true,
+    "assigned": false,
+    "device": {
+      "enrolled": true,
+      "compliance": "compliant",
+      "app_protected": false
+    },
+    "policies": [],
+    "persona": "Taylor",
+    "device_label": "LAB-WIN-01",
+    "resource": "Synthetic assignment-required app"
+  },
+  {
+    "id": "C08-app-protection-not-compliance",
+    "account_enabled": true,
+    "assigned": true,
+    "device": {
+      "enrolled": false,
+      "compliance": "noncompliant",
+      "app_protected": true
+    },
+    "policies": [
+      {
+        "name": "CA-Pilot-SharePoint",
+        "state": "enabled",
+        "included": true,
+        "excluded": false,
+        "control": "require-compliant"
+      }
+    ],
+    "persona": "Alex",
+    "device_label": "BYOD-01",
+    "resource": "Pilot SharePoint"
+  },
+  {
+    "id": "C09-stale-device-evidence",
+    "account_enabled": true,
+    "assigned": true,
+    "device": {
+      "enrolled": true,
+      "compliance": "unknown",
+      "app_protected": false
+    },
+    "policies": [
+      {
+        "name": "CA-Pilot-SharePoint",
+        "state": "enabled",
+        "included": true,
+        "excluded": false,
+        "control": "require-compliant"
+      }
+    ],
+    "persona": "Alex",
+    "device_label": "LAB-WIN-01",
+    "resource": "Pilot SharePoint"
+  },
+  {
+    "id": "C10-remediated",
+    "account_enabled": true,
+    "assigned": true,
+    "device": {
+      "enrolled": true,
+      "compliance": "compliant",
+      "app_protected": false
+    },
+    "policies": [
+      {
+        "name": "CA-Pilot-SharePoint",
+        "state": "enabled",
+        "included": true,
+        "excluded": false,
+        "control": "require-compliant"
+      }
+    ],
+    "persona": "Alex",
+    "device_label": "LAB-WIN-01",
+    "resource": "Pilot SharePoint"
+  },
+  {
+    "id": "C11-rollback",
+    "account_enabled": true,
+    "assigned": true,
+    "device": {
+      "enrolled": true,
+      "compliance": "noncompliant",
+      "app_protected": false
+    },
+    "policies": [
+      {
+        "name": "CA-Admin-Drill",
+        "state": "disabled",
+        "included": true,
+        "excluded": false,
+        "control": "block"
+      }
+    ],
+    "persona": "Alex",
+    "device_label": "LAB-WIN-01",
+    "resource": "Synthetic admin portal"
+  },
+  {
+    "id": "C12-out-of-scope",
+    "account_enabled": true,
+    "assigned": true,
+    "device": {
+      "enrolled": true,
+      "compliance": "noncompliant",
+      "app_protected": false
+    },
+    "policies": [
+      {
+        "name": "CA-Pilot-SharePoint",
+        "state": "enabled",
+        "included": false,
+        "excluded": false,
+        "control": "require-compliant"
+      }
+    ],
+    "persona": "Comparison-A",
+    "device_label": "LAB-WIN-02",
+    "resource": "Pilot SharePoint"
+  },
+  {
+    "id": "C13-unknown-with-definite-block",
+    "account_enabled": true,
+    "assigned": true,
+    "device": {
+      "enrolled": true,
+      "compliance": "unknown",
+      "app_protected": false
+    },
+    "policies": [
+      {
+        "name": "CA-Pilot-SharePoint",
+        "state": "enabled",
+        "included": true,
+        "excluded": false,
+        "control": "require-compliant"
+      },
+      {
+        "name": "CA-Block",
+        "state": "enabled",
+        "included": true,
+        "excluded": false,
+        "control": "block"
+      }
+    ],
+    "persona": "Alex",
+    "device_label": "LAB-WIN-01",
+    "resource": "Pilot SharePoint"
+  },
+  {
+    "id": "C14-exclusion-not-global",
+    "account_enabled": true,
+    "assigned": true,
+    "device": {
+      "enrolled": true,
+      "compliance": "compliant",
+      "app_protected": false
+    },
+    "policies": [
+      {
+        "name": "CA-Admin-Drill",
+        "state": "enabled",
+        "included": true,
+        "excluded": true,
+        "control": "block"
+      },
+      {
+        "name": "CA-Other-Block",
+        "state": "enabled",
+        "included": true,
+        "excluded": false,
+        "control": "block"
+      }
+    ],
+    "persona": "Alex",
+    "device_label": "LAB-WIN-01",
+    "resource": "Synthetic admin portal"
+  }
+]

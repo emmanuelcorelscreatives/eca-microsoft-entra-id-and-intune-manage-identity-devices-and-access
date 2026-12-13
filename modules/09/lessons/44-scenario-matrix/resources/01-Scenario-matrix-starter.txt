@@ -1,0 +1,11 @@
+Microsoft Entra ID and Intune: Manage Identity, Devices and Access — Lesson 44: Scenario matrix
+Resource: Scenario matrix starter
+Purpose: A four-case planning example to replace with exact lab personas, targets, controls, and evidence destinations before testing.
+
+Scenario	Persona	Device state	Target	Expected decision	Policy or recovery route	Replay steps	Evidence location	Test type	Observed result
+Valid access	Pilot user	Pilot device — compliant	Pilot app	Allow access	Enforced pilot compliance policy; qualifying app assignment	Confirm compliance; fresh pilot-user sign-in; request Pilot app	Entra sign-in event; Intune device compliance; app assignment	Planned controlled test	
+Noncompliant device	Pilot user	Controlled pilot device — confirmed noncompliant	Pilot app	Block access	Enforced pilot compliance policy	Confirm noncompliance; fresh pilot-user sign-in; request Pilot app	Intune policy device status; matching Entra sign-in event	Planned controlled test	
+Unauthorized app access	Unassigned user	Not relevant to app assignment	Pilot app	Deny app access	App assignment required	Confirm no direct or qualifying group assignment; fresh app request	Enterprise app Properties and Users and groups; Entra sign-in event	Planned controlled test	
+Emergency access	Recovery account	Independent sign-in context	Microsoft Entra admin center	Allow recovery sign-in	Protected recovery account; documented restrictive-policy exclusion	Separate recovery-account sign-in; request admin center; no existing admin session	Recovery-account sign-in event; policy exclusion record	Simulated lockout exercise	
+
+Verified course plan date: 2026-11-04

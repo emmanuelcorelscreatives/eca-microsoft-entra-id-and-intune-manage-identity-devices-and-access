@@ -1,0 +1,14 @@
+case,gate_decision,assignment_restored,endpoint_reset,both_accounts_pass,final_policy,evidence_refs
+A-base,Pause,NA,NA,NA,NA,A-S1;A-S2;A-D1;A-D2;A-1;A-2;A-3;A-4
+A-clean,Expand,NA,NA,NA,NA,A-Clean;A-S1;A-S2;A-1;A-2;A-3
+A-missing,Pause,NA,NA,NA,NA,A-Missing
+A-scope,Pause,NA,NA,NA,NA,A-Scope
+B-1040,NA,Yes,Not observed,NA,NA,B-P0;B-P1;B-P2;B-R1;B-A1
+B-1100,NA,Yes,No,NA,NA,B-P0;B-P2;B-R2;B-K2;B-A1
+B-wrong,NA,No,Not observed,NA,NA,B-Wrong;B-P0
+B-alternate,NA,Yes,No,NA,NA,B-Alternate;B-P2;B-K2
+C-base,NA,NA,NA,No,Off,C-P0;C-A1;C-A2;C-C1;C-B1;C-B2;C-F1
+C-clean,NA,NA,NA,Yes,Report-only,C-Clean;C-P0;C-A1;C-A2;C-C1;C-B1
+C-reused,NA,NA,NA,No,Report-only,C-Reused
+C-audit-wait,NA,NA,NA,Incomplete,Report-only,C-Audit-Wait
+C-start,NA,NA,NA,Not run,On,C-Start

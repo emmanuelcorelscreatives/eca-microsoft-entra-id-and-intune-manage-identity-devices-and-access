@@ -1,0 +1,31 @@
+Microsoft Entra ID and Intune: Manage Identity, Devices and Access — Lesson 23: Enrollment diagnostics
+Resource: Single-device assignment diagnostic record
+Purpose: Record the seeded fault, the evidence used to isolate it, and the result after restoring the assignment.
+
+Use only an isolated lab profile and pilot group affecting one test device.
+
+Device name: ____________________
+Platform: ____________________
+Managed by Intune? ____________________
+Initial last check-in: ____________________
+Baseline profile name: ____________________
+Intended pilot device group: ____________________
+Device present in that group's Members view? ____________________
+Initial profile assignment and device-side state: ____________________
+
+Seed: Remove only the intended pilot group from the profile's Included groups. Save the change.
+Saved assignment after seed: ____________________
+Device-side observation and its time: ____________________
+Policy-side observation and its time: ____________________
+Diagnostic conclusion: ____________________
+
+Correction: Add the recorded pilot group back to Included groups. Check exclusions, review, and save.
+Saved assignment after correction: ____________________
+Sync requested by: ____________________
+Subsequent device check-in: ____________________
+Device configuration result for this profile: ____________________
+Policy report result and report time: ____________________
+
+Interpretation: An absent target is not an Error application status. Record Pending as Pending; record Succeeded only when the same device reports it. If the profile remains missing after a later check-in, revisit membership, assignment filters, and exclusions before changing the device.
+
+Verified course plan date: 2026-11-04
